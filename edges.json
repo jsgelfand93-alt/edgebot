@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:19:56+00:00",
+  "generated_at": "2026-11-29T14:57:56+00:00",
   "rules": {
     "kalshi_gap_pts": 3.0,
     "best_price_min_ev_pct": 2.0
@@ -11,9 +11,9 @@
       "label": "1-0 \u00b7 +0.8u"
     },
     "CFB": {
-      "record": "2-3",
-      "units": -1.07,
-      "label": "2-3 \u00b7 -1.1u"
+      "record": "3-3",
+      "units": -0.16,
+      "label": "3-3 \u00b7 -0.2u"
     },
     "UFC": {
       "record": "0-0",
@@ -21,115 +21,43 @@
       "label": "0-0 \u00b7 +0.0u"
     },
     "overall": {
-      "record": "3-3",
-      "units": -0.24,
-      "label": "3-3 \u00b7 -0.2u"
+      "record": "4-3",
+      "units": 0.67,
+      "label": "4-3 \u00b7 +0.7u"
     }
   },
   "picks": [
     {
       "sport": "NFL",
-      "date": "2026-12-03",
-      "kickoff": "2026-12-04T01:15:00Z",
-      "game": "Chiefs @ Rams",
-      "pick": "Chiefs +1.5",
-      "kind": "price",
-      "team": "Kansas City Chiefs",
-      "fair_pct": 51,
-      "fair_spread": -1.5,
-      "line": 1.5,
-      "price": -121,
-      "book": "DraftKings",
-      "ev_pct": 7.8,
-      "kalshi_pct": 54,
-      "kalshi_gap": -2.4,
+      "date": "2026-12-06",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "game": "Lions @ Falcons",
+      "pick": "Falcons ML (Kalshi 32\u00a2)",
+      "kind": "kalshi",
+      "team": "Atlanta Falcons",
+      "fair_pct": 36,
+      "fair_spread": 3.5,
+      "line": null,
+      "price": 212,
+      "book": "Kalshi",
+      "ev_pct": 11.1,
+      "kalshi_pct": 32,
+      "kalshi_gap": 4.1,
       "locked": false,
       "books": 4,
-      "fair_odds": -105,
+      "fair_odds": 181,
       "close_ev_pct": null
     }
   ],
   "slate": [
-    {
-      "sport": "CFB",
-      "date": "2026-11-28",
-      "kickoff": "2026-11-29T02:30:00Z",
-      "game": "Texas State Bobcats @ Utah State Aggies",
-      "pick": "NO EDGE",
-      "kalshi_gap": 1.4,
-      "best_ev_pct": -0.3
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-11-28",
-      "kickoff": "2026-11-29T02:30:00Z",
-      "game": "Baylor Bears @ Houston Cougars",
-      "pick": "NO EDGE",
-      "kalshi_gap": 0.6,
-      "best_ev_pct": -2.2
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-11-28",
-      "kickoff": "2026-11-29T03:00:00Z",
-      "game": "Oregon State Beavers @ Fresno State Bulldogs",
-      "pick": "NO EDGE",
-      "kalshi_gap": 0.1,
-      "best_ev_pct": -2.9
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-11-28",
-      "kickoff": "2026-11-29T04:00:00Z",
-      "game": "Sacramento State Hornets @ Hawaii Rainbow Warriors",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": -3.6
-    },
     {
       "sport": "NFL",
       "date": "2026-11-29",
       "kickoff": "2026-11-29T18:00:00Z",
       "game": "Saints @ Bengals",
       "pick": "NO EDGE",
-      "kalshi_gap": 2.0,
-      "best_ev_pct": -2.8
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-11-29",
-      "kickoff": "2026-11-29T18:00:00Z",
-      "game": "Falcons @ Vikings",
-      "pick": "NO EDGE",
-      "kalshi_gap": 1.4,
-      "best_ev_pct": -2.5
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-11-29",
-      "kickoff": "2026-11-29T18:00:00Z",
-      "game": "Titans @ Jaguars",
-      "pick": "NO EDGE",
-      "kalshi_gap": 1.0,
-      "best_ev_pct": -1.8
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-11-29",
-      "kickoff": "2026-11-29T18:00:00Z",
-      "game": "Giants @ Colts",
-      "pick": "NO EDGE",
-      "kalshi_gap": 0.9,
-      "best_ev_pct": -2.5
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-11-29",
-      "kickoff": "2026-11-29T18:00:00Z",
-      "game": "Ravens @ Texans",
-      "pick": "NO EDGE",
-      "kalshi_gap": 0.8,
-      "best_ev_pct": -2.7
+      "kalshi_gap": 1.6,
+      "best_ev_pct": 0.5
     },
     {
       "sport": "NFL",
@@ -137,8 +65,44 @@
       "kickoff": "2026-11-29T18:00:00Z",
       "game": "Jets @ Dolphins",
       "pick": "NO EDGE",
+      "kalshi_gap": 1.1,
+      "best_ev_pct": -3.0
+    },
+    {
+      "sport": "NFL",
+      "date": "2026-11-29",
+      "kickoff": "2026-11-29T18:00:00Z",
+      "game": "Falcons @ Vikings",
+      "pick": "NO EDGE",
       "kalshi_gap": 0.7,
-      "best_ev_pct": -0.0
+      "best_ev_pct": -2.8
+    },
+    {
+      "sport": "NFL",
+      "date": "2026-11-29",
+      "kickoff": "2026-11-29T18:00:00Z",
+      "game": "Ravens @ Texans",
+      "pick": "NO EDGE",
+      "kalshi_gap": 0.4,
+      "best_ev_pct": -2.4
+    },
+    {
+      "sport": "NFL",
+      "date": "2026-11-29",
+      "kickoff": "2026-11-29T18:00:00Z",
+      "game": "Giants @ Colts",
+      "pick": "NO EDGE",
+      "kalshi_gap": 0.4,
+      "best_ev_pct": -1.2
+    },
+    {
+      "sport": "NFL",
+      "date": "2026-11-29",
+      "kickoff": "2026-11-29T18:00:00Z",
+      "game": "Titans @ Jaguars",
+      "pick": "NO EDGE",
+      "kalshi_gap": -0.1,
+      "best_ev_pct": -1.6
     },
     {
       "sport": "NFL",
@@ -146,17 +110,8 @@
       "kickoff": "2026-11-29T21:05:00Z",
       "game": "Patriots @ Chargers",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.6,
-      "best_ev_pct": -0.3
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-11-29",
-      "kickoff": "2026-11-29T21:25:00Z",
-      "game": "Seahawks @ 49ers",
-      "pick": "NO EDGE",
-      "kalshi_gap": 0.3,
-      "best_ev_pct": -2.9
+      "kalshi_gap": 0.8,
+      "best_ev_pct": -1.9
     },
     {
       "sport": "NFL",
@@ -164,8 +119,17 @@
       "kickoff": "2026-11-29T21:25:00Z",
       "game": "Commanders @ Cardinals",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.0,
-      "best_ev_pct": -3.3
+      "kalshi_gap": 0.5,
+      "best_ev_pct": -1.7
+    },
+    {
+      "sport": "NFL",
+      "date": "2026-11-29",
+      "kickoff": "2026-11-29T21:25:00Z",
+      "game": "Seahawks @ 49ers",
+      "pick": "NO EDGE",
+      "kalshi_gap": 0.2,
+      "best_ev_pct": -1.7
     },
     {
       "sport": "NFL",
@@ -174,7 +138,7 @@
       "game": "Raiders @ Browns",
       "pick": "NO EDGE",
       "kalshi_gap": 0.3,
-      "best_ev_pct": 1.3
+      "best_ev_pct": -0.7
     },
     {
       "sport": "NFL",
@@ -182,17 +146,17 @@
       "kickoff": "2026-12-01T01:15:00Z",
       "game": "Panthers @ Buccaneers",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.3,
-      "best_ev_pct": -2.1
+      "kalshi_gap": 0.1,
+      "best_ev_pct": -2.0
     },
     {
       "sport": "NFL",
       "date": "2026-12-03",
       "kickoff": "2026-12-04T01:15:00Z",
       "game": "Chiefs @ Rams",
-      "pick": "Chiefs +1.5",
-      "kalshi_gap": 0.4,
-      "best_ev_pct": 7.8
+      "pick": "NO EDGE",
+      "kalshi_gap": 1.6,
+      "best_ev_pct": 1.4
     },
     {
       "sport": "CFB",
@@ -378,28 +342,28 @@
       "sport": "NFL",
       "date": "2026-12-06",
       "kickoff": "2026-12-06T18:00:00Z",
+      "game": "Lions @ Falcons",
+      "pick": "Falcons ML (Kalshi 32\u00a2)",
+      "kalshi_gap": 4.1,
+      "best_ev_pct": -1.8
+    },
+    {
+      "sport": "NFL",
+      "date": "2026-12-06",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "game": "Chargers @ Buccaneers",
+      "pick": "NO EDGE",
+      "kalshi_gap": 2.1,
+      "best_ev_pct": -0.4
+    },
+    {
+      "sport": "NFL",
+      "date": "2026-12-06",
+      "kickoff": "2026-12-06T18:00:00Z",
       "game": "Jaguars @ Bears",
       "pick": "NO EDGE",
       "kalshi_gap": 1.8,
       "best_ev_pct": -1.9
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-12-06",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "game": "Commanders @ Titans",
-      "pick": "NO EDGE",
-      "kalshi_gap": 1.8,
-      "best_ev_pct": -1.7
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-12-06",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "game": "Lions @ Falcons",
-      "pick": "NO EDGE",
-      "kalshi_gap": 1.6,
-      "best_ev_pct": -1.8
     },
     {
       "sport": "NFL",
@@ -414,10 +378,10 @@
       "sport": "NFL",
       "date": "2026-12-06",
       "kickoff": "2026-12-06T18:00:00Z",
-      "game": "Chargers @ Buccaneers",
+      "game": "Commanders @ Titans",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.6,
-      "best_ev_pct": -0.4
+      "kalshi_gap": 0.8,
+      "best_ev_pct": -1.7
     },
     {
       "sport": "NFL",
@@ -434,17 +398,8 @@
       "kickoff": "2026-12-06T21:05:00Z",
       "game": "Eagles @ Cardinals",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.3,
+      "kalshi_gap": 0.8,
       "best_ev_pct": -2.5
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-12-06",
-      "kickoff": "2026-12-06T21:25:00Z",
-      "game": "Panthers @ Vikings",
-      "pick": "NO EDGE",
-      "kalshi_gap": 1.8,
-      "best_ev_pct": -0.1
     },
     {
       "sport": "NFL",
@@ -457,11 +412,20 @@
     },
     {
       "sport": "NFL",
+      "date": "2026-12-06",
+      "kickoff": "2026-12-06T21:25:00Z",
+      "game": "Panthers @ Vikings",
+      "pick": "NO EDGE",
+      "kalshi_gap": 0.6,
+      "best_ev_pct": -0.6
+    },
+    {
+      "sport": "NFL",
       "date": "2026-12-07",
       "kickoff": "2026-12-08T01:15:00Z",
       "game": "Cowboys @ Seahawks",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.2,
+      "kalshi_gap": 0.7,
       "best_ev_pct": 0.8
     },
     {
@@ -751,9 +715,9 @@
       "label": "0-6 \u00b7 -6.0u"
     },
     "CFB": {
-      "record": "1-21",
-      "units": -5.0,
-      "label": "1-21 \u00b7 -5.0u"
+      "record": "1-24",
+      "units": -8.0,
+      "label": "1-24 \u00b7 -8.0u"
     },
     "UFC": {
       "record": "0-0",
@@ -761,26 +725,12 @@
       "label": "0-0 \u00b7 +0.0u"
     },
     "overall": {
-      "record": "1-27",
-      "units": -11.0,
-      "label": "1-27 \u00b7 -11.0u"
+      "record": "1-30",
+      "units": -14.0,
+      "label": "1-30 \u00b7 -14.0u"
     }
   },
-  "longshots": [
-    {
-      "sport": "CFB",
-      "date": "2026-11-28",
-      "kickoff": "2026-11-29T04:00:00Z",
-      "game": "Sacramento State Hornets @ Hawaii Rainbow Warriors",
-      "pick": "Sacramento State Hornets ML +475",
-      "team": "Sacramento State Hornets",
-      "price": 475,
-      "book": "BetRivers",
-      "ev_pct": 2.6,
-      "fair_odds": 460,
-      "locked": true
-    }
-  ],
+  "longshots": [],
   "closing_value": [
     {
       "pick": "Kentucky Wildcats +2.5",
@@ -1051,76 +1001,10 @@
   ],
   "chip_records": {
     "NFL": "5-5",
-    "CFB": "11-11",
-    "overall": "16-16"
+    "CFB": "11-13",
+    "overall": "16-18"
   },
   "chip_lines": [
-    {
-      "sport": "CFB",
-      "date": "2026-11-28",
-      "kickoff": "2026-11-29T02:30:00Z",
-      "game": "Texas State Bobcats @ Utah State Aggies",
-      "home": "Utah State Aggies",
-      "away": "Texas State Bobcats",
-      "vegas_home_spread": 7.5,
-      "chip_home_spread": 8.5,
-      "diff": -1.0,
-      "total": 52.5,
-      "chip_score": {
-        "Utah State Aggies": 22,
-        "Texas State Bobcats": 30
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-11-28",
-      "kickoff": "2026-11-29T02:30:00Z",
-      "game": "Baylor Bears @ Houston Cougars",
-      "home": "Houston Cougars",
-      "away": "Baylor Bears",
-      "vegas_home_spread": -3.5,
-      "chip_home_spread": -1.5,
-      "diff": -2.0,
-      "total": 56.5,
-      "chip_score": {
-        "Houston Cougars": 29,
-        "Baylor Bears": 28
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-11-28",
-      "kickoff": "2026-11-29T03:00:00Z",
-      "game": "Oregon State Beavers @ Fresno State Bulldogs",
-      "home": "Fresno State Bulldogs",
-      "away": "Oregon State Beavers",
-      "vegas_home_spread": -2.5,
-      "chip_home_spread": -1.5,
-      "diff": -1.0,
-      "total": 59.0,
-      "chip_score": {
-        "Fresno State Bulldogs": 30,
-        "Oregon State Beavers": 29
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
     {
       "sport": "NFL",
       "date": "2026-11-29",
@@ -1131,17 +1015,39 @@
       "vegas_home_spread": -9.5,
       "chip_home_spread": -9.5,
       "diff": 0.0,
-      "total": 45.3,
+      "total": 46.5,
       "chip_score": {
-        "Cincinnati Bengals": 27,
+        "Cincinnati Bengals": 28,
         "New Orleans Saints": 18
       },
       "pick": "PASS",
       "upset": false,
       "upset_team": null,
       "injuries": [],
-      "weather": "WIND 13 MPH \u00b7 RAIN",
+      "weather": "RAIN",
       "locked": false
+    },
+    {
+      "sport": "NFL",
+      "date": "2026-11-29",
+      "kickoff": "2026-11-29T18:00:00Z",
+      "game": "Jets @ Dolphins",
+      "home": "Miami Dolphins",
+      "away": "New York Jets",
+      "vegas_home_spread": 6.0,
+      "chip_home_spread": 0.0,
+      "diff": 6.0,
+      "total": 40.0,
+      "chip_score": {
+        "Miami Dolphins": 20,
+        "New York Jets": 20
+      },
+      "pick": "Dolphins +6",
+      "upset": false,
+      "upset_team": null,
+      "injuries": [],
+      "weather": null,
+      "locked": true
     },
     {
       "sport": "NFL",
@@ -1157,50 +1063,6 @@
       "chip_score": {
         "Minnesota Vikings": 23,
         "Atlanta Falcons": 19
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-11-29",
-      "kickoff": "2026-11-29T18:00:00Z",
-      "game": "Titans @ Jaguars",
-      "home": "Jacksonville Jaguars",
-      "away": "Tennessee Titans",
-      "vegas_home_spread": -14.0,
-      "chip_home_spread": -14.5,
-      "diff": 0.5,
-      "total": 48.0,
-      "chip_score": {
-        "Jacksonville Jaguars": 31,
-        "Tennessee Titans": 17
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-11-29",
-      "kickoff": "2026-11-29T18:00:00Z",
-      "game": "Giants @ Colts",
-      "home": "Indianapolis Colts",
-      "away": "New York Giants",
-      "vegas_home_spread": 5.5,
-      "chip_home_spread": 7.0,
-      "diff": -1.5,
-      "total": 41.5,
-      "chip_score": {
-        "Indianapolis Colts": 17,
-        "New York Giants": 24
       },
       "pick": "PASS",
       "upset": false,
@@ -1235,23 +1097,45 @@
       "sport": "NFL",
       "date": "2026-11-29",
       "kickoff": "2026-11-29T18:00:00Z",
-      "game": "Jets @ Dolphins",
-      "home": "Miami Dolphins",
-      "away": "New York Jets",
-      "vegas_home_spread": 5.5,
-      "chip_home_spread": 0.0,
-      "diff": 5.5,
-      "total": 40.0,
+      "game": "Giants @ Colts",
+      "home": "Indianapolis Colts",
+      "away": "New York Giants",
+      "vegas_home_spread": 4.5,
+      "chip_home_spread": 7.0,
+      "diff": -2.5,
+      "total": 42.0,
       "chip_score": {
-        "Miami Dolphins": 20,
-        "New York Jets": 20
+        "Indianapolis Colts": 18,
+        "New York Giants": 24
       },
-      "pick": "Dolphins +5.5",
+      "pick": "PASS",
       "upset": false,
       "upset_team": null,
       "injuries": [],
       "weather": null,
-      "locked": true
+      "locked": false
+    },
+    {
+      "sport": "NFL",
+      "date": "2026-11-29",
+      "kickoff": "2026-11-29T18:00:00Z",
+      "game": "Titans @ Jaguars",
+      "home": "Jacksonville Jaguars",
+      "away": "Tennessee Titans",
+      "vegas_home_spread": -13.5,
+      "chip_home_spread": -14.5,
+      "diff": 1.0,
+      "total": 47.0,
+      "chip_score": {
+        "Jacksonville Jaguars": 31,
+        "Tennessee Titans": 16
+      },
+      "pick": "PASS",
+      "upset": false,
+      "upset_team": null,
+      "injuries": [],
+      "weather": null,
+      "locked": false
     },
     {
       "sport": "NFL",
@@ -1263,7 +1147,7 @@
       "vegas_home_spread": 3.0,
       "chip_home_spread": -2.0,
       "diff": 5.0,
-      "total": 35.5,
+      "total": 36.5,
       "chip_score": {
         "Los Angeles Chargers": 19,
         "New England Patriots": 17
@@ -1277,30 +1161,6 @@
       ],
       "weather": null,
       "locked": true
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-11-29",
-      "kickoff": "2026-11-29T21:25:00Z",
-      "game": "Seahawks @ 49ers",
-      "home": "San Francisco 49ers",
-      "away": "Seattle Seahawks",
-      "vegas_home_spread": 1.5,
-      "chip_home_spread": 1.5,
-      "diff": 0.0,
-      "total": 39.9,
-      "chip_score": {
-        "San Francisco 49ers": 19,
-        "Seattle Seahawks": 21
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [
-        "QB B.Purdy OUT (-8.0)"
-      ],
-      "weather": "WIND 12 MPH",
-      "locked": false
     },
     {
       "sport": "NFL",
@@ -1322,6 +1182,30 @@
       "upset_team": null,
       "injuries": [],
       "weather": null,
+      "locked": false
+    },
+    {
+      "sport": "NFL",
+      "date": "2026-11-29",
+      "kickoff": "2026-11-29T21:25:00Z",
+      "game": "Seahawks @ 49ers",
+      "home": "San Francisco 49ers",
+      "away": "Seattle Seahawks",
+      "vegas_home_spread": 1.5,
+      "chip_home_spread": 1.5,
+      "diff": 0.0,
+      "total": 39.3,
+      "chip_score": {
+        "San Francisco 49ers": 19,
+        "Seattle Seahawks": 20
+      },
+      "pick": "PASS",
+      "upset": false,
+      "upset_team": null,
+      "injuries": [
+        "QB B.Purdy OUT (-8.0)"
+      ],
+      "weather": "WIND 14 MPH",
       "locked": false
     },
     {
@@ -1504,50 +1388,6 @@
       "sport": "NFL",
       "date": "2026-12-06",
       "kickoff": "2026-12-06T18:00:00Z",
-      "game": "Jaguars @ Bears",
-      "home": "Chicago Bears",
-      "away": "Jacksonville Jaguars",
-      "vegas_home_spread": -3.0,
-      "chip_home_spread": 1.5,
-      "diff": -4.5,
-      "total": 48.9,
-      "chip_score": {
-        "Chicago Bears": 24,
-        "Jacksonville Jaguars": 25
-      },
-      "pick": "Jaguars +3",
-      "upset": true,
-      "upset_team": "Jacksonville Jaguars",
-      "injuries": [],
-      "weather": "WIND 12 MPH",
-      "locked": false
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-12-06",
-      "kickoff": "2026-12-06T18:00:00Z",
-      "game": "Commanders @ Titans",
-      "home": "Tennessee Titans",
-      "away": "Washington Commanders",
-      "vegas_home_spread": 4.5,
-      "chip_home_spread": 7.5,
-      "diff": -3.0,
-      "total": 47.5,
-      "chip_score": {
-        "Tennessee Titans": 20,
-        "Washington Commanders": 28
-      },
-      "pick": "Commanders -4.5",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-12-06",
-      "kickoff": "2026-12-06T18:00:00Z",
       "game": "Lions @ Falcons",
       "home": "Atlanta Falcons",
       "away": "Detroit Lions",
@@ -1562,6 +1402,52 @@
       "pick": "PASS",
       "upset": false,
       "upset_team": null,
+      "injuries": [],
+      "weather": null,
+      "locked": false
+    },
+    {
+      "sport": "NFL",
+      "date": "2026-12-06",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "game": "Chargers @ Buccaneers",
+      "home": "Tampa Bay Buccaneers",
+      "away": "Los Angeles Chargers",
+      "vegas_home_spread": -5.5,
+      "chip_home_spread": -10.0,
+      "diff": 4.5,
+      "total": 40.5,
+      "chip_score": {
+        "Tampa Bay Buccaneers": 25,
+        "Los Angeles Chargers": 15
+      },
+      "pick": "Buccaneers -5.5",
+      "upset": false,
+      "upset_team": null,
+      "injuries": [
+        "QB J.Herbert OUT (-1.5)"
+      ],
+      "weather": null,
+      "locked": false
+    },
+    {
+      "sport": "NFL",
+      "date": "2026-12-06",
+      "kickoff": "2026-12-06T18:00:00Z",
+      "game": "Jaguars @ Bears",
+      "home": "Chicago Bears",
+      "away": "Jacksonville Jaguars",
+      "vegas_home_spread": -3.0,
+      "chip_home_spread": 1.5,
+      "diff": -4.5,
+      "total": 50.0,
+      "chip_score": {
+        "Chicago Bears": 24,
+        "Jacksonville Jaguars": 26
+      },
+      "pick": "Jaguars +3",
+      "upset": true,
+      "upset_team": "Jacksonville Jaguars",
       "injuries": [],
       "weather": null,
       "locked": false
@@ -1592,24 +1478,22 @@
       "sport": "NFL",
       "date": "2026-12-06",
       "kickoff": "2026-12-06T18:00:00Z",
-      "game": "Chargers @ Buccaneers",
-      "home": "Tampa Bay Buccaneers",
-      "away": "Los Angeles Chargers",
-      "vegas_home_spread": -5.5,
-      "chip_home_spread": -10.0,
-      "diff": 4.5,
-      "total": 38.5,
+      "game": "Commanders @ Titans",
+      "home": "Tennessee Titans",
+      "away": "Washington Commanders",
+      "vegas_home_spread": 4.5,
+      "chip_home_spread": 7.5,
+      "diff": -3.0,
+      "total": 46.5,
       "chip_score": {
-        "Tampa Bay Buccaneers": 24,
-        "Los Angeles Chargers": 14
+        "Tennessee Titans": 20,
+        "Washington Commanders": 27
       },
-      "pick": "Buccaneers -5.5",
+      "pick": "Commanders -4.5",
       "upset": false,
       "upset_team": null,
-      "injuries": [
-        "QB J.Herbert OUT (-1.5)"
-      ],
-      "weather": "WIND 15 MPH",
+      "injuries": [],
+      "weather": null,
       "locked": false
     },
     {
@@ -1660,28 +1544,6 @@
       "sport": "NFL",
       "date": "2026-12-06",
       "kickoff": "2026-12-06T21:25:00Z",
-      "game": "Panthers @ Vikings",
-      "home": "Minnesota Vikings",
-      "away": "Carolina Panthers",
-      "vegas_home_spread": -5.0,
-      "chip_home_spread": -2.5,
-      "diff": -2.5,
-      "total": 42.5,
-      "chip_score": {
-        "Minnesota Vikings": 22,
-        "Carolina Panthers": 20
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-12-06",
-      "kickoff": "2026-12-06T21:25:00Z",
       "game": "Bills @ Patriots",
       "home": "New England Patriots",
       "away": "Buffalo Bills",
@@ -1699,6 +1561,28 @@
       "injuries": [
         "QB D.Maye OUT (-7.6)"
       ],
+      "weather": null,
+      "locked": false
+    },
+    {
+      "sport": "NFL",
+      "date": "2026-12-06",
+      "kickoff": "2026-12-06T21:25:00Z",
+      "game": "Panthers @ Vikings",
+      "home": "Minnesota Vikings",
+      "away": "Carolina Panthers",
+      "vegas_home_spread": -4.5,
+      "chip_home_spread": -2.5,
+      "diff": -2.0,
+      "total": 42.5,
+      "chip_score": {
+        "Minnesota Vikings": 22,
+        "Carolina Panthers": 20
+      },
+      "pick": "PASS",
+      "upset": false,
+      "upset_team": null,
+      "injuries": [],
       "weather": null,
       "locked": false
     },
@@ -1797,7 +1681,7 @@
   ],
   "updated": {
     "UFC": "2026-11-28T14:55:15+00:00",
-    "NFL": "2026-11-29T02:19:56+00:00",
+    "NFL": "2026-11-29T14:57:56+00:00",
     "CFB": "2026-11-28T14:55:15+00:00"
   }
 }
