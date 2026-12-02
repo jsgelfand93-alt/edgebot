@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:50:18+00:00",
+  "generated_at": "2026-12-02T17:11:06+00:00",
   "rules": {
     "kalshi_gap_pts": 3.0,
     "best_price_min_ev_pct": 2.0
@@ -26,8 +26,48 @@
       "label": "4-3 \u00b7 +0.7u"
     }
   },
-  "picks": [],
+  "picks": [
+    {
+      "sport": "CFB",
+      "date": "2026-12-12",
+      "kickoff": "2026-12-12T20:00:00Z",
+      "game": "Navy Midshipmen @ Army Black Knights",
+      "pick": "Army Black Knights +1.5",
+      "kind": "price",
+      "team": "Army Black Knights",
+      "fair_pct": 51,
+      "fair_spread": -1.0,
+      "line": 1.5,
+      "price": -120,
+      "book": "FanDuel",
+      "ev_pct": 2.7,
+      "kalshi_pct": 52,
+      "kalshi_gap": -1.1,
+      "locked": false,
+      "books": 4,
+      "fair_odds": -104,
+      "close_ev_pct": null
+    }
+  ],
   "slate": [
+    {
+      "sport": "UFC",
+      "date": "2026-12-03",
+      "kickoff": "2026-12-04T01:00:00Z",
+      "game": "Andrew Tackett @ Chris Wojcik",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-03",
+      "kickoff": "2026-12-04T01:00:00Z",
+      "game": "Kody Steele @ Matheus Camilo",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
     {
       "sport": "NFL",
       "date": "2026-12-03",
@@ -40,11 +80,29 @@
     {
       "sport": "CFB",
       "date": "2026-12-04",
+      "kickoff": "2026-12-04T23:00:00Z",
+      "game": "Jacksonville State Gamecocks @ Liberty Flames",
+      "pick": "NO EDGE",
+      "kalshi_gap": 1.4,
+      "best_ev_pct": -3.4
+    },
+    {
+      "sport": "CFB",
+      "date": "2026-12-04",
+      "kickoff": "2026-12-05T00:00:00Z",
+      "game": "Louisiana Tech Bulldogs @ Georgia Southern Eagles",
+      "pick": "NO EDGE",
+      "kalshi_gap": 0.3,
+      "best_ev_pct": -3.1
+    },
+    {
+      "sport": "CFB",
+      "date": "2026-12-04",
       "kickoff": "2026-12-05T01:00:00Z",
       "game": "San Diego State Aztecs @ Boise State Broncos",
       "pick": "NO EDGE",
-      "kalshi_gap": 2.7,
-      "best_ev_pct": null
+      "kalshi_gap": 1.3,
+      "best_ev_pct": -2.2
     },
     {
       "sport": "CFB",
@@ -52,8 +110,17 @@
       "kickoff": "2026-12-05T01:00:00Z",
       "game": "Texas Tech Red Raiders @ Utah Utes",
       "pick": "NO EDGE",
-      "kalshi_gap": 2.5,
-      "best_ev_pct": null
+      "kalshi_gap": 0.2,
+      "best_ev_pct": -0.8
+    },
+    {
+      "sport": "CFB",
+      "date": "2026-12-04",
+      "kickoff": "2026-12-05T02:00:00Z",
+      "game": "North Dakota State Bison @ New Mexico Lobos",
+      "pick": "NO EDGE",
+      "kalshi_gap": 0.3,
+      "best_ev_pct": -1.3
     },
     {
       "sport": "UFC",
@@ -61,26 +128,8 @@
       "kickoff": "2026-12-05T15:00:00Z",
       "game": "Abdul Hussein @ Enrique Hecher Sosa",
       "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": -3.0
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-05",
-      "kickoff": "2026-12-05T15:00:00Z",
-      "game": "Mairon Santos @ Akbar Abdullaev",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": -4.1
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-05",
-      "kickoff": "2026-12-05T15:00:00Z",
-      "game": "Bruno Silva @ Jafel Filho",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": -2.1
+      "kalshi_gap": 1.9,
+      "best_ev_pct": -2.5
     },
     {
       "sport": "UFC",
@@ -88,17 +137,8 @@
       "kickoff": "2026-12-05T15:00:00Z",
       "game": "Mateusz Rebecki @ Elves Brenner",
       "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": -2.2
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-05",
-      "kickoff": "2026-12-05T15:00:00Z",
-      "game": "Luke Riley @ Gabriel Santos",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": -2.6
+      "kalshi_gap": 1.2,
+      "best_ev_pct": -1.9
     },
     {
       "sport": "UFC",
@@ -106,17 +146,8 @@
       "kickoff": "2026-12-05T15:00:00Z",
       "game": "Magomed Tuchalov @ Ion Cutelaba",
       "pick": "NO EDGE",
-      "kalshi_gap": null,
+      "kalshi_gap": 1.2,
       "best_ev_pct": -2.9
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-05",
-      "kickoff": "2026-12-05T15:00:00Z",
-      "game": "Levan Chokheli @ Islam Dulatov",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": -1.2
     },
     {
       "sport": "UFC",
@@ -124,8 +155,35 @@
       "kickoff": "2026-12-05T15:00:00Z",
       "game": "Uran Satybaldiev @ Ivan Gnizditskiy",
       "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": -4.1
+      "kalshi_gap": 1.2,
+      "best_ev_pct": -3.8
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-05",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "game": "Levan Chokheli @ Islam Dulatov",
+      "pick": "NO EDGE",
+      "kalshi_gap": 1.0,
+      "best_ev_pct": -3.5
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-05",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "game": "Mairon Santos @ Akbar Abdullaev",
+      "pick": "NO EDGE",
+      "kalshi_gap": 0.8,
+      "best_ev_pct": -4.3
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-05",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "game": "Bruno Silva @ Jafel Filho",
+      "pick": "NO EDGE",
+      "kalshi_gap": 0.8,
+      "best_ev_pct": -1.2
     },
     {
       "sport": "UFC",
@@ -133,26 +191,8 @@
       "kickoff": "2026-12-05T15:00:00Z",
       "game": "Marco Tulio Silva @ Jun Yong Park",
       "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": -3.2
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-05",
-      "kickoff": "2026-12-05T15:00:00Z",
-      "game": "Sergey Spivak @ Mario Pinto",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": -2.5
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-05",
-      "kickoff": "2026-12-05T15:00:00Z",
-      "game": "Modestino Rodrigues @ Matthieu Duclos",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": -2.5
+      "kalshi_gap": 0.6,
+      "best_ev_pct": -2.2
     },
     {
       "sport": "UFC",
@@ -160,16 +200,61 @@
       "kickoff": "2026-12-05T15:00:00Z",
       "game": "Pavel Andrusca @ Mehemmedeli Osmanli",
       "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": -2.8
+      "kalshi_gap": 0.6,
+      "best_ev_pct": -3.5
     },
     {
       "sport": "UFC",
       "date": "2026-12-05",
-      "kickoff": "2026-12-05T16:15:00Z",
-      "game": "Matthieu Letho @ Modestino Rodrigues",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "game": "Modestino Rodrigues @ Matthieu Duclos",
+      "pick": "NO EDGE",
+      "kalshi_gap": 0.5,
+      "best_ev_pct": 0.4
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-05",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "game": "Harun Uzun @ Aleksandar Stefanovic",
       "pick": "NO EDGE",
       "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-05",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "game": "Robert Bryczek @ Anvarbek Daniyalbekov",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": -3.7
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-05",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "game": "Luke Riley @ Gabriel Santos",
+      "pick": "NO EDGE",
+      "kalshi_gap": 0.0,
+      "best_ev_pct": -2.3
+    },
+    {
+      "sport": "CFB",
+      "date": "2026-12-05",
+      "kickoff": "2026-12-05T17:00:00Z",
+      "game": "Toledo Rockets @ Buffalo Bulls",
+      "pick": "NO EDGE",
+      "kalshi_gap": 1.0,
+      "best_ev_pct": -0.7
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-05",
+      "kickoff": "2026-12-05T17:00:00Z",
+      "game": "Matthieu Letho @ Modestino Rodrigues",
+      "pick": "NO EDGE",
+      "kalshi_gap": 0.6,
       "best_ev_pct": null
     },
     {
@@ -178,16 +263,34 @@
       "kickoff": "2026-12-05T17:00:00Z",
       "game": "Wake Forest Demon Deacons @ Miami Hurricanes",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.1,
-      "best_ev_pct": -2.5
+      "kalshi_gap": 0.4,
+      "best_ev_pct": -0.0
     },
     {
-      "sport": "CFB",
+      "sport": "UFC",
       "date": "2026-12-05",
-      "kickoff": "2026-12-05T17:00:00Z",
-      "game": "Toledo Rockets @ Buffalo Bulls",
+      "kickoff": "2026-12-05T18:35:00Z",
+      "game": "Morgann Gbolou @ Chris Morris",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.9,
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-05",
+      "kickoff": "2026-12-05T19:35:00Z",
+      "game": "Lewis Urquhart @ Geoff Pavey",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-05",
+      "kickoff": "2026-12-05T20:15:00Z",
+      "game": "Leon Aliu @ Chris Bungard",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
       "best_ev_pct": null
     },
     {
@@ -196,8 +299,17 @@
       "kickoff": "2026-12-05T20:15:00Z",
       "game": "Yaroslav Amosov @ Ian Garry",
       "pick": "NO EDGE",
+      "kalshi_gap": -0.4,
+      "best_ev_pct": -1.9
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-05",
+      "kickoff": "2026-12-05T20:40:00Z",
+      "game": "Cristiano Oliveira @ Stevie Lee",
+      "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": -3.0
+      "best_ev_pct": null
     },
     {
       "sport": "UFC",
@@ -205,8 +317,8 @@
       "kickoff": "2026-12-05T20:45:00Z",
       "game": "Shara Magomedov @ Israel Adesanya",
       "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": -2.4
+      "kalshi_gap": 1.7,
+      "best_ev_pct": -2.6
     },
     {
       "sport": "CFB",
@@ -214,8 +326,53 @@
       "kickoff": "2026-12-05T21:00:00Z",
       "game": "Texas Longhorns @ Georgia Bulldogs",
       "pick": "NO EDGE",
-      "kalshi_gap": -0.2,
+      "kalshi_gap": 0.3,
+      "best_ev_pct": -1.8
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-05",
+      "kickoff": "2026-12-05T21:05:00Z",
+      "game": "Alexander O'Sullivan @ Milad Ahady",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
       "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-05",
+      "kickoff": "2026-12-05T22:20:00Z",
+      "game": "Farshad Nazarnia @ Justin Burlinson",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-05",
+      "kickoff": "2026-12-05T22:45:00Z",
+      "game": "Gavin Hughes @ George Hardwick",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "CFB",
+      "date": "2026-12-05",
+      "kickoff": "2026-12-06T01:00:00Z",
+      "game": "North Texas Mean Green @ UTSA Roadrunners",
+      "pick": "NO EDGE",
+      "kalshi_gap": 0.3,
+      "best_ev_pct": -2.2
+    },
+    {
+      "sport": "CFB",
+      "date": "2026-12-05",
+      "kickoff": "2026-12-06T01:00:00Z",
+      "game": "UCLA Bruins @ Indiana Hoosiers",
+      "pick": "NO EDGE",
+      "kalshi_gap": 0.2,
+      "best_ev_pct": -2.6
     },
     {
       "sport": "NFL",
@@ -344,13 +501,40 @@
       "best_ev_pct": null
     },
     {
+      "sport": "CFB",
+      "date": "2026-12-12",
+      "kickoff": "2026-12-12T20:00:00Z",
+      "game": "Navy Midshipmen @ Army Black Knights",
+      "pick": "Army Black Knights +1.5",
+      "kalshi_gap": 1.1,
+      "best_ev_pct": 2.7
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-12",
+      "kickoff": "2026-12-13T00:00:00Z",
+      "game": "Charles Johnson @ Brandon Moreno",
+      "pick": "NO EDGE",
+      "kalshi_gap": 1.7,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-12",
+      "kickoff": "2026-12-13T00:00:00Z",
+      "game": "Ethyn Ewing @ Kyler Phillips",
+      "pick": "NO EDGE",
+      "kalshi_gap": 0.1,
+      "best_ev_pct": null
+    },
+    {
       "sport": "UFC",
       "date": "2026-12-12",
       "kickoff": "2026-12-13T03:30:00Z",
       "game": "Alex Pereira @ Sergey Pavlovich",
       "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
+      "kalshi_gap": 1.7,
+      "best_ev_pct": 0.2
     },
     {
       "sport": "UFC",
@@ -358,8 +542,8 @@
       "kickoff": "2026-12-13T04:00:00Z",
       "game": "Diego Lopes @ Charles Oliveira",
       "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": -3.4
+      "kalshi_gap": 1.1,
+      "best_ev_pct": -1.4
     },
     {
       "sport": "NFL",
@@ -561,17 +745,8 @@
     },
     {
       "sport": "UFC",
-      "date": "2027-01-12",
-      "kickoff": "2027-01-13T03:00:00Z",
-      "game": "Alex Pereira @ Sergey Pavlovich",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
       "date": "2027-01-23",
-      "kickoff": "2027-01-23T23:00:00Z",
+      "kickoff": "2027-01-24T01:00:00Z",
       "game": "Sean Brady @ Gabriel Bonfim",
       "pick": "NO EDGE",
       "kalshi_gap": null,
@@ -584,7 +759,7 @@
       "game": "Michael Morales @ Carlos Prates",
       "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": -0.0
+      "best_ev_pct": -1.8
     },
     {
       "sport": "UFC",
@@ -1124,17 +1299,61 @@
     {
       "sport": "CFB",
       "date": "2026-12-04",
+      "kickoff": "2026-12-04T23:00:00Z",
+      "game": "Jacksonville State Gamecocks @ Liberty Flames",
+      "home": "Liberty Flames",
+      "away": "Jacksonville State Gamecocks",
+      "vegas_home_spread": -13.0,
+      "chip_home_spread": -11.0,
+      "diff": -2.0,
+      "total": 51.0,
+      "chip_score": {
+        "Liberty Flames": 31,
+        "Jacksonville State Gamecocks": 20
+      },
+      "pick": "PASS",
+      "upset": false,
+      "upset_team": null,
+      "injuries": [],
+      "weather": null,
+      "locked": false
+    },
+    {
+      "sport": "CFB",
+      "date": "2026-12-04",
+      "kickoff": "2026-12-05T00:00:00Z",
+      "game": "Louisiana Tech Bulldogs @ Georgia Southern Eagles",
+      "home": "Georgia Southern Eagles",
+      "away": "Louisiana Tech Bulldogs",
+      "vegas_home_spread": -2.5,
+      "chip_home_spread": -6.5,
+      "diff": 4.0,
+      "total": 52.5,
+      "chip_score": {
+        "Georgia Southern Eagles": 30,
+        "Louisiana Tech Bulldogs": 23
+      },
+      "pick": "PASS",
+      "upset": false,
+      "upset_team": null,
+      "injuries": [],
+      "weather": null,
+      "locked": false
+    },
+    {
+      "sport": "CFB",
+      "date": "2026-12-04",
       "kickoff": "2026-12-05T01:00:00Z",
       "game": "San Diego State Aztecs @ Boise State Broncos",
       "home": "Boise State Broncos",
       "away": "San Diego State Aztecs",
-      "vegas_home_spread": -15.5,
-      "chip_home_spread": -10.0,
-      "diff": -5.5,
-      "total": 58.0,
+      "vegas_home_spread": -17.0,
+      "chip_home_spread": -12.0,
+      "diff": -5.0,
+      "total": 57.5,
       "chip_score": {
-        "Boise State Broncos": 34,
-        "San Diego State Aztecs": 24
+        "Boise State Broncos": 35,
+        "San Diego State Aztecs": 23
       },
       "pick": "PASS",
       "upset": false,
@@ -1151,12 +1370,34 @@
       "home": "Utah Utes",
       "away": "Texas Tech Red Raiders",
       "vegas_home_spread": -2.5,
-      "chip_home_spread": -3.5,
-      "diff": 1.0,
-      "total": 59.5,
+      "chip_home_spread": -4.0,
+      "diff": 1.5,
+      "total": 61.5,
       "chip_score": {
-        "Utah Utes": 32,
-        "Texas Tech Red Raiders": 28
+        "Utah Utes": 33,
+        "Texas Tech Red Raiders": 29
+      },
+      "pick": "PASS",
+      "upset": false,
+      "upset_team": null,
+      "injuries": [],
+      "weather": null,
+      "locked": false
+    },
+    {
+      "sport": "CFB",
+      "date": "2026-12-04",
+      "kickoff": "2026-12-05T02:00:00Z",
+      "game": "North Dakota State Bison @ New Mexico Lobos",
+      "home": "New Mexico Lobos",
+      "away": "North Dakota State Bison",
+      "vegas_home_spread": -7.0,
+      "chip_home_spread": -7.0,
+      "diff": 0.0,
+      "total": 39.5,
+      "chip_score": {
+        "New Mexico Lobos": 23,
+        "North Dakota State Bison": 16
       },
       "pick": "PASS",
       "upset": false,
@@ -1169,20 +1410,20 @@
       "sport": "CFB",
       "date": "2026-12-05",
       "kickoff": "2026-12-05T17:00:00Z",
-      "game": "Wake Forest Demon Deacons @ Miami Hurricanes",
-      "home": "Miami Hurricanes",
-      "away": "Wake Forest Demon Deacons",
-      "vegas_home_spread": -2.5,
-      "chip_home_spread": 3.5,
-      "diff": -6.0,
-      "total": 57.5,
+      "game": "Toledo Rockets @ Buffalo Bulls",
+      "home": "Buffalo Bulls",
+      "away": "Toledo Rockets",
+      "vegas_home_spread": 7.5,
+      "chip_home_spread": -1.0,
+      "diff": 8.5,
+      "total": 49.0,
       "chip_score": {
-        "Miami Hurricanes": 27,
-        "Wake Forest Demon Deacons": 30
+        "Buffalo Bulls": 25,
+        "Toledo Rockets": 24
       },
-      "pick": "Wake Forest Demon Deacons +2.5",
+      "pick": "Buffalo Bulls +7.5",
       "upset": true,
-      "upset_team": "Wake Forest Demon Deacons",
+      "upset_team": "Buffalo Bulls",
       "injuries": [],
       "weather": null,
       "locked": false
@@ -1191,20 +1432,20 @@
       "sport": "CFB",
       "date": "2026-12-05",
       "kickoff": "2026-12-05T17:00:00Z",
-      "game": "Toledo Rockets @ Buffalo Bulls",
-      "home": "Buffalo Bulls",
-      "away": "Toledo Rockets",
-      "vegas_home_spread": 7.0,
-      "chip_home_spread": -0.5,
-      "diff": 7.5,
-      "total": 50.0,
+      "game": "Wake Forest Demon Deacons @ Miami Hurricanes",
+      "home": "Miami Hurricanes",
+      "away": "Wake Forest Demon Deacons",
+      "vegas_home_spread": -3.5,
+      "chip_home_spread": 4.0,
+      "diff": -7.5,
+      "total": 57.0,
       "chip_score": {
-        "Buffalo Bulls": 25,
-        "Toledo Rockets": 25
+        "Miami Hurricanes": 26,
+        "Wake Forest Demon Deacons": 30
       },
-      "pick": "Buffalo Bulls +7",
+      "pick": "Wake Forest Demon Deacons +3.5",
       "upset": true,
-      "upset_team": "Buffalo Bulls",
+      "upset_team": "Wake Forest Demon Deacons",
       "injuries": [],
       "weather": null,
       "locked": false
@@ -1216,15 +1457,59 @@
       "game": "Texas Longhorns @ Georgia Bulldogs",
       "home": "Georgia Bulldogs",
       "away": "Texas Longhorns",
-      "vegas_home_spread": -7.5,
-      "chip_home_spread": -10.0,
-      "diff": 2.5,
+      "vegas_home_spread": -9.5,
+      "chip_home_spread": -9.5,
+      "diff": 0.0,
       "total": 44.5,
       "chip_score": {
         "Georgia Bulldogs": 27,
-        "Texas Longhorns": 17
+        "Texas Longhorns": 18
       },
       "pick": "PASS",
+      "upset": false,
+      "upset_team": null,
+      "injuries": [],
+      "weather": null,
+      "locked": false
+    },
+    {
+      "sport": "CFB",
+      "date": "2026-12-05",
+      "kickoff": "2026-12-06T01:00:00Z",
+      "game": "North Texas Mean Green @ UTSA Roadrunners",
+      "home": "UTSA Roadrunners",
+      "away": "North Texas Mean Green",
+      "vegas_home_spread": -7.0,
+      "chip_home_spread": -2.0,
+      "diff": -5.0,
+      "total": 54.5,
+      "chip_score": {
+        "UTSA Roadrunners": 28,
+        "North Texas Mean Green": 26
+      },
+      "pick": "PASS",
+      "upset": false,
+      "upset_team": null,
+      "injuries": [],
+      "weather": null,
+      "locked": false
+    },
+    {
+      "sport": "CFB",
+      "date": "2026-12-05",
+      "kickoff": "2026-12-06T01:00:00Z",
+      "game": "UCLA Bruins @ Indiana Hoosiers",
+      "home": "Indiana Hoosiers",
+      "away": "UCLA Bruins",
+      "vegas_home_spread": -14.0,
+      "chip_home_spread": -8.0,
+      "diff": -6.0,
+      "total": 38.0,
+      "chip_score": {
+        "Indiana Hoosiers": 23,
+        "UCLA Bruins": 15
+      },
+      "pick": "UCLA Bruins +14",
       "upset": false,
       "upset_team": null,
       "injuries": [],
@@ -1544,6 +1829,28 @@
       "locked": false
     },
     {
+      "sport": "CFB",
+      "date": "2026-12-12",
+      "kickoff": "2026-12-12T20:00:00Z",
+      "game": "Navy Midshipmen @ Army Black Knights",
+      "home": "Army Black Knights",
+      "away": "Navy Midshipmen",
+      "vegas_home_spread": -1.0,
+      "chip_home_spread": -4.5,
+      "diff": 3.5,
+      "total": 40.5,
+      "chip_score": {
+        "Army Black Knights": 22,
+        "Navy Midshipmen": 18
+      },
+      "pick": "PASS",
+      "upset": false,
+      "upset_team": null,
+      "injuries": [],
+      "weather": null,
+      "locked": false
+    },
+    {
       "sport": "NFL",
       "date": "2026-12-13",
       "kickoff": "2026-12-13T18:00:00Z",
@@ -1857,45 +2164,17 @@
     }
   ],
   "unmatched_kalshi": [
-    "CFB: Marshall Thundering Herd @ UL Monroe Warhawks",
-    "CFB: Southern Mississippi Golden Eagles @ Old Dominion Monarchs",
-    "CFB: Sacramento State Hornets @ Hawaii Rainbow Warriors",
-    "UFC: Jefferson Andr\u00e9 @ Adam Cullen",
-    "UFC: Owen Cartridge @ Branden Guest",
-    "UFC: Davi Santos @ Connor Wilson",
-    "UFC: Danilo Adreani @ Nathan Fletcher",
-    "UFC: Mario Mingaj @ Emile Vujakovic",
-    "UFC: Gary Rooney @ Sheldon Ryan",
-    "UFC: Jordan Vucenic @ Ieuan Davies",
-    "UFC: Jack Corr @ Jack McCloughlin",
-    "UFC: Jo\u00e3o Ant\u00f4nio @ Jack Humphries",
-    "UFC: Samir Faiddine @ Joe Fields",
-    "UFC: Steffen Rossevatn @ Shay Ingram",
-    "UFC: Stefano Catacoli @ Teddy Adlington-Stringer",
-    "UFC: Dennis Haddad @ Amin Bakkali",
-    "UFC: Anouar Afakir @ Tayfun \u00d6zcan",
-    "UFC: Chahid Hammouti @ Anwar Dira",
-    "UFC: Youssef Khalouta @ Nick Regter",
-    "UFC: Anthony Pettis @ Arman Tsarukyan",
-    "UFC: Cody Garbrandt @ Sergio Pettis",
-    "UFC: Song Yadong @ Henry Cejudo",
-    "UFC: Abdul Hussein @ Enrique Hecher Sosa",
-    "UFC: Mairon Santos @ Akbar Abdullaev",
-    "UFC: Bruno Silva @ Jafel Filho",
-    "UFC: Mateusz Rebecki @ Elves Brenner",
-    "UFC: Luke Riley @ Gabriel Santos",
-    "UFC: Magomed Tuchalov @ Ion Cutelaba",
-    "UFC: Levan Chokheli @ Islam Dulatov",
-    "UFC: Uran Satybaldiev @ Ivan Gnizditskiy",
-    "UFC: Marco Tulio Silva @ Jun Yong Park",
-    "UFC: Sergey Spivak @ Mario Pinto",
-    "UFC: Modestino Rodrigues @ Matthieu Duclos",
-    "UFC: Pavel Andrusca @ Mehemmedeli Osmanli",
-    "UFC: Matthieu Letho @ Modestino Rodrigues",
-    "UFC: Yaroslav Amosov @ Ian Garry",
-    "UFC: Shara Magomedov @ Israel Adesanya",
-    "UFC: Alex Pereira @ Sergey Pavlovich",
-    "UFC: Diego Lopes @ Charles Oliveira",
+    "UFC: Andrew Tackett @ Chris Wojcik",
+    "UFC: Kody Steele @ Matheus Camilo",
+    "UFC: Harun Uzun @ Aleksandar Stefanovic",
+    "UFC: Robert Bryczek @ Anvarbek Daniyalbekov",
+    "UFC: Morgann Gbolou @ Chris Morris",
+    "UFC: Lewis Urquhart @ Geoff Pavey",
+    "UFC: Leon Aliu @ Chris Bungard",
+    "UFC: Cristiano Oliveira @ Stevie Lee",
+    "UFC: Alexander O'Sullivan @ Milad Ahady",
+    "UFC: Farshad Nazarnia @ Justin Burlinson",
+    "UFC: Gavin Hughes @ George Hardwick",
     "UFC: Ilia Topuria @ Justin Gaethje",
     "UFC: Jorge Masvidal @ Conor McGregor",
     "UFC: Alexa Grasso @ Natalia Silva",
@@ -1904,7 +2183,6 @@
     "UFC: Paddy Pimblett @ Max Holloway",
     "UFC: Nassourdine Imavov @ Sean Strickland",
     "UFC: Natalia Silva @ Valentina Shevchenko",
-    "UFC: Alex Pereira @ Sergey Pavlovich",
     "UFC: Sean Brady @ Gabriel Bonfim",
     "UFC: Michael Morales @ Carlos Prates",
     "UFC: Manel Kape @ Joshua Van",
@@ -1927,8 +2205,8 @@
     "UFC: Arman Tsarukyan @ Justin Gaethje"
   ],
   "updated": {
-    "UFC": "2026-11-28T14:55:15+00:00",
+    "UFC": "2026-12-02T17:11:06+00:00",
     "NFL": "2026-12-01T22:50:18+00:00",
-    "CFB": "2026-11-28T14:55:15+00:00"
+    "CFB": "2026-12-02T17:11:06+00:00"
   }
 }
