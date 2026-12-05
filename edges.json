@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:59:56+00:00",
+  "generated_at": "2026-12-05T00:04:27+00:00",
   "rules": {
     "kalshi_gap_pts": 3.0,
     "best_price_min_ev_pct": 2.0
@@ -28,6 +28,27 @@
   },
   "picks": [
     {
+      "sport": "CFB",
+      "date": "2026-12-12",
+      "kickoff": "2026-12-12T20:00:00Z",
+      "game": "Navy Midshipmen @ Army Black Knights",
+      "pick": "Army Black Knights +1.5",
+      "kind": "price",
+      "team": "Army Black Knights",
+      "fair_pct": 51,
+      "fair_spread": -1.0,
+      "line": 1.5,
+      "price": -120,
+      "book": "FanDuel",
+      "ev_pct": 2.7,
+      "kalshi_pct": 52,
+      "kalshi_gap": -0.8,
+      "locked": false,
+      "books": 4,
+      "fair_odds": -105,
+      "close_ev_pct": null
+    },
+    {
       "sport": "UFC",
       "date": "2026-12-12",
       "kickoff": "2026-12-13T02:00:00Z",
@@ -47,83 +68,17 @@
       "books": 1,
       "fair_odds": -128,
       "close_ev_pct": null
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-12-12",
-      "kickoff": "2026-12-12T20:00:00Z",
-      "game": "Navy Midshipmen @ Army Black Knights",
-      "pick": "Army Black Knights +1.5",
-      "kind": "price",
-      "team": "Army Black Knights",
-      "fair_pct": 51,
-      "fair_spread": -1.0,
-      "line": 1.5,
-      "price": -120,
-      "book": "FanDuel",
-      "ev_pct": 2.7,
-      "kalshi_pct": 52,
-      "kalshi_gap": -1.6,
-      "locked": false,
-      "books": 4,
-      "fair_odds": -104,
-      "close_ev_pct": null
     }
   ],
   "slate": [
-    {
-      "sport": "UFC",
-      "date": "2026-12-03",
-      "kickoff": "2026-12-04T01:00:00Z",
-      "game": "Andrew Tackett @ Chris Wojcik",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-03",
-      "kickoff": "2026-12-04T01:00:00Z",
-      "game": "Kody Steele @ Matheus Camilo",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-12-03",
-      "kickoff": "2026-12-04T01:15:00Z",
-      "game": "Chiefs @ Rams",
-      "pick": "NO EDGE",
-      "kalshi_gap": 0.5,
-      "best_ev_pct": -1.8
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-12-04",
-      "kickoff": "2026-12-04T23:00:00Z",
-      "game": "Jacksonville State Gamecocks @ Liberty Flames",
-      "pick": "NO EDGE",
-      "kalshi_gap": 1.2,
-      "best_ev_pct": -2.5
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-12-04",
-      "kickoff": "2026-12-05T00:00:00Z",
-      "game": "Louisiana Tech Bulldogs @ Georgia Southern Eagles",
-      "pick": "NO EDGE",
-      "kalshi_gap": 1.5,
-      "best_ev_pct": 0.3
-    },
     {
       "sport": "CFB",
       "date": "2026-12-04",
       "kickoff": "2026-12-05T01:00:00Z",
       "game": "San Diego State Aztecs @ Boise State Broncos",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.1,
-      "best_ev_pct": -2.6
+      "kalshi_gap": 1.9,
+      "best_ev_pct": -1.2
     },
     {
       "sport": "CFB",
@@ -131,8 +86,8 @@
       "kickoff": "2026-12-05T01:00:00Z",
       "game": "Texas Tech Red Raiders @ Utah Utes",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.5,
-      "best_ev_pct": -2.5
+      "kalshi_gap": 0.7,
+      "best_ev_pct": -1.9
     },
     {
       "sport": "CFB",
@@ -141,7 +96,7 @@
       "game": "North Dakota State Bison @ New Mexico Lobos",
       "pick": "NO EDGE",
       "kalshi_gap": 0.2,
-      "best_ev_pct": -1.6
+      "best_ev_pct": -3.1
     },
     {
       "sport": "UFC",
@@ -203,8 +158,17 @@
       "kickoff": "2026-12-05T17:00:00Z",
       "game": "Toledo Rockets @ Buffalo Bulls",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.4,
-      "best_ev_pct": -1.9
+      "kalshi_gap": 0.6,
+      "best_ev_pct": -1.5
+    },
+    {
+      "sport": "CFB",
+      "date": "2026-12-05",
+      "kickoff": "2026-12-05T17:00:00Z",
+      "game": "Wake Forest Demon Deacons @ Miami Hurricanes",
+      "pick": "NO EDGE",
+      "kalshi_gap": 0.1,
+      "best_ev_pct": -0.6
     },
     {
       "sport": "UFC",
@@ -223,15 +187,6 @@
       "pick": "NO EDGE",
       "kalshi_gap": 0.6,
       "best_ev_pct": null
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-12-05",
-      "kickoff": "2026-12-05T17:00:00Z",
-      "game": "Wake Forest Demon Deacons @ Miami Hurricanes",
-      "pick": "NO EDGE",
-      "kalshi_gap": -0.3,
-      "best_ev_pct": -1.4
     },
     {
       "sport": "UFC",
@@ -356,8 +311,8 @@
       "kickoff": "2026-12-05T21:00:00Z",
       "game": "Texas Longhorns @ Georgia Bulldogs",
       "pick": "NO EDGE",
-      "kalshi_gap": -0.2,
-      "best_ev_pct": 1.6
+      "kalshi_gap": 0.5,
+      "best_ev_pct": -2.9
     },
     {
       "sport": "UFC",
@@ -390,19 +345,19 @@
       "sport": "CFB",
       "date": "2026-12-05",
       "kickoff": "2026-12-06T01:00:00Z",
-      "game": "North Texas Mean Green @ UTSA Roadrunners",
+      "game": "UCLA Bruins @ Indiana Hoosiers",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.6,
-      "best_ev_pct": -2.0
+      "kalshi_gap": 1.2,
+      "best_ev_pct": -2.7
     },
     {
       "sport": "CFB",
       "date": "2026-12-05",
       "kickoff": "2026-12-06T01:00:00Z",
-      "game": "UCLA Bruins @ Indiana Hoosiers",
+      "game": "North Texas Mean Green @ UTSA Roadrunners",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.3,
-      "best_ev_pct": -1.3
+      "kalshi_gap": 0.4,
+      "best_ev_pct": -2.4
     },
     {
       "sport": "NFL",
@@ -536,7 +491,7 @@
       "kickoff": "2026-12-12T20:00:00Z",
       "game": "Navy Midshipmen @ Army Black Knights",
       "pick": "Army Black Knights +1.5",
-      "kalshi_gap": 1.1,
+      "kalshi_gap": 0.3,
       "best_ev_pct": 2.7
     },
     {
@@ -1007,28 +962,15 @@
     {
       "sport": "CFB",
       "date": "2026-12-05",
-      "kickoff": "2026-12-05T21:00:00Z",
-      "game": "Texas Longhorns @ Georgia Bulldogs",
-      "pick": "Texas Longhorns ML +310",
-      "team": "Texas Longhorns",
-      "price": 310,
-      "book": "BetRivers",
-      "ev_pct": 5.5,
-      "fair_odds": 289,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-12-05",
       "kickoff": "2026-12-06T01:00:00Z",
       "game": "UCLA Bruins @ Indiana Hoosiers",
-      "pick": "UCLA Bruins ML +520",
+      "pick": "UCLA Bruins ML +525",
       "team": "UCLA Bruins",
-      "price": 520,
-      "book": "FanDuel",
-      "ev_pct": 3.9,
-      "fair_odds": 497,
-      "locked": false
+      "price": 525,
+      "book": "BetMGM",
+      "ev_pct": 4.5,
+      "fair_odds": 498,
+      "locked": true
     },
     {
       "sport": "NFL",
@@ -1084,6 +1026,13 @@
     }
   ],
   "closing_value": [
+    {
+      "pick": "UCLA Bruins ML +525",
+      "sport": "CFB",
+      "game": "UCLA Bruins @ Indiana Hoosiers",
+      "kind": "longshot",
+      "close_ev_pct": 4.5
+    },
     {
       "pick": "Kentucky Wildcats +2.5",
       "sport": "CFB",
@@ -1358,72 +1307,6 @@
   },
   "chip_lines": [
     {
-      "sport": "NFL",
-      "date": "2026-12-03",
-      "kickoff": "2026-12-04T01:15:00Z",
-      "game": "Chiefs @ Rams",
-      "home": "Los Angeles Rams",
-      "away": "Kansas City Chiefs",
-      "vegas_home_spread": 1.0,
-      "chip_home_spread": 0.0,
-      "diff": 1.0,
-      "total": 43.5,
-      "chip_score": {
-        "Los Angeles Rams": 22,
-        "Kansas City Chiefs": 22
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-12-04",
-      "kickoff": "2026-12-04T23:00:00Z",
-      "game": "Jacksonville State Gamecocks @ Liberty Flames",
-      "home": "Liberty Flames",
-      "away": "Jacksonville State Gamecocks",
-      "vegas_home_spread": -13.5,
-      "chip_home_spread": -10.5,
-      "diff": -3.0,
-      "total": 51.0,
-      "chip_score": {
-        "Liberty Flames": 31,
-        "Jacksonville State Gamecocks": 20
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-12-04",
-      "kickoff": "2026-12-05T00:00:00Z",
-      "game": "Louisiana Tech Bulldogs @ Georgia Southern Eagles",
-      "home": "Georgia Southern Eagles",
-      "away": "Louisiana Tech Bulldogs",
-      "vegas_home_spread": -3.0,
-      "chip_home_spread": -6.0,
-      "diff": 3.0,
-      "total": 52.0,
-      "chip_score": {
-        "Georgia Southern Eagles": 29,
-        "Louisiana Tech Bulldogs": 23
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
       "sport": "CFB",
       "date": "2026-12-04",
       "kickoff": "2026-12-05T01:00:00Z",
@@ -1431,14 +1314,14 @@
       "home": "Boise State Broncos",
       "away": "San Diego State Aztecs",
       "vegas_home_spread": -17.0,
-      "chip_home_spread": -11.0,
-      "diff": -6.0,
-      "total": 57.5,
+      "chip_home_spread": -12.0,
+      "diff": -5.0,
+      "total": 55.5,
       "chip_score": {
         "Boise State Broncos": 34,
-        "San Diego State Aztecs": 23
+        "San Diego State Aztecs": 22
       },
-      "pick": "San Diego State Aztecs +17",
+      "pick": "PASS",
       "upset": false,
       "upset_team": null,
       "injuries": [],
@@ -1452,12 +1335,12 @@
       "game": "Texas Tech Red Raiders @ Utah Utes",
       "home": "Utah Utes",
       "away": "Texas Tech Red Raiders",
-      "vegas_home_spread": -2.5,
-      "chip_home_spread": -3.5,
-      "diff": 1.0,
-      "total": 61.5,
+      "vegas_home_spread": -1.0,
+      "chip_home_spread": -4.5,
+      "diff": 3.5,
+      "total": 62.5,
       "chip_score": {
-        "Utah Utes": 32,
+        "Utah Utes": 34,
         "Texas Tech Red Raiders": 29
       },
       "pick": "PASS",
@@ -1474,13 +1357,13 @@
       "game": "North Dakota State Bison @ New Mexico Lobos",
       "home": "New Mexico Lobos",
       "away": "North Dakota State Bison",
-      "vegas_home_spread": -7.0,
-      "chip_home_spread": -6.5,
-      "diff": -0.5,
-      "total": 39.5,
+      "vegas_home_spread": -9.5,
+      "chip_home_spread": -7.5,
+      "diff": -2.0,
+      "total": 38.0,
       "chip_score": {
         "New Mexico Lobos": 23,
-        "North Dakota State Bison": 16
+        "North Dakota State Bison": 15
       },
       "pick": "PASS",
       "upset": false,
@@ -1497,11 +1380,11 @@
       "home": "Buffalo Bulls",
       "away": "Toledo Rockets",
       "vegas_home_spread": 7.5,
-      "chip_home_spread": -0.5,
-      "diff": 8.0,
-      "total": 49.0,
+      "chip_home_spread": -1.5,
+      "diff": 9.0,
+      "total": 49.5,
       "chip_score": {
-        "Buffalo Bulls": 25,
+        "Buffalo Bulls": 26,
         "Toledo Rockets": 24
       },
       "pick": "Buffalo Bulls +7.5",
@@ -1509,7 +1392,7 @@
       "upset_team": "Buffalo Bulls",
       "injuries": [],
       "weather": null,
-      "locked": false
+      "locked": true
     },
     {
       "sport": "CFB",
@@ -1519,19 +1402,19 @@
       "home": "Miami Hurricanes",
       "away": "Wake Forest Demon Deacons",
       "vegas_home_spread": -3.0,
-      "chip_home_spread": 4.5,
-      "diff": -7.5,
+      "chip_home_spread": 3.5,
+      "diff": -6.5,
       "total": 57.0,
       "chip_score": {
-        "Miami Hurricanes": 26,
-        "Wake Forest Demon Deacons": 31
+        "Miami Hurricanes": 27,
+        "Wake Forest Demon Deacons": 30
       },
       "pick": "Wake Forest Demon Deacons +3",
       "upset": true,
       "upset_team": "Wake Forest Demon Deacons",
       "injuries": [],
       "weather": null,
-      "locked": false
+      "locked": true
     },
     {
       "sport": "CFB",
@@ -1540,35 +1423,13 @@
       "game": "Texas Longhorns @ Georgia Bulldogs",
       "home": "Georgia Bulldogs",
       "away": "Texas Longhorns",
-      "vegas_home_spread": -8.5,
-      "chip_home_spread": -9.0,
-      "diff": 0.5,
-      "total": 44.0,
+      "vegas_home_spread": -8.0,
+      "chip_home_spread": -10.0,
+      "diff": 2.0,
+      "total": 43.5,
       "chip_score": {
-        "Georgia Bulldogs": 26,
-        "Texas Longhorns": 18
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-12-05",
-      "kickoff": "2026-12-06T01:00:00Z",
-      "game": "North Texas Mean Green @ UTSA Roadrunners",
-      "home": "UTSA Roadrunners",
-      "away": "North Texas Mean Green",
-      "vegas_home_spread": -6.5,
-      "chip_home_spread": -1.5,
-      "diff": -5.0,
-      "total": 54.5,
-      "chip_score": {
-        "UTSA Roadrunners": 28,
-        "North Texas Mean Green": 26
+        "Georgia Bulldogs": 27,
+        "Texas Longhorns": 17
       },
       "pick": "PASS",
       "upset": false,
@@ -1585,14 +1446,36 @@
       "home": "Indiana Hoosiers",
       "away": "UCLA Bruins",
       "vegas_home_spread": -14.0,
-      "chip_home_spread": -7.5,
-      "diff": -6.5,
-      "total": 38.0,
+      "chip_home_spread": -8.5,
+      "diff": -5.5,
+      "total": 38.5,
       "chip_score": {
-        "Indiana Hoosiers": 23,
+        "Indiana Hoosiers": 24,
         "UCLA Bruins": 15
       },
-      "pick": "UCLA Bruins +14",
+      "pick": "PASS",
+      "upset": false,
+      "upset_team": null,
+      "injuries": [],
+      "weather": null,
+      "locked": false
+    },
+    {
+      "sport": "CFB",
+      "date": "2026-12-05",
+      "kickoff": "2026-12-06T01:00:00Z",
+      "game": "North Texas Mean Green @ UTSA Roadrunners",
+      "home": "UTSA Roadrunners",
+      "away": "North Texas Mean Green",
+      "vegas_home_spread": -4.5,
+      "chip_home_spread": -2.5,
+      "diff": -2.0,
+      "total": 57.5,
+      "chip_score": {
+        "UTSA Roadrunners": 30,
+        "North Texas Mean Green": 28
+      },
+      "pick": "PASS",
       "upset": false,
       "upset_team": null,
       "injuries": [],
@@ -1915,12 +1798,12 @@
       "home": "Army Black Knights",
       "away": "Navy Midshipmen",
       "vegas_home_spread": -1.0,
-      "chip_home_spread": -4.0,
-      "diff": 3.0,
-      "total": 40.5,
+      "chip_home_spread": -5.0,
+      "diff": 4.0,
+      "total": 39.5,
       "chip_score": {
         "Army Black Knights": 22,
-        "Navy Midshipmen": 18
+        "Navy Midshipmen": 17
       },
       "pick": "PASS",
       "upset": false,
@@ -2245,11 +2128,11 @@
       "home": "Miami (OH) RedHawks",
       "away": "Delaware Blue Hens",
       "vegas_home_spread": -2.5,
-      "chip_home_spread": -4.5,
-      "diff": 2.0,
-      "total": 52.5,
+      "chip_home_spread": -6.0,
+      "diff": 3.5,
+      "total": 54.5,
       "chip_score": {
-        "Miami (OH) RedHawks": 28,
+        "Miami (OH) RedHawks": 30,
         "Delaware Blue Hens": 24
       },
       "pick": "PASS",
@@ -2306,6 +2189,6 @@
   "updated": {
     "UFC": "2026-12-03T00:00:35+00:00",
     "NFL": "2026-12-03T21:59:56+00:00",
-    "CFB": "2026-12-03T00:00:35+00:00"
+    "CFB": "2026-12-05T00:04:27+00:00"
   }
 }
