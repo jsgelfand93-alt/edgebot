@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:12:18+00:00",
+  "generated_at": "2026-12-12T02:56:39+00:00",
   "rules": {
     "kalshi_gap_pts": 3.0,
     "best_price_min_ev_pct": 2.0
@@ -137,17 +137,8 @@
     {
       "sport": "UFC",
       "date": "2026-12-12",
-      "kickoff": "2026-12-12T05:00:00Z",
+      "kickoff": "2026-12-12T19:55:00Z",
       "game": "Benita van Rooij @ Juliet Ukah",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-12",
-      "kickoff": "2026-12-12T05:00:00Z",
-      "game": "Raphael Uchegbu @ Dwight Joseph",
       "pick": "NO EDGE",
       "kalshi_gap": null,
       "best_ev_pct": null
@@ -164,11 +155,20 @@
     {
       "sport": "UFC",
       "date": "2026-12-12",
+      "kickoff": "2026-12-12T20:20:00Z",
+      "game": "Raphael Uchegbu @ Dwight Joseph",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-12",
       "kickoff": "2026-12-12T22:15:00Z",
       "game": "Nilson Rojas @ Roque Conceicao",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.3,
-      "best_ev_pct": -2.6
+      "kalshi_gap": 1.1,
+      "best_ev_pct": -0.4
     },
     {
       "sport": "UFC",
@@ -176,8 +176,8 @@
       "kickoff": "2026-12-12T22:45:00Z",
       "game": "Shanelle Dyer @ Angela Hill",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.2,
-      "best_ev_pct": -1.9
+      "kalshi_gap": 2.2,
+      "best_ev_pct": -1.8
     },
     {
       "sport": "UFC",
@@ -185,8 +185,8 @@
       "kickoff": "2026-12-12T23:15:00Z",
       "game": "John Yannis @ Malcolm Wellmaker",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.3,
-      "best_ev_pct": -1.5
+      "kalshi_gap": 0.0,
+      "best_ev_pct": -3.8
     },
     {
       "sport": "UFC",
@@ -194,26 +194,8 @@
       "kickoff": "2026-12-12T23:45:00Z",
       "game": "Michelle Montague @ Jacqueline Cavalcanti",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.2,
-      "best_ev_pct": -0.4
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-12",
-      "kickoff": "2026-12-13T00:00:00Z",
-      "game": "Cody Haddon @ Chris Gutierrez",
-      "pick": "NO EDGE",
-      "kalshi_gap": 1.6,
-      "best_ev_pct": -4.0
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-12",
-      "kickoff": "2026-12-13T00:00:00Z",
-      "game": "Chase Hooper @ Chris Padilla",
-      "pick": "NO EDGE",
-      "kalshi_gap": 0.6,
-      "best_ev_pct": -3.5
+      "kalshi_gap": 0.3,
+      "best_ev_pct": -0.1
     },
     {
       "sport": "UFC",
@@ -222,7 +204,25 @@
       "game": "Junior Tafa @ Quentin Pasley",
       "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": -3.6
+      "best_ev_pct": -2.8
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-12",
+      "kickoff": "2026-12-13T00:45:00Z",
+      "game": "Cody Haddon @ Chris Gutierrez",
+      "pick": "NO EDGE",
+      "kalshi_gap": 1.8,
+      "best_ev_pct": -3.0
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-12",
+      "kickoff": "2026-12-13T01:15:00Z",
+      "game": "Chase Hooper @ Chris Padilla",
+      "pick": "NO EDGE",
+      "kalshi_gap": 0.7,
+      "best_ev_pct": -3.8
     },
     {
       "sport": "UFC",
@@ -230,8 +230,8 @@
       "kickoff": "2026-12-13T01:45:00Z",
       "game": "Ethyn Ewing @ Kyler Phillips",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.7,
-      "best_ev_pct": -3.6
+      "kalshi_gap": 0.4,
+      "best_ev_pct": -1.7
     },
     {
       "sport": "UFC",
@@ -240,7 +240,7 @@
       "game": "Christopher Ewert @ Damian Pinas",
       "pick": "NO EDGE",
       "kalshi_gap": 0.9,
-      "best_ev_pct": -2.5
+      "best_ev_pct": -1.6
     },
     {
       "sport": "UFC",
@@ -248,8 +248,8 @@
       "kickoff": "2026-12-13T02:45:00Z",
       "game": "Jared Gordon @ King Green",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.2,
-      "best_ev_pct": -3.0
+      "kalshi_gap": 1.0,
+      "best_ev_pct": -2.6
     },
     {
       "sport": "UFC",
@@ -257,8 +257,8 @@
       "kickoff": "2026-12-13T03:15:00Z",
       "game": "Charles Johnson @ Brandon Moreno",
       "pick": "NO EDGE",
-      "kalshi_gap": 2.0,
-      "best_ev_pct": -2.5
+      "kalshi_gap": 0.4,
+      "best_ev_pct": -2.7
     },
     {
       "sport": "UFC",
@@ -266,8 +266,8 @@
       "kickoff": "2026-12-13T03:45:00Z",
       "game": "Alex Pereira @ Sergey Pavlovich",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.7,
-      "best_ev_pct": -0.8
+      "kalshi_gap": 0.8,
+      "best_ev_pct": -2.8
     },
     {
       "sport": "UFC",
@@ -275,8 +275,8 @@
       "kickoff": "2026-12-13T04:15:00Z",
       "game": "Diego Lopes @ Charles Oliveira",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.3,
-      "best_ev_pct": -3.0
+      "kalshi_gap": 0.3,
+      "best_ev_pct": -1.7
     },
     {
       "sport": "NFL",
@@ -864,15 +864,6 @@
       "best_ev_pct": null
     },
     {
-      "sport": "CFB",
-      "date": "2026-12-31",
-      "kickoff": "2026-12-31T17:00:00Z",
-      "game": "Florida Gators @ Nebraska Cornhuskers",
-      "pick": "Nebraska Cornhuskers +2.5",
-      "kalshi_gap": 0.8,
-      "best_ev_pct": 2.5
-    },
-    {
       "sport": "UFC",
       "date": "2026-12-31",
       "kickoff": "2026-12-31T17:00:00Z",
@@ -880,6 +871,15 @@
       "pick": "NO EDGE",
       "kalshi_gap": null,
       "best_ev_pct": null
+    },
+    {
+      "sport": "CFB",
+      "date": "2026-12-31",
+      "kickoff": "2026-12-31T17:00:00Z",
+      "game": "Florida Gators @ Nebraska Cornhuskers",
+      "pick": "Nebraska Cornhuskers +2.5",
+      "kalshi_gap": 0.8,
+      "best_ev_pct": 2.5
     },
     {
       "sport": "CFB",
@@ -1265,9 +1265,9 @@
       "team": "Christopher Ewert",
       "price": 800,
       "book": "DraftKings",
-      "ev_pct": 2.4,
-      "fair_odds": 779,
-      "locked": false
+      "ev_pct": 2.7,
+      "fair_odds": 776,
+      "locked": true
     },
     {
       "sport": "NFL",
@@ -1323,6 +1323,13 @@
     }
   ],
   "closing_value": [
+    {
+      "pick": "Christopher Ewert ML +800",
+      "sport": "UFC",
+      "game": "Christopher Ewert @ Damian Pinas",
+      "kind": "longshot",
+      "close_ev_pct": 2.7
+    },
     {
       "pick": "Falcons ML +275",
       "sport": "NFL",
@@ -1595,13 +1602,6 @@
       "game": "Utah State Aggies @ Oregon State Beavers",
       "kind": "longshot",
       "close_ev_pct": 1.0
-    },
-    {
-      "pick": "Colts ML +570",
-      "sport": "NFL",
-      "game": "Colts @ Texans",
-      "kind": "longshot",
-      "close_ev_pct": 3.4
     }
   ],
   "chip_records": {
@@ -3350,14 +3350,14 @@
     }
   ],
   "unmatched_kalshi": [
-    "CFB: Miami Hurricanes @ Utah Utes",
-    "CFB: Texas Tech Red Raiders @ Utah Utes",
-    "CFB: Iowa Hawkeyes @ Notre Dame Fighting Irish",
-    "CFB: Tennessee Volunteers @ Notre Dame Fighting Irish",
-    "CFB: BYU Cougars @ Georgia Bulldogs",
-    "CFB: Indiana Hoosiers @ Georgia Bulldogs",
-    "CFB: Boise State Broncos @ Wake Forest Demon Deacons",
-    "CFB: Texas Longhorns @ Wake Forest Demon Deacons",
+    "UFC: Antonio Krajinovi\u0107 @ Jay Overmeer",
+    "UFC: Fikri Sabri @ Dmitry Menshikov",
+    "UFC: Nikola Todorovic @ Mohamed Mezouari",
+    "UFC: Sina Karimian @ Bahram Rajabzadeh",
+    "UFC: Mohammed Hamdi @ Chico Kwasi",
+    "UFC: Stefan Latescu @ Donovan Wisse",
+    "UFC: Antonio Plazibat @ Mory Kromah",
+    "UFC: Tarik Khbabez @ Mohamed Touchassie",
     "UFC: Benita van Rooij @ Juliet Ukah",
     "UFC: Raphael Uchegbu @ Dwight Joseph",
     "UFC: Junior Tafa @ Quentin Pasley",
@@ -3388,10 +3388,18 @@
     "UFC: Alexander Volkov @ Ciryl Gane",
     "UFC: Ciryl Gane @ Tom Aspinall",
     "UFC: Joselyne Edwards @ Kayla Harrison",
-    "UFC: Arman Tsarukyan @ Justin Gaethje"
+    "UFC: Arman Tsarukyan @ Justin Gaethje",
+    "CFB: Miami Hurricanes @ Utah Utes",
+    "CFB: Texas Tech Red Raiders @ Utah Utes",
+    "CFB: Iowa Hawkeyes @ Notre Dame Fighting Irish",
+    "CFB: Tennessee Volunteers @ Notre Dame Fighting Irish",
+    "CFB: BYU Cougars @ Georgia Bulldogs",
+    "CFB: Indiana Hoosiers @ Georgia Bulldogs",
+    "CFB: Boise State Broncos @ Wake Forest Demon Deacons",
+    "CFB: Texas Longhorns @ Wake Forest Demon Deacons"
   ],
   "updated": {
-    "UFC": "2026-12-09T23:16:45+00:00",
+    "UFC": "2026-12-12T02:56:39+00:00",
     "NFL": "2026-12-10T21:23:56+00:00",
     "CFB": "2026-12-12T00:12:18+00:00"
   }
