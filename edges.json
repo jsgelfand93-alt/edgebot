@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:10:53+00:00",
+  "generated_at": "2026-12-19T06:15:45+00:00",
   "rules": {
     "kalshi_gap_pts": 3.0,
     "best_price_min_ev_pct": 2.0
@@ -75,15 +75,6 @@
       "sport": "UFC",
       "date": "2026-12-19",
       "kickoff": "2026-12-19T15:00:00Z",
-      "game": "Andreeas Binder @ Abdoul Abdouraguimov",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-19",
-      "kickoff": "2026-12-19T15:00:00Z",
       "game": "Dawid Kuczmarski @ Adam Niedzwiedz",
       "pick": "NO EDGE",
       "kalshi_gap": null,
@@ -102,7 +93,7 @@
       "sport": "UFC",
       "date": "2026-12-19",
       "kickoff": "2026-12-19T15:00:00Z",
-      "game": "Alex Lohore @ Oualy Tandia",
+      "game": "Grzegorz Kowalski @ Jakub Cichowicz",
       "pick": "NO EDGE",
       "kalshi_gap": null,
       "best_ev_pct": null
@@ -110,8 +101,8 @@
     {
       "sport": "UFC",
       "date": "2026-12-19",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "game": "Tefan Vojcak @ Artur Szpilka",
+      "kickoff": "2026-12-19T16:10:00Z",
+      "game": "Shelda Chipito @ Mathilde Aschenbrenner",
       "pick": "NO EDGE",
       "kalshi_gap": null,
       "best_ev_pct": null
@@ -119,61 +110,7 @@
     {
       "sport": "UFC",
       "date": "2026-12-19",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "game": "Jack Shore @ Baris Adiguzel",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-19",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "game": "Bryan Battle @ Boris Mbarga Atangana",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-19",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "game": "Bryce Meredith @ Dean Garnett",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-19",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "game": "Gocha Shainidze @ Ciaran Clarke",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-19",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "game": "Ilian Bouafia @ Fabian Edwards",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-19",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "game": "Patryk Kaczmarczyk @ Josef Stummer",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-19",
-      "kickoff": "2026-12-19T15:00:00Z",
+      "kickoff": "2026-12-19T16:35:00Z",
       "game": "Stiven Shehu @ Lorenzo Parente",
       "pick": "NO EDGE",
       "kalshi_gap": null,
@@ -182,8 +119,17 @@
     {
       "sport": "UFC",
       "date": "2026-12-19",
-      "kickoff": "2026-12-19T15:00:00Z",
-      "game": "Pawel Pawlak @ Piotr Kuberski",
+      "kickoff": "2026-12-19T17:00:00Z",
+      "game": "Amin Bouazza @ Zakaria Hamou",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T17:00:00Z",
+      "game": "Nazariy Yuriv @ Karol Durszlewicz",
       "pick": "NO EDGE",
       "kalshi_gap": null,
       "best_ev_pct": null
@@ -198,6 +144,132 @@
       "best_ev_pct": -0.6
     },
     {
+      "sport": "UFC",
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T17:25:00Z",
+      "game": "Gocha Shainidze @ Ciaran Clarke",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T17:50:00Z",
+      "game": "Adam Meskini @ Brandon Brachet",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T18:00:00Z",
+      "game": "Aleksander Winiarski @ Kacper Sochacki",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T18:00:00Z",
+      "game": "Souheil Kaouchen @ Oleksii Polischuk",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T18:15:00Z",
+      "game": "Luciano Pereira @ Mauricio Partida",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T18:40:00Z",
+      "game": "Bryce Meredith @ Dean Garnett",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T19:05:00Z",
+      "game": "Coby Bradford @ Bafode Gassama",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T19:15:00Z",
+      "game": "Artur Szpilka @ Tefan Vojcak",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T19:30:00Z",
+      "game": "Jack Shore @ Baris Adiguzel",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T19:30:00Z",
+      "game": "Josef Stummer @ Patryk Kaczmarczyk",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T20:00:00Z",
+      "game": "Ilian Bouafia @ Fabian Edwards",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T20:00:00Z",
+      "game": "Piotr Kuberski @ Pawel Pawlak",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T20:15:00Z",
+      "game": "Alex Lohore @ Oualy Tandia",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T20:30:00Z",
+      "game": "Andreeas Binder @ Abdoul Abdouraguimov",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
       "sport": "CFB",
       "date": "2026-12-19",
       "kickoff": "2026-12-19T20:30:00Z",
@@ -205,6 +277,24 @@
       "pick": "NO EDGE",
       "kalshi_gap": 1.7,
       "best_ev_pct": -3.0
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T20:45:00Z",
+      "game": "Bryan Battle @ Boris Mbarga Atangana",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
+    },
+    {
+      "sport": "UFC",
+      "date": "2026-12-19",
+      "kickoff": "2026-12-19T21:00:00Z",
+      "game": "Mitchell McKee @ Taylor Lapilus",
+      "pick": "NO EDGE",
+      "kalshi_gap": null,
+      "best_ev_pct": null
     },
     {
       "sport": "NFL",
@@ -216,9 +306,18 @@
       "best_ev_pct": 1.8
     },
     {
+      "sport": "CFB",
+      "date": "2026-12-19",
+      "kickoff": "2026-12-20T00:30:00Z",
+      "game": "Texas Tech Red Raiders @ Miami Hurricanes",
+      "pick": "NO EDGE",
+      "kalshi_gap": 1.3,
+      "best_ev_pct": -2.4
+    },
+    {
       "sport": "UFC",
       "date": "2026-12-19",
-      "kickoff": "2026-12-20T00:00:00Z",
+      "kickoff": "2026-12-20T01:00:00Z",
       "game": "Juan Archuleta @ Aljamain Sterling",
       "pick": "NO EDGE",
       "kalshi_gap": null,
@@ -227,7 +326,7 @@
     {
       "sport": "UFC",
       "date": "2026-12-19",
-      "kickoff": "2026-12-20T00:00:00Z",
+      "kickoff": "2026-12-20T01:00:00Z",
       "game": "Yoel Romero @ Bo Nickal",
       "pick": "NO EDGE",
       "kalshi_gap": null,
@@ -236,7 +335,7 @@
     {
       "sport": "UFC",
       "date": "2026-12-19",
-      "kickoff": "2026-12-20T00:00:00Z",
+      "kickoff": "2026-12-20T01:00:00Z",
       "game": "Raul Rosas Jr @ Jimmie Rivera",
       "pick": "NO EDGE",
       "kalshi_gap": null,
@@ -245,20 +344,11 @@
     {
       "sport": "UFC",
       "date": "2026-12-19",
-      "kickoff": "2026-12-20T00:00:00Z",
+      "kickoff": "2026-12-20T01:00:00Z",
       "game": "Marlon Moraes @ Sean O'Malley",
       "pick": "NO EDGE",
       "kalshi_gap": null,
       "best_ev_pct": null
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-12-19",
-      "kickoff": "2026-12-20T00:30:00Z",
-      "game": "Texas Tech Red Raiders @ Miami Hurricanes",
-      "pick": "NO EDGE",
-      "kalshi_gap": 1.3,
-      "best_ev_pct": -2.4
     },
     {
       "sport": "NFL",
@@ -756,15 +846,6 @@
       "best_ev_pct": null
     },
     {
-      "sport": "CFB",
-      "date": "2026-12-31",
-      "kickoff": "2026-12-31T17:00:00Z",
-      "game": "Florida Gators @ Nebraska Cornhuskers",
-      "pick": "NO EDGE",
-      "kalshi_gap": 1.3,
-      "best_ev_pct": 0.4
-    },
-    {
       "sport": "UFC",
       "date": "2026-12-31",
       "kickoff": "2026-12-31T17:00:00Z",
@@ -772,6 +853,15 @@
       "pick": "NO EDGE",
       "kalshi_gap": null,
       "best_ev_pct": null
+    },
+    {
+      "sport": "CFB",
+      "date": "2026-12-31",
+      "kickoff": "2026-12-31T17:00:00Z",
+      "game": "Florida Gators @ Nebraska Cornhuskers",
+      "pick": "NO EDGE",
+      "kalshi_gap": 1.3,
+      "best_ev_pct": 0.4
     },
     {
       "sport": "CFB",
@@ -942,7 +1032,7 @@
       "game": "Sean Brady @ Gabriel Bonfim",
       "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": -3.9
+      "best_ev_pct": -2.6
     },
     {
       "sport": "UFC",
@@ -969,7 +1059,7 @@
       "game": "Robert Whittaker @ Bogdan Guskov",
       "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": -3.9
+      "best_ev_pct": -4.0
     },
     {
       "sport": "UFC",
@@ -978,7 +1068,7 @@
       "game": "Benoit Saint-Denis @ Quillan Salkilld",
       "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": -0.2
+      "best_ev_pct": 0.2
     },
     {
       "sport": "UFC",
@@ -996,7 +1086,7 @@
       "game": "Mike Perry @ Jorge Masvidal",
       "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": -3.0
+      "best_ev_pct": null
     },
     {
       "sport": "UFC",
@@ -1005,7 +1095,7 @@
       "game": "Nassourdine Imavov @ Sean Strickland",
       "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": -3.7
+      "best_ev_pct": null
     },
     {
       "sport": "UFC",
@@ -3098,29 +3188,31 @@
     }
   ],
   "unmatched_kalshi": [
-    "CFB: Miami Hurricanes @ Utah Utes",
-    "CFB: Iowa Hawkeyes @ Notre Dame Fighting Irish",
-    "CFB: Tennessee Volunteers @ Notre Dame Fighting Irish",
-    "CFB: Boise State Broncos @ Wake Forest Demon Deacons",
-    "CFB: Texas Longhorns @ Wake Forest Demon Deacons",
-    "UFC: Damion Nelson @ Brahyan Zurcher",
-    "UFC: Luther Egerson @ Charlie Cleveland",
-    "UFC: Chris Mecate @ Roberto Hernandez",
-    "UFC: Mason Carzino-Hartshorn @ Davi Bittencourt",
-    "UFC: Wildemar Santos @ Shealor Ladd",
-    "UFC: Andreeas Binder @ Abdoul Abdouraguimov",
     "UFC: Dawid Kuczmarski @ Adam Niedzwiedz",
     "UFC: Adam Soldaev @ Hugo Deux",
-    "UFC: Alex Lohore @ Oualy Tandia",
-    "UFC: Tefan Vojcak @ Artur Szpilka",
-    "UFC: Jack Shore @ Baris Adiguzel",
-    "UFC: Bryan Battle @ Boris Mbarga Atangana",
-    "UFC: Bryce Meredith @ Dean Garnett",
-    "UFC: Gocha Shainidze @ Ciaran Clarke",
-    "UFC: Ilian Bouafia @ Fabian Edwards",
-    "UFC: Patryk Kaczmarczyk @ Josef Stummer",
+    "UFC: Grzegorz Kowalski @ Jakub Cichowicz",
+    "UFC: Shelda Chipito @ Mathilde Aschenbrenner",
     "UFC: Stiven Shehu @ Lorenzo Parente",
-    "UFC: Pawel Pawlak @ Piotr Kuberski",
+    "UFC: Amin Bouazza @ Zakaria Hamou",
+    "UFC: Nazariy Yuriv @ Karol Durszlewicz",
+    "UFC: Gocha Shainidze @ Ciaran Clarke",
+    "UFC: Adam Meskini @ Brandon Brachet",
+    "UFC: Adam Nied\u017awied\u017a @ Dawid Kuczmarski",
+    "UFC: Aleksander Winiarski @ Kacper Sochacki",
+    "UFC: Souheil Kaouchen @ Oleksii Polischuk",
+    "UFC: Luciano Pereira @ Mauricio Partida",
+    "UFC: Bryce Meredith @ Dean Garnett",
+    "UFC: Andi Vrtacic @ Rafa\u0142 Haratyk",
+    "UFC: Coby Bradford @ Bafode Gassama",
+    "UFC: Artur Szpilka @ Tefan Vojcak",
+    "UFC: Jack Shore @ Baris Adiguzel",
+    "UFC: Josef Stummer @ Patryk Kaczmarczyk",
+    "UFC: Ilian Bouafia @ Fabian Edwards",
+    "UFC: Piotr Kuberski @ Pawel Pawlak",
+    "UFC: Alex Lohore @ Oualy Tandia",
+    "UFC: Andreeas Binder @ Abdoul Abdouraguimov",
+    "UFC: Bryan Battle @ Boris Mbarga Atangana",
+    "UFC: Mitchell McKee @ Taylor Lapilus",
     "UFC: Juan Archuleta @ Aljamain Sterling",
     "UFC: Yoel Romero @ Bo Nickal",
     "UFC: Raul Rosas Jr @ Jimmie Rivera",
@@ -3160,10 +3252,15 @@
     "UFC: Joselyne Edwards @ Kayla Harrison",
     "UFC: Diego Lopes @ Justin Gaethje",
     "UFC: Diego Lopes @ Max Holloway",
-    "UFC: Arman Tsarukyan @ Justin Gaethje"
+    "UFC: Arman Tsarukyan @ Justin Gaethje",
+    "CFB: Miami Hurricanes @ Utah Utes",
+    "CFB: Iowa Hawkeyes @ Notre Dame Fighting Irish",
+    "CFB: Tennessee Volunteers @ Notre Dame Fighting Irish",
+    "CFB: Boise State Broncos @ Wake Forest Demon Deacons",
+    "CFB: Texas Longhorns @ Wake Forest Demon Deacons"
   ],
   "updated": {
-    "UFC": "2026-12-17T02:20:16+00:00",
+    "UFC": "2026-12-19T06:15:45+00:00",
     "NFL": "2026-12-17T23:35:21+00:00",
     "CFB": "2026-12-19T02:10:53+00:00"
   }
