@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:35:21+00:00",
+  "generated_at": "2026-12-19T02:10:53+00:00",
   "rules": {
     "kalshi_gap_pts": 3.0,
     "best_price_min_ev_pct": 2.0
@@ -30,128 +30,47 @@
     {
       "sport": "CFB",
       "date": "2026-12-30",
-      "kickoff": "2026-12-30T16:30:00Z",
-      "game": "Louisville Cardinals @ Auburn Tigers",
-      "pick": "Louisville Cardinals ML (Kalshi 27\u00a2)",
-      "kind": "kalshi",
-      "team": "Louisville Cardinals",
-      "fair_pct": 30,
-      "fair_spread": 7.5,
-      "line": null,
-      "price": 270,
-      "book": "Kalshi",
-      "ev_pct": 10.9,
-      "kalshi_pct": 26,
-      "kalshi_gap": 3.4,
+      "kickoff": "2026-12-31T00:30:00Z",
+      "game": "Miami Hurricanes @ Utah Utes",
+      "pick": "Utah Utes +2.5",
+      "kind": "price",
+      "team": "Utah Utes",
+      "fair_pct": 43,
+      "fair_spread": 3.0,
+      "line": 2.5,
+      "price": 116,
+      "book": "FanDuel",
+      "ev_pct": 7.6,
+      "kalshi_pct": null,
+      "kalshi_gap": null,
       "locked": false,
-      "books": 6,
-      "fair_odds": 234,
+      "books": 4,
+      "fair_odds": 135,
       "close_ev_pct": null
     },
     {
       "sport": "CFB",
-      "date": "2027-01-02",
-      "kickoff": "2027-01-02T17:00:00Z",
-      "game": "Oklahoma Sooners @ Wisconsin Badgers",
-      "pick": "Wisconsin Badgers ML +175",
-      "kind": "price",
-      "team": "Wisconsin Badgers",
-      "fair_pct": 37,
-      "fair_spread": 3.5,
+      "date": "2026-12-23",
+      "kickoff": "2026-12-24T00:30:00Z",
+      "game": "Stanford Cardinal @ Oregon State Beavers",
+      "pick": "Oregon State Beavers ML (Kalshi 50\u00a2)",
+      "kind": "kalshi",
+      "team": "Oregon State Beavers",
+      "fair_pct": 53,
+      "fair_spread": -1.0,
       "line": null,
-      "price": 175,
-      "book": "BetRivers",
-      "ev_pct": 2.3,
-      "kalshi_pct": 38,
-      "kalshi_gap": -0.3,
+      "price": -100,
+      "book": "Kalshi",
+      "ev_pct": 5.0,
+      "kalshi_pct": 50,
+      "kalshi_gap": 3.0,
       "locked": false,
-      "books": 6,
-      "fair_odds": 169,
+      "books": 5,
+      "fair_odds": -111,
       "close_ev_pct": null
     }
   ],
   "slate": [
-    {
-      "sport": "NFL",
-      "date": "2026-12-17",
-      "kickoff": "2026-12-18T01:15:00Z",
-      "game": "49ers @ Chargers",
-      "pick": "NO EDGE",
-      "kalshi_gap": 0.5,
-      "best_ev_pct": -0.9
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-12-18",
-      "kickoff": "2026-12-18T16:00:00Z",
-      "game": "UConn Huskies @ Florida Atlantic Owls",
-      "pick": "NO EDGE",
-      "kalshi_gap": 0.6,
-      "best_ev_pct": -2.2
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-12-18",
-      "kickoff": "2026-12-18T19:30:00Z",
-      "game": "Cincinnati Bearcats @ Alabama Crimson Tide",
-      "pick": "NO EDGE",
-      "kalshi_gap": 1.0,
-      "best_ev_pct": 0.1
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-12-18",
-      "kickoff": "2026-12-19T01:00:00Z",
-      "game": "Indiana Hoosiers @ BYU Cougars",
-      "pick": "NO EDGE",
-      "kalshi_gap": 0.7,
-      "best_ev_pct": -1.8
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-18",
-      "kickoff": "2026-12-19T01:00:00Z",
-      "game": "Damion Nelson @ Brahyan Zurcher",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-18",
-      "kickoff": "2026-12-19T01:00:00Z",
-      "game": "Luther Egerson @ Charlie Cleveland",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-18",
-      "kickoff": "2026-12-19T01:00:00Z",
-      "game": "Chris Mecate @ Roberto Hernandez",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-18",
-      "kickoff": "2026-12-19T01:00:00Z",
-      "game": "Mason Carzino-Hartshorn @ Davi Bittencourt",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2026-12-18",
-      "kickoff": "2026-12-19T01:00:00Z",
-      "game": "Wildemar Santos @ Shealor Ladd",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
     {
       "sport": "UFC",
       "date": "2026-12-19",
@@ -275,8 +194,8 @@
       "kickoff": "2026-12-19T17:00:00Z",
       "game": "Iowa Hawkeyes @ Tennessee Volunteers",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.2,
-      "best_ev_pct": -0.9
+      "kalshi_gap": 0.3,
+      "best_ev_pct": -0.6
     },
     {
       "sport": "CFB",
@@ -284,8 +203,8 @@
       "kickoff": "2026-12-19T20:30:00Z",
       "game": "Boise State Broncos @ Texas Longhorns",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.2,
-      "best_ev_pct": -3.4
+      "kalshi_gap": 1.7,
+      "best_ev_pct": -3.0
     },
     {
       "sport": "NFL",
@@ -338,8 +257,8 @@
       "kickoff": "2026-12-20T00:30:00Z",
       "game": "Texas Tech Red Raiders @ Miami Hurricanes",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.5,
-      "best_ev_pct": -2.6
+      "kalshi_gap": 1.3,
+      "best_ev_pct": -2.4
     },
     {
       "sport": "NFL",
@@ -464,8 +383,8 @@
       "kickoff": "2026-12-21T16:00:00Z",
       "game": "Appalachian State Mountaineers @ Middle Tennessee Blue Raiders",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.1,
-      "best_ev_pct": -2.7
+      "kalshi_gap": 1.3,
+      "best_ev_pct": -1.2
     },
     {
       "sport": "CFB",
@@ -473,8 +392,8 @@
       "kickoff": "2026-12-21T19:30:00Z",
       "game": "Western Michigan Broncos @ Texas State Bobcats",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.7,
-      "best_ev_pct": -3.1
+      "kalshi_gap": 1.5,
+      "best_ev_pct": -2.2
     },
     {
       "sport": "NFL",
@@ -491,8 +410,8 @@
       "kickoff": "2026-12-22T18:30:00Z",
       "game": "Delaware Blue Hens @ Miami (OH) RedHawks",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.7,
-      "best_ev_pct": 1.4
+      "kalshi_gap": 0.3,
+      "best_ev_pct": 0.8
     },
     {
       "sport": "CFB",
@@ -500,8 +419,8 @@
       "kickoff": "2026-12-22T22:00:00Z",
       "game": "Toledo Rockets @ Georgia Southern Eagles",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.9,
-      "best_ev_pct": -1.4
+      "kalshi_gap": 0.4,
+      "best_ev_pct": -2.2
     },
     {
       "sport": "CFB",
@@ -509,8 +428,8 @@
       "kickoff": "2026-12-23T01:30:00Z",
       "game": "Arizona State Sun Devils @ Washington Huskies",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.0,
-      "best_ev_pct": -2.2
+      "kalshi_gap": 0.6,
+      "best_ev_pct": -1.5
     },
     {
       "sport": "CFB",
@@ -518,8 +437,8 @@
       "kickoff": "2026-12-23T19:00:00Z",
       "game": "Louisiana Ragin Cajuns @ Jacksonville State Gamecocks",
       "pick": "NO EDGE",
-      "kalshi_gap": 2.5,
-      "best_ev_pct": -2.2
+      "kalshi_gap": 1.5,
+      "best_ev_pct": -1.5
     },
     {
       "sport": "CFB",
@@ -527,17 +446,17 @@
       "kickoff": "2026-12-23T22:30:00Z",
       "game": "UTSA Roadrunners @ Air Force Falcons",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.7,
-      "best_ev_pct": -2.4
+      "kalshi_gap": 0.8,
+      "best_ev_pct": -2.5
     },
     {
       "sport": "CFB",
       "date": "2026-12-23",
       "kickoff": "2026-12-24T00:30:00Z",
       "game": "Stanford Cardinal @ Oregon State Beavers",
-      "pick": "NO EDGE",
-      "kalshi_gap": 1.5,
-      "best_ev_pct": -1.9
+      "pick": "Oregon State Beavers ML (Kalshi 50\u00a2)",
+      "kalshi_gap": 3.0,
+      "best_ev_pct": 1.1
     },
     {
       "sport": "CFB",
@@ -545,7 +464,7 @@
       "kickoff": "2026-12-24T02:00:00Z",
       "game": "Liberty Flames @ New Mexico Lobos",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.7,
+      "kalshi_gap": 0.2,
       "best_ev_pct": -1.0
     },
     {
@@ -554,8 +473,8 @@
       "kickoff": "2026-12-24T19:30:00Z",
       "game": "Wyoming Cowboys @ Tulane Green Wave",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.3,
-      "best_ev_pct": -2.3
+      "kalshi_gap": 1.5,
+      "best_ev_pct": -2.7
     },
     {
       "sport": "CFB",
@@ -564,7 +483,7 @@
       "game": "San Diego State Aztecs @ UNLV Rebels",
       "pick": "NO EDGE",
       "kalshi_gap": 0.6,
-      "best_ev_pct": -3.2
+      "best_ev_pct": -3.7
     },
     {
       "sport": "NFL",
@@ -608,8 +527,8 @@
       "kickoff": "2026-12-26T17:00:00Z",
       "game": "Virginia Cavaliers @ Northwestern Wildcats",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.5,
-      "best_ev_pct": -2.2
+      "kalshi_gap": 2.1,
+      "best_ev_pct": -3.3
     },
     {
       "sport": "CFB",
@@ -617,8 +536,8 @@
       "kickoff": "2026-12-26T19:00:00Z",
       "game": "James Madison Dukes @ Pittsburgh Panthers",
       "pick": "NO EDGE",
-      "kalshi_gap": 2.2,
-      "best_ev_pct": -0.9
+      "kalshi_gap": 3.0,
+      "best_ev_pct": -2.6
     },
     {
       "sport": "CFB",
@@ -626,8 +545,8 @@
       "kickoff": "2026-12-26T20:30:00Z",
       "game": "Illinois Fighting Illini @ North Carolina Tar Heels",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.8,
-      "best_ev_pct": -1.7
+      "kalshi_gap": 1.3,
+      "best_ev_pct": -1.9
     },
     {
       "sport": "NFL",
@@ -644,8 +563,8 @@
       "kickoff": "2026-12-26T22:30:00Z",
       "game": "Marshall Thundering Herd @ Central Michigan Chippewas",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.9,
-      "best_ev_pct": -2.9
+      "kalshi_gap": 1.0,
+      "best_ev_pct": -1.6
     },
     {
       "sport": "CFB",
@@ -653,7 +572,7 @@
       "kickoff": "2026-12-27T00:30:00Z",
       "game": "Minnesota Golden Gophers @ UCF Knights",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.5,
+      "kalshi_gap": 0.9,
       "best_ev_pct": -2.2
     },
     {
@@ -752,8 +671,8 @@
       "kickoff": "2026-12-28T19:00:00Z",
       "game": "Army Black Knights @ Virginia Tech Hokies",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.6,
-      "best_ev_pct": -2.8
+      "kalshi_gap": 2.5,
+      "best_ev_pct": -3.0
     },
     {
       "sport": "CFB",
@@ -761,8 +680,8 @@
       "kickoff": "2026-12-28T22:00:00Z",
       "game": "Duke Blue Devils @ Arizona Wildcats",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.5,
-      "best_ev_pct": 0.0
+      "kalshi_gap": 0.8,
+      "best_ev_pct": -1.3
     },
     {
       "sport": "NFL",
@@ -779,7 +698,7 @@
       "kickoff": "2026-12-29T19:00:00Z",
       "game": "East Carolina Pirates @ South Carolina Gamecocks",
       "pick": "NO EDGE",
-      "kalshi_gap": 2.2,
+      "kalshi_gap": 1.1,
       "best_ev_pct": -2.5
     },
     {
@@ -788,7 +707,7 @@
       "kickoff": "2026-12-29T22:30:00Z",
       "game": "Oklahoma State Cowboys @ Clemson Tigers",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.9,
+      "kalshi_gap": 0.9,
       "best_ev_pct": -3.5
     },
     {
@@ -797,17 +716,17 @@
       "kickoff": "2026-12-30T02:00:00Z",
       "game": "Houston Cougars @ Oregon Ducks",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.4,
-      "best_ev_pct": -2.3
+      "kalshi_gap": 1.1,
+      "best_ev_pct": -0.2
     },
     {
       "sport": "CFB",
       "date": "2026-12-30",
       "kickoff": "2026-12-30T16:30:00Z",
       "game": "Louisville Cardinals @ Auburn Tigers",
-      "pick": "Louisville Cardinals ML (Kalshi 27\u00a2)",
-      "kalshi_gap": 3.4,
-      "best_ev_pct": -1.2
+      "pick": "NO EDGE",
+      "kalshi_gap": 1.8,
+      "best_ev_pct": -2.6
     },
     {
       "sport": "CFB",
@@ -815,17 +734,17 @@
       "kickoff": "2026-12-30T20:00:00Z",
       "game": "Penn State Nittany Lions @ Kentucky Wildcats",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.5,
-      "best_ev_pct": 1.8
+      "kalshi_gap": 1.7,
+      "best_ev_pct": 0.8
     },
     {
       "sport": "CFB",
       "date": "2026-12-30",
       "kickoff": "2026-12-31T00:30:00Z",
       "game": "Miami Hurricanes @ Utah Utes",
-      "pick": "NO EDGE",
+      "pick": "Utah Utes +2.5",
       "kalshi_gap": null,
-      "best_ev_pct": 0.7
+      "best_ev_pct": 7.6
     },
     {
       "sport": "UFC",
@@ -843,7 +762,7 @@
       "game": "Florida Gators @ Nebraska Cornhuskers",
       "pick": "NO EDGE",
       "kalshi_gap": 1.3,
-      "best_ev_pct": -0.3
+      "best_ev_pct": 0.4
     },
     {
       "sport": "UFC",
@@ -860,7 +779,7 @@
       "kickoff": "2026-12-31T19:00:00Z",
       "game": "SMU Mustangs @ UCLA Bruins",
       "pick": "NO EDGE",
-      "kalshi_gap": 2.6,
+      "kalshi_gap": 2.1,
       "best_ev_pct": -2.4
     },
     {
@@ -869,7 +788,7 @@
       "kickoff": "2026-12-31T20:45:00Z",
       "game": "USC Trojans @ Ole Miss Rebels",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.5,
+      "kalshi_gap": -0.7,
       "best_ev_pct": 1.1
     },
     {
@@ -878,8 +797,8 @@
       "kickoff": "2027-01-01T00:30:00Z",
       "game": "Baylor Bears @ Missouri Tigers",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.5,
-      "best_ev_pct": 0.9
+      "kalshi_gap": 0.2,
+      "best_ev_pct": -1.6
     },
     {
       "sport": "UFC",
@@ -951,25 +870,7 @@
       "game": "Tennessee Volunteers @ Notre Dame Fighting Irish",
       "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": -1.0
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-01",
-      "kickoff": "2027-01-01T21:00:00Z",
-      "game": "BYU Cougars @ Georgia Bulldogs",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-01",
-      "kickoff": "2027-01-01T21:00:00Z",
-      "game": "Indiana Hoosiers @ Georgia Bulldogs",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": -1.1
+      "best_ev_pct": -0.6
     },
     {
       "sport": "CFB",
@@ -994,9 +895,9 @@
       "date": "2027-01-02",
       "kickoff": "2027-01-02T17:00:00Z",
       "game": "Oklahoma Sooners @ Wisconsin Badgers",
-      "pick": "Wisconsin Badgers ML +175",
-      "kalshi_gap": 1.3,
-      "best_ev_pct": 2.3
+      "pick": "NO EDGE",
+      "kalshi_gap": 1.0,
+      "best_ev_pct": 0.4
     },
     {
       "sport": "CFB",
@@ -1004,8 +905,8 @@
       "kickoff": "2027-01-02T20:30:00Z",
       "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
       "pick": "NO EDGE",
-      "kalshi_gap": 2.4,
-      "best_ev_pct": -0.3
+      "kalshi_gap": 2.5,
+      "best_ev_pct": -1.2
     },
     {
       "sport": "CFB",
@@ -1013,7 +914,7 @@
       "kickoff": "2027-01-02T21:30:00Z",
       "game": "Ohio Bobcats @ North Dakota State Bison",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.8,
+      "kalshi_gap": 1.7,
       "best_ev_pct": -0.9
     },
     {
@@ -1022,8 +923,8 @@
       "kickoff": "2027-01-03T00:30:00Z",
       "game": "Iowa State Cyclones @ LSU Tigers",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.3,
-      "best_ev_pct": -1.9
+      "kalshi_gap": 0.7,
+      "best_ev_pct": -0.6
     },
     {
       "sport": "UFC",
@@ -1280,9 +1181,9 @@
   ],
   "longshot_records": {
     "NFL": {
-      "record": "1-12",
-      "units": -7.9,
-      "label": "1-12 \u00b7 -7.9u"
+      "record": "1-13",
+      "units": -8.9,
+      "label": "1-13 \u00b7 -8.9u"
     },
     "CFB": {
       "record": "1-25",
@@ -1295,37 +1196,24 @@
       "label": "0-1 \u00b7 -1.0u"
     },
     "overall": {
-      "record": "2-38",
-      "units": -17.9,
-      "label": "2-38 \u00b7 -17.9u"
+      "record": "2-39",
+      "units": -18.9,
+      "label": "2-39 \u00b7 -18.9u"
     }
   },
   "longshots": [
-    {
-      "sport": "NFL",
-      "date": "2026-12-17",
-      "kickoff": "2026-12-18T01:15:00Z",
-      "game": "49ers @ Chargers",
-      "pick": "Chargers ML +440",
-      "team": "Los Angeles Chargers",
-      "price": 440,
-      "book": "FanDuel",
-      "ev_pct": 2.8,
-      "fair_odds": 425,
-      "locked": true
-    },
     {
       "sport": "CFB",
       "date": "2026-12-19",
       "kickoff": "2026-12-19T20:30:00Z",
       "game": "Boise State Broncos @ Texas Longhorns",
-      "pick": "Boise State Broncos ML +810",
+      "pick": "Boise State Broncos ML +700",
       "team": "Boise State Broncos",
-      "price": 810,
-      "book": "FanDuel",
-      "ev_pct": 6.3,
-      "fair_odds": 756,
-      "locked": false
+      "price": 700,
+      "book": "BetRivers",
+      "ev_pct": 5.7,
+      "fair_odds": 657,
+      "locked": true
     },
     {
       "sport": "NFL",
@@ -1354,6 +1242,19 @@
       "locked": false
     },
     {
+      "sport": "CFB",
+      "date": "2026-12-21",
+      "kickoff": "2026-12-21T19:30:00Z",
+      "game": "Western Michigan Broncos @ Texas State Bobcats",
+      "pick": "Western Michigan Broncos ML +410",
+      "team": "Western Michigan Broncos",
+      "price": 410,
+      "book": "BetRivers",
+      "ev_pct": 2.2,
+      "fair_odds": 399,
+      "locked": false
+    },
+    {
       "sport": "NFL",
       "date": "2026-12-21",
       "kickoff": "2026-12-22T01:15:00Z",
@@ -1365,35 +1266,16 @@
       "ev_pct": 3.5,
       "fair_odds": 480,
       "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-12-29",
-      "kickoff": "2026-12-29T19:00:00Z",
-      "game": "East Carolina Pirates @ South Carolina Gamecocks",
-      "pick": "East Carolina Pirates ML +500",
-      "team": "East Carolina Pirates",
-      "price": 500,
-      "book": "FanDuel",
-      "ev_pct": 3.0,
-      "fair_odds": 483,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-01",
-      "kickoff": "2027-01-01T21:00:00Z",
-      "game": "Indiana Hoosiers @ Georgia Bulldogs",
-      "pick": "Indiana Hoosiers ML +570",
-      "team": "Indiana Hoosiers",
-      "price": 570,
-      "book": "FanDuel",
-      "ev_pct": 5.9,
-      "fair_odds": 533,
-      "locked": false
     }
   ],
   "closing_value": [
+    {
+      "pick": "Boise State Broncos ML +700",
+      "sport": "CFB",
+      "game": "Boise State Broncos @ Texas Longhorns",
+      "kind": "longshot",
+      "close_ev_pct": 5.7
+    },
     {
       "pick": "Chargers ML +440",
       "sport": "NFL",
@@ -1666,13 +1548,6 @@
       "game": "Arkansas State Red Wolves @ Louisiana Tech Bulldogs",
       "kind": "longshot",
       "close_ev_pct": 4.6
-    },
-    {
-      "pick": "San Jose State Spartans ML +220",
-      "sport": "CFB",
-      "game": "UNLV Rebels @ San Jose State Spartans",
-      "kind": "price",
-      "close_ev_pct": 2.6
     }
   ],
   "chip_records": {
@@ -1682,107 +1557,19 @@
   },
   "chip_lines": [
     {
-      "sport": "NFL",
-      "date": "2026-12-17",
-      "kickoff": "2026-12-18T01:15:00Z",
-      "game": "49ers @ Chargers",
-      "home": "Los Angeles Chargers",
-      "away": "San Francisco 49ers",
-      "vegas_home_spread": 10.0,
-      "chip_home_spread": 12.5,
-      "diff": -2.5,
-      "total": 50.5,
-      "chip_score": {
-        "Los Angeles Chargers": 19,
-        "San Francisco 49ers": 32
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-12-18",
-      "kickoff": "2026-12-18T16:00:00Z",
-      "game": "UConn Huskies @ Florida Atlantic Owls",
-      "home": "Florida Atlantic Owls",
-      "away": "UConn Huskies",
-      "vegas_home_spread": 2.0,
-      "chip_home_spread": -4.0,
-      "diff": 6.0,
-      "total": 68.5,
-      "chip_score": {
-        "Florida Atlantic Owls": 36,
-        "UConn Huskies": 32
-      },
-      "pick": "Florida Atlantic Owls +2",
-      "upset": true,
-      "upset_team": "Florida Atlantic Owls",
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-12-18",
-      "kickoff": "2026-12-18T19:30:00Z",
-      "game": "Cincinnati Bearcats @ Alabama Crimson Tide",
-      "home": "Alabama Crimson Tide",
-      "away": "Cincinnati Bearcats",
-      "vegas_home_spread": -16.0,
-      "chip_home_spread": -16.0,
-      "diff": 0.0,
-      "total": 54.5,
-      "chip_score": {
-        "Alabama Crimson Tide": 35,
-        "Cincinnati Bearcats": 19
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2026-12-18",
-      "kickoff": "2026-12-19T01:00:00Z",
-      "game": "Indiana Hoosiers @ BYU Cougars",
-      "home": "BYU Cougars",
-      "away": "Indiana Hoosiers",
-      "vegas_home_spread": 1.5,
-      "chip_home_spread": -1.0,
-      "diff": 2.5,
-      "total": 43.5,
-      "chip_score": {
-        "BYU Cougars": 22,
-        "Indiana Hoosiers": 21
-      },
-      "pick": "PASS",
-      "upset": true,
-      "upset_team": "BYU Cougars",
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
       "sport": "CFB",
       "date": "2026-12-19",
       "kickoff": "2026-12-19T17:00:00Z",
       "game": "Iowa Hawkeyes @ Tennessee Volunteers",
       "home": "Tennessee Volunteers",
       "away": "Iowa Hawkeyes",
-      "vegas_home_spread": -4.5,
-      "chip_home_spread": -1.0,
-      "diff": -3.5,
+      "vegas_home_spread": -4.0,
+      "chip_home_spread": -3.0,
+      "diff": -1.0,
       "total": 36.5,
       "chip_score": {
-        "Tennessee Volunteers": 19,
-        "Iowa Hawkeyes": 18
+        "Tennessee Volunteers": 20,
+        "Iowa Hawkeyes": 17
       },
       "pick": "PASS",
       "upset": false,
@@ -1798,20 +1585,20 @@
       "game": "Boise State Broncos @ Texas Longhorns",
       "home": "Texas Longhorns",
       "away": "Boise State Broncos",
-      "vegas_home_spread": -18.5,
-      "chip_home_spread": -4.0,
-      "diff": -14.5,
-      "total": 51.5,
+      "vegas_home_spread": -17.5,
+      "chip_home_spread": -5.5,
+      "diff": -12.0,
+      "total": 51.25,
       "chip_score": {
         "Texas Longhorns": 28,
-        "Boise State Broncos": 24
+        "Boise State Broncos": 23
       },
-      "pick": "Boise State Broncos +18.5",
+      "pick": "Boise State Broncos +17.5",
       "upset": false,
       "upset_team": null,
       "injuries": [],
       "weather": null,
-      "locked": false
+      "locked": true
     },
     {
       "sport": "NFL",
@@ -1842,15 +1629,15 @@
       "game": "Texas Tech Red Raiders @ Miami Hurricanes",
       "home": "Miami Hurricanes",
       "away": "Texas Tech Red Raiders",
-      "vegas_home_spread": -8.5,
-      "chip_home_spread": -1.5,
-      "diff": -7.0,
-      "total": 62.5,
+      "vegas_home_spread": -7.5,
+      "chip_home_spread": -3.0,
+      "diff": -4.5,
+      "total": 63.5,
       "chip_score": {
-        "Miami Hurricanes": 32,
+        "Miami Hurricanes": 33,
         "Texas Tech Red Raiders": 30
       },
-      "pick": "Texas Tech Red Raiders +8.5",
+      "pick": "PASS",
       "upset": false,
       "upset_team": null,
       "injuries": [],
@@ -2150,15 +1937,15 @@
       "game": "Appalachian State Mountaineers @ Middle Tennessee Blue Raiders",
       "home": "Middle Tennessee Blue Raiders",
       "away": "Appalachian State Mountaineers",
-      "vegas_home_spread": 6.0,
-      "chip_home_spread": -4.5,
-      "diff": 10.5,
-      "total": 52.5,
+      "vegas_home_spread": 6.5,
+      "chip_home_spread": -6.0,
+      "diff": 12.5,
+      "total": 51.5,
       "chip_score": {
-        "Middle Tennessee Blue Raiders": 28,
-        "Appalachian State Mountaineers": 24
+        "Middle Tennessee Blue Raiders": 29,
+        "Appalachian State Mountaineers": 23
       },
-      "pick": "Middle Tennessee Blue Raiders +6",
+      "pick": "Middle Tennessee Blue Raiders +6.5",
       "upset": true,
       "upset_team": "Middle Tennessee Blue Raiders",
       "injuries": [],
@@ -2172,15 +1959,15 @@
       "game": "Western Michigan Broncos @ Texas State Bobcats",
       "home": "Texas State Bobcats",
       "away": "Western Michigan Broncos",
-      "vegas_home_spread": -13.5,
-      "chip_home_spread": -4.5,
-      "diff": -9.0,
-      "total": 56.0,
+      "vegas_home_spread": -14.0,
+      "chip_home_spread": -6.5,
+      "diff": -7.5,
+      "total": 57.0,
       "chip_score": {
-        "Texas State Bobcats": 30,
-        "Western Michigan Broncos": 26
+        "Texas State Bobcats": 32,
+        "Western Michigan Broncos": 25
       },
-      "pick": "Western Michigan Broncos +13.5",
+      "pick": "Western Michigan Broncos +14",
       "upset": false,
       "upset_team": null,
       "injuries": [],
@@ -2217,12 +2004,12 @@
       "home": "Miami (OH) RedHawks",
       "away": "Delaware Blue Hens",
       "vegas_home_spread": 3.0,
-      "chip_home_spread": -4.5,
-      "diff": 7.5,
+      "chip_home_spread": -6.0,
+      "diff": 9.0,
       "total": 55.5,
       "chip_score": {
-        "Miami (OH) RedHawks": 30,
-        "Delaware Blue Hens": 26
+        "Miami (OH) RedHawks": 31,
+        "Delaware Blue Hens": 25
       },
       "pick": "Miami (OH) RedHawks +3",
       "upset": true,
@@ -2238,13 +2025,13 @@
       "game": "Toledo Rockets @ Georgia Southern Eagles",
       "home": "Georgia Southern Eagles",
       "away": "Toledo Rockets",
-      "vegas_home_spread": -10.5,
-      "chip_home_spread": -9.5,
-      "diff": -1.0,
-      "total": 52.5,
+      "vegas_home_spread": -11.0,
+      "chip_home_spread": -11.0,
+      "diff": 0.0,
+      "total": 53.5,
       "chip_score": {
-        "Georgia Southern Eagles": 31,
-        "Toledo Rockets": 22
+        "Georgia Southern Eagles": 32,
+        "Toledo Rockets": 21
       },
       "pick": "PASS",
       "upset": false,
@@ -2260,13 +2047,13 @@
       "game": "Arizona State Sun Devils @ Washington Huskies",
       "home": "Washington Huskies",
       "away": "Arizona State Sun Devils",
-      "vegas_home_spread": -6.0,
-      "chip_home_spread": -7.5,
-      "diff": 1.5,
-      "total": 50.25,
+      "vegas_home_spread": -9.0,
+      "chip_home_spread": -9.0,
+      "diff": 0.0,
+      "total": 50.0,
       "chip_score": {
-        "Washington Huskies": 29,
-        "Arizona State Sun Devils": 21
+        "Washington Huskies": 30,
+        "Arizona State Sun Devils": 20
       },
       "pick": "PASS",
       "upset": false,
@@ -2283,12 +2070,12 @@
       "home": "Jacksonville State Gamecocks",
       "away": "Louisiana Ragin Cajuns",
       "vegas_home_spread": 3.0,
-      "chip_home_spread": -3.5,
-      "diff": 6.5,
-      "total": 50.5,
+      "chip_home_spread": -5.0,
+      "diff": 8.0,
+      "total": 49.0,
       "chip_score": {
         "Jacksonville State Gamecocks": 27,
-        "Louisiana Ragin Cajuns": 24
+        "Louisiana Ragin Cajuns": 22
       },
       "pick": "Jacksonville State Gamecocks +3",
       "upset": true,
@@ -2304,15 +2091,15 @@
       "game": "UTSA Roadrunners @ Air Force Falcons",
       "home": "Air Force Falcons",
       "away": "UTSA Roadrunners",
-      "vegas_home_spread": -8.5,
-      "chip_home_spread": -0.5,
-      "diff": -8.0,
-      "total": 53.5,
+      "vegas_home_spread": -9.5,
+      "chip_home_spread": -2.0,
+      "diff": -7.5,
+      "total": 54.5,
       "chip_score": {
-        "Air Force Falcons": 27,
+        "Air Force Falcons": 28,
         "UTSA Roadrunners": 26
       },
-      "pick": "UTSA Roadrunners +8.5",
+      "pick": "UTSA Roadrunners +9.5",
       "upset": false,
       "upset_team": null,
       "injuries": [],
@@ -2326,15 +2113,15 @@
       "game": "Stanford Cardinal @ Oregon State Beavers",
       "home": "Oregon State Beavers",
       "away": "Stanford Cardinal",
-      "vegas_home_spread": -2.0,
-      "chip_home_spread": -7.0,
-      "diff": 5.0,
-      "total": 65.5,
+      "vegas_home_spread": -1.0,
+      "chip_home_spread": -8.5,
+      "diff": 7.5,
+      "total": 64.5,
       "chip_score": {
         "Oregon State Beavers": 36,
-        "Stanford Cardinal": 29
+        "Stanford Cardinal": 28
       },
-      "pick": "PASS",
+      "pick": "Oregon State Beavers -1",
       "upset": false,
       "upset_team": null,
       "injuries": [],
@@ -2349,16 +2136,16 @@
       "home": "New Mexico Lobos",
       "away": "Liberty Flames",
       "vegas_home_spread": 3.0,
-      "chip_home_spread": 1.0,
-      "diff": 2.0,
-      "total": 44.0,
+      "chip_home_spread": -1.0,
+      "diff": 4.0,
+      "total": 43.5,
       "chip_score": {
         "New Mexico Lobos": 22,
-        "Liberty Flames": 22
+        "Liberty Flames": 21
       },
       "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
+      "upset": true,
+      "upset_team": "New Mexico Lobos",
       "injuries": [],
       "weather": null,
       "locked": false
@@ -2371,12 +2158,12 @@
       "home": "Tulane Green Wave",
       "away": "Wyoming Cowboys",
       "vegas_home_spread": 2.5,
-      "chip_home_spread": 2.0,
-      "diff": 0.5,
+      "chip_home_spread": 0.5,
+      "diff": 2.0,
       "total": 45.5,
       "chip_score": {
         "Tulane Green Wave": 22,
-        "Wyoming Cowboys": 24
+        "Wyoming Cowboys": 23
       },
       "pick": "PASS",
       "upset": false,
@@ -2393,12 +2180,12 @@
       "home": "UNLV Rebels",
       "away": "San Diego State Aztecs",
       "vegas_home_spread": -2.5,
-      "chip_home_spread": -4.0,
-      "diff": 1.5,
-      "total": 51.5,
+      "chip_home_spread": -5.5,
+      "diff": 3.0,
+      "total": 51.0,
       "chip_score": {
         "UNLV Rebels": 28,
-        "San Diego State Aztecs": 24
+        "San Diego State Aztecs": 23
       },
       "pick": "PASS",
       "upset": false,
@@ -2502,12 +2289,12 @@
       "game": "Virginia Cavaliers @ Northwestern Wildcats",
       "home": "Northwestern Wildcats",
       "away": "Virginia Cavaliers",
-      "vegas_home_spread": -1.0,
-      "chip_home_spread": -0.5,
+      "vegas_home_spread": -2.5,
+      "chip_home_spread": -2.0,
       "diff": -0.5,
-      "total": 42.5,
+      "total": 43.5,
       "chip_score": {
-        "Northwestern Wildcats": 22,
+        "Northwestern Wildcats": 23,
         "Virginia Cavaliers": 21
       },
       "pick": "PASS",
@@ -2524,15 +2311,15 @@
       "game": "James Madison Dukes @ Pittsburgh Panthers",
       "home": "Pittsburgh Panthers",
       "away": "James Madison Dukes",
-      "vegas_home_spread": 4.0,
-      "chip_home_spread": 12.0,
-      "diff": -8.0,
+      "vegas_home_spread": 5.0,
+      "chip_home_spread": 10.0,
+      "diff": -5.0,
       "total": 51.5,
       "chip_score": {
-        "Pittsburgh Panthers": 20,
-        "James Madison Dukes": 32
+        "Pittsburgh Panthers": 21,
+        "James Madison Dukes": 31
       },
-      "pick": "James Madison Dukes -4",
+      "pick": "PASS",
       "upset": false,
       "upset_team": null,
       "injuries": [],
@@ -2547,12 +2334,12 @@
       "home": "North Carolina Tar Heels",
       "away": "Illinois Fighting Illini",
       "vegas_home_spread": -6.5,
-      "chip_home_spread": -6.5,
-      "diff": 0.0,
-      "total": 48.0,
+      "chip_home_spread": -8.5,
+      "diff": 2.0,
+      "total": 47.5,
       "chip_score": {
-        "North Carolina Tar Heels": 27,
-        "Illinois Fighting Illini": 21
+        "North Carolina Tar Heels": 28,
+        "Illinois Fighting Illini": 20
       },
       "pick": "PASS",
       "upset": false,
@@ -2591,12 +2378,12 @@
       "home": "Central Michigan Chippewas",
       "away": "Marshall Thundering Herd",
       "vegas_home_spread": 3.5,
-      "chip_home_spread": -5.0,
-      "diff": 8.5,
-      "total": 48.5,
+      "chip_home_spread": -7.0,
+      "diff": 10.5,
+      "total": 47.5,
       "chip_score": {
         "Central Michigan Chippewas": 27,
-        "Marshall Thundering Herd": 22
+        "Marshall Thundering Herd": 20
       },
       "pick": "Central Michigan Chippewas +3.5",
       "upset": true,
@@ -2612,12 +2399,12 @@
       "game": "Minnesota Golden Gophers @ UCF Knights",
       "home": "UCF Knights",
       "away": "Minnesota Golden Gophers",
-      "vegas_home_spread": -3.5,
-      "chip_home_spread": -4.5,
-      "diff": 1.0,
+      "vegas_home_spread": -3.0,
+      "chip_home_spread": -6.5,
+      "diff": 3.5,
       "total": 41.5,
       "chip_score": {
-        "UCF Knights": 23,
+        "UCF Knights": 24,
         "Minnesota Golden Gophers": 18
       },
       "pick": "PASS",
@@ -2854,15 +2641,15 @@
       "game": "Army Black Knights @ Virginia Tech Hokies",
       "home": "Virginia Tech Hokies",
       "away": "Army Black Knights",
-      "vegas_home_spread": -3.5,
-      "chip_home_spread": 5.5,
-      "diff": -9.0,
-      "total": 49.75,
+      "vegas_home_spread": -2.5,
+      "chip_home_spread": 3.5,
+      "diff": -6.0,
+      "total": 49.5,
       "chip_score": {
-        "Virginia Tech Hokies": 22,
-        "Army Black Knights": 28
+        "Virginia Tech Hokies": 23,
+        "Army Black Knights": 26
       },
-      "pick": "Army Black Knights +3.5",
+      "pick": "Army Black Knights +2.5",
       "upset": true,
       "upset_team": "Army Black Knights",
       "injuries": [],
@@ -2876,13 +2663,13 @@
       "game": "Duke Blue Devils @ Arizona Wildcats",
       "home": "Arizona Wildcats",
       "away": "Duke Blue Devils",
-      "vegas_home_spread": -4.5,
-      "chip_home_spread": -5.5,
-      "diff": 1.0,
+      "vegas_home_spread": -5.0,
+      "chip_home_spread": -7.0,
+      "diff": 2.0,
       "total": 51.5,
       "chip_score": {
-        "Arizona Wildcats": 28,
-        "Duke Blue Devils": 23
+        "Arizona Wildcats": 29,
+        "Duke Blue Devils": 22
       },
       "pick": "PASS",
       "upset": false,
@@ -2921,12 +2708,12 @@
       "home": "South Carolina Gamecocks",
       "away": "East Carolina Pirates",
       "vegas_home_spread": -14.5,
-      "chip_home_spread": -5.0,
-      "diff": -9.5,
+      "chip_home_spread": -6.5,
+      "diff": -8.0,
       "total": 46.5,
       "chip_score": {
         "South Carolina Gamecocks": 26,
-        "East Carolina Pirates": 21
+        "East Carolina Pirates": 20
       },
       "pick": "East Carolina Pirates +14.5",
       "upset": false,
@@ -2943,12 +2730,12 @@
       "home": "Clemson Tigers",
       "away": "Oklahoma State Cowboys",
       "vegas_home_spread": -2.5,
-      "chip_home_spread": 3.0,
-      "diff": -5.5,
+      "chip_home_spread": 1.0,
+      "diff": -3.5,
       "total": 51.5,
       "chip_score": {
-        "Clemson Tigers": 24,
-        "Oklahoma State Cowboys": 27
+        "Clemson Tigers": 25,
+        "Oklahoma State Cowboys": 26
       },
       "pick": "PASS",
       "upset": true,
@@ -2965,12 +2752,12 @@
       "home": "Oregon Ducks",
       "away": "Houston Cougars",
       "vegas_home_spread": -3.5,
-      "chip_home_spread": -5.0,
-      "diff": 1.5,
+      "chip_home_spread": -7.0,
+      "diff": 3.5,
       "total": 56.5,
       "chip_score": {
-        "Oregon Ducks": 31,
-        "Houston Cougars": 26
+        "Oregon Ducks": 32,
+        "Houston Cougars": 25
       },
       "pick": "PASS",
       "upset": false,
@@ -2987,12 +2774,12 @@
       "home": "Auburn Tigers",
       "away": "Louisville Cardinals",
       "vegas_home_spread": -7.5,
-      "chip_home_spread": 2.0,
-      "diff": -9.5,
+      "chip_home_spread": 0.5,
+      "diff": -8.0,
       "total": 49.5,
       "chip_score": {
         "Auburn Tigers": 24,
-        "Louisville Cardinals": 26
+        "Louisville Cardinals": 25
       },
       "pick": "Louisville Cardinals +7.5",
       "upset": true,
@@ -3009,12 +2796,12 @@
       "home": "Kentucky Wildcats",
       "away": "Penn State Nittany Lions",
       "vegas_home_spread": -3.0,
-      "chip_home_spread": 0.0,
-      "diff": -3.0,
-      "total": 46.5,
+      "chip_home_spread": -2.0,
+      "diff": -1.0,
+      "total": 45.0,
       "chip_score": {
-        "Kentucky Wildcats": 23,
-        "Penn State Nittany Lions": 23
+        "Kentucky Wildcats": 24,
+        "Penn State Nittany Lions": 22
       },
       "pick": "PASS",
       "upset": false,
@@ -3031,11 +2818,11 @@
       "home": "Utah Utes",
       "away": "Miami Hurricanes",
       "vegas_home_spread": 3.0,
-      "chip_home_spread": -3.0,
-      "diff": 6.0,
+      "chip_home_spread": -4.5,
+      "diff": 7.5,
       "total": 59.5,
       "chip_score": {
-        "Utah Utes": 31,
+        "Utah Utes": 32,
         "Miami Hurricanes": 28
       },
       "pick": "Utah Utes +3",
@@ -3053,14 +2840,14 @@
       "home": "Nebraska Cornhuskers",
       "away": "Florida Gators",
       "vegas_home_spread": 3.0,
-      "chip_home_spread": -2.5,
-      "diff": 5.5,
+      "chip_home_spread": -4.5,
+      "diff": 7.5,
       "total": 47.5,
       "chip_score": {
-        "Nebraska Cornhuskers": 25,
+        "Nebraska Cornhuskers": 26,
         "Florida Gators": 22
       },
-      "pick": "PASS",
+      "pick": "Nebraska Cornhuskers +3",
       "upset": true,
       "upset_team": "Nebraska Cornhuskers",
       "injuries": [],
@@ -3075,12 +2862,12 @@
       "home": "UCLA Bruins",
       "away": "SMU Mustangs",
       "vegas_home_spread": -4.5,
-      "chip_home_spread": -2.0,
-      "diff": -2.5,
+      "chip_home_spread": -4.0,
+      "diff": -0.5,
       "total": 49.25,
       "chip_score": {
-        "UCLA Bruins": 26,
-        "SMU Mustangs": 24
+        "UCLA Bruins": 27,
+        "SMU Mustangs": 23
       },
       "pick": "PASS",
       "upset": false,
@@ -3097,12 +2884,12 @@
       "home": "Ole Miss Rebels",
       "away": "USC Trojans",
       "vegas_home_spread": 1.5,
-      "chip_home_spread": -1.5,
-      "diff": 3.0,
-      "total": 60.5,
+      "chip_home_spread": -3.0,
+      "diff": 4.5,
+      "total": 61.5,
       "chip_score": {
-        "Ole Miss Rebels": 31,
-        "USC Trojans": 30
+        "Ole Miss Rebels": 32,
+        "USC Trojans": 29
       },
       "pick": "PASS",
       "upset": true,
@@ -3119,12 +2906,12 @@
       "home": "Missouri Tigers",
       "away": "Baylor Bears",
       "vegas_home_spread": -3.0,
-      "chip_home_spread": -0.5,
-      "diff": -2.5,
+      "chip_home_spread": -2.0,
+      "diff": -1.0,
       "total": 42.0,
       "chip_score": {
-        "Missouri Tigers": 21,
-        "Baylor Bears": 21
+        "Missouri Tigers": 22,
+        "Baylor Bears": 20
       },
       "pick": "PASS",
       "upset": false,
@@ -3141,12 +2928,12 @@
       "home": "Notre Dame Fighting Irish",
       "away": "Iowa Hawkeyes",
       "vegas_home_spread": -10.5,
-      "chip_home_spread": -5.0,
-      "diff": -5.5,
+      "chip_home_spread": -6.5,
+      "diff": -4.0,
       "total": 43.0,
       "chip_score": {
-        "Notre Dame Fighting Irish": 24,
-        "Iowa Hawkeyes": 19
+        "Notre Dame Fighting Irish": 25,
+        "Iowa Hawkeyes": 18
       },
       "pick": "PASS",
       "upset": false,
@@ -3163,56 +2950,12 @@
       "home": "Notre Dame Fighting Irish",
       "away": "Tennessee Volunteers",
       "vegas_home_spread": -7.5,
-      "chip_home_spread": -5.0,
-      "diff": -2.5,
+      "chip_home_spread": -6.5,
+      "diff": -1.0,
       "total": 43.5,
       "chip_score": {
-        "Notre Dame Fighting Irish": 24,
-        "Tennessee Volunteers": 19
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-01",
-      "kickoff": "2027-01-01T21:00:00Z",
-      "game": "BYU Cougars @ Georgia Bulldogs",
-      "home": "Georgia Bulldogs",
-      "away": "BYU Cougars",
-      "vegas_home_spread": -16.5,
-      "chip_home_spread": -12.0,
-      "diff": -4.5,
-      "total": 47.5,
-      "chip_score": {
-        "Georgia Bulldogs": 30,
-        "BYU Cougars": 18
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-01",
-      "kickoff": "2027-01-01T21:00:00Z",
-      "game": "Indiana Hoosiers @ Georgia Bulldogs",
-      "home": "Georgia Bulldogs",
-      "away": "Indiana Hoosiers",
-      "vegas_home_spread": -14.0,
-      "chip_home_spread": -12.0,
-      "diff": -2.0,
-      "total": 45.5,
-      "chip_score": {
-        "Georgia Bulldogs": 29,
-        "Indiana Hoosiers": 17
+        "Notre Dame Fighting Irish": 25,
+        "Tennessee Volunteers": 18
       },
       "pick": "PASS",
       "upset": false,
@@ -3229,12 +2972,12 @@
       "home": "Wake Forest Demon Deacons",
       "away": "Boise State Broncos",
       "vegas_home_spread": -13.5,
-      "chip_home_spread": -10.5,
-      "diff": -3.0,
+      "chip_home_spread": -12.0,
+      "diff": -1.5,
       "total": 60.5,
       "chip_score": {
         "Wake Forest Demon Deacons": 36,
-        "Boise State Broncos": 25
+        "Boise State Broncos": 24
       },
       "pick": "PASS",
       "upset": false,
@@ -3251,12 +2994,12 @@
       "home": "Wake Forest Demon Deacons",
       "away": "Texas Longhorns",
       "vegas_home_spread": 3.5,
-      "chip_home_spread": -7.5,
-      "diff": 11.0,
+      "chip_home_spread": -9.5,
+      "diff": 13.0,
       "total": 49.5,
       "chip_score": {
-        "Wake Forest Demon Deacons": 28,
-        "Texas Longhorns": 21
+        "Wake Forest Demon Deacons": 30,
+        "Texas Longhorns": 20
       },
       "pick": "Wake Forest Demon Deacons +3.5",
       "upset": true,
@@ -3272,15 +3015,15 @@
       "game": "Oklahoma Sooners @ Wisconsin Badgers",
       "home": "Wisconsin Badgers",
       "away": "Oklahoma Sooners",
-      "vegas_home_spread": 3.5,
-      "chip_home_spread": -3.5,
-      "diff": 7.0,
+      "vegas_home_spread": 3.0,
+      "chip_home_spread": -5.5,
+      "diff": 8.5,
       "total": 37.5,
       "chip_score": {
-        "Wisconsin Badgers": 20,
-        "Oklahoma Sooners": 17
+        "Wisconsin Badgers": 22,
+        "Oklahoma Sooners": 16
       },
-      "pick": "Wisconsin Badgers +3.5",
+      "pick": "Wisconsin Badgers +3",
       "upset": true,
       "upset_team": "Wisconsin Badgers",
       "injuries": [],
@@ -3294,15 +3037,15 @@
       "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
       "home": "Louisiana Tech Bulldogs",
       "away": "Memphis Tigers",
-      "vegas_home_spread": 7.0,
-      "chip_home_spread": -3.5,
-      "diff": 10.5,
+      "vegas_home_spread": 7.5,
+      "chip_home_spread": -5.0,
+      "diff": 12.5,
       "total": 56.0,
       "chip_score": {
         "Louisiana Tech Bulldogs": 30,
         "Memphis Tigers": 26
       },
-      "pick": "Louisiana Tech Bulldogs +7",
+      "pick": "Louisiana Tech Bulldogs +7.5",
       "upset": true,
       "upset_team": "Louisiana Tech Bulldogs",
       "injuries": [],
@@ -3317,12 +3060,12 @@
       "home": "North Dakota State Bison",
       "away": "Ohio Bobcats",
       "vegas_home_spread": -10.5,
-      "chip_home_spread": -7.0,
-      "diff": -3.5,
+      "chip_home_spread": -8.5,
+      "diff": -2.0,
       "total": 44.5,
       "chip_score": {
         "North Dakota State Bison": 26,
-        "Ohio Bobcats": 19
+        "Ohio Bobcats": 18
       },
       "pick": "PASS",
       "upset": false,
@@ -3338,13 +3081,13 @@
       "game": "Iowa State Cyclones @ LSU Tigers",
       "home": "LSU Tigers",
       "away": "Iowa State Cyclones",
-      "vegas_home_spread": -6.5,
-      "chip_home_spread": -10.0,
-      "diff": 3.5,
-      "total": 52.0,
+      "vegas_home_spread": -7.0,
+      "chip_home_spread": -11.5,
+      "diff": 4.5,
+      "total": 52.5,
       "chip_score": {
-        "LSU Tigers": 31,
-        "Iowa State Cyclones": 21
+        "LSU Tigers": 32,
+        "Iowa State Cyclones": 20
       },
       "pick": "PASS",
       "upset": false,
@@ -3358,8 +3101,6 @@
     "CFB: Miami Hurricanes @ Utah Utes",
     "CFB: Iowa Hawkeyes @ Notre Dame Fighting Irish",
     "CFB: Tennessee Volunteers @ Notre Dame Fighting Irish",
-    "CFB: BYU Cougars @ Georgia Bulldogs",
-    "CFB: Indiana Hoosiers @ Georgia Bulldogs",
     "CFB: Boise State Broncos @ Wake Forest Demon Deacons",
     "CFB: Texas Longhorns @ Wake Forest Demon Deacons",
     "UFC: Damion Nelson @ Brahyan Zurcher",
@@ -3424,6 +3165,6 @@
   "updated": {
     "UFC": "2026-12-17T02:20:16+00:00",
     "NFL": "2026-12-17T23:35:21+00:00",
-    "CFB": "2026-12-17T02:20:16+00:00"
+    "CFB": "2026-12-19T02:10:53+00:00"
   }
 }
