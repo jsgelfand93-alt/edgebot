@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T03:00:22+00:00",
+  "generated_at": "2026-12-26T07:18:37+00:00",
   "rules": {
     "kalshi_gap_pts": 3.0,
     "best_price_min_ev_pct": 2.0
@@ -285,15 +285,6 @@
       "best_ev_pct": null
     },
     {
-      "sport": "CFB",
-      "date": "2026-12-31",
-      "kickoff": "2026-12-31T17:00:00Z",
-      "game": "Florida Gators @ Nebraska Cornhuskers",
-      "pick": "NO EDGE",
-      "kalshi_gap": 0.5,
-      "best_ev_pct": 1.8
-    },
-    {
       "sport": "UFC",
       "date": "2026-12-31",
       "kickoff": "2026-12-31T17:00:00Z",
@@ -301,6 +292,15 @@
       "pick": "NO EDGE",
       "kalshi_gap": null,
       "best_ev_pct": null
+    },
+    {
+      "sport": "CFB",
+      "date": "2026-12-31",
+      "kickoff": "2026-12-31T17:00:00Z",
+      "game": "Florida Gators @ Nebraska Cornhuskers",
+      "pick": "NO EDGE",
+      "kalshi_gap": 0.5,
+      "best_ev_pct": 1.8
     },
     {
       "sport": "CFB",
@@ -687,7 +687,7 @@
       "game": "Michael Morales @ Carlos Prates",
       "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": -1.4
+      "best_ev_pct": -1.7
     },
     {
       "sport": "UFC",
@@ -2603,14 +2603,6 @@
     }
   ],
   "unmatched_kalshi": [
-    "CFB: BYU Cougars @ Texas Longhorns",
-    "CFB: BYU Cougars @ Wake Forest Demon Deacons",
-    "CFB: Texas Longhorns @ Georgia Bulldogs",
-    "CFB: Wake Forest Demon Deacons @ Georgia Bulldogs",
-    "CFB: Iowa Hawkeyes @ Miami Hurricanes",
-    "CFB: Iowa Hawkeyes @ Utah Utes",
-    "CFB: Miami Hurricanes @ Notre Dame Fighting Irish",
-    "CFB: Notre Dame Fighting Irish @ Utah Utes",
     "UFC: Ilia Topuria @ Justin Gaethje",
     "UFC: Jorge Masvidal @ Conor McGregor",
     "UFC: Alexa Grasso @ Natalia Silva",
@@ -2646,10 +2638,18 @@
     "UFC: Joselyne Edwards @ Kayla Harrison",
     "UFC: Diego Lopes @ Justin Gaethje",
     "UFC: Diego Lopes @ Max Holloway",
-    "UFC: Arman Tsarukyan @ Justin Gaethje"
+    "UFC: Arman Tsarukyan @ Justin Gaethje",
+    "CFB: BYU Cougars @ Texas Longhorns",
+    "CFB: BYU Cougars @ Wake Forest Demon Deacons",
+    "CFB: Texas Longhorns @ Georgia Bulldogs",
+    "CFB: Wake Forest Demon Deacons @ Georgia Bulldogs",
+    "CFB: Iowa Hawkeyes @ Miami Hurricanes",
+    "CFB: Iowa Hawkeyes @ Utah Utes",
+    "CFB: Miami Hurricanes @ Notre Dame Fighting Irish",
+    "CFB: Notre Dame Fighting Irish @ Utah Utes"
   ],
   "updated": {
-    "UFC": "2026-12-24T02:33:58+00:00",
+    "UFC": "2026-12-26T07:18:37+00:00",
     "NFL": "2026-12-25T00:08:58+00:00",
     "CFB": "2026-12-26T03:00:22+00:00"
   }
