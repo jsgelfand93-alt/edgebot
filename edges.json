@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:52:32+00:00",
+  "generated_at": "2026-12-27T22:14:29+00:00",
   "rules": {
     "kalshi_gap_pts": 3.0,
     "best_price_min_ev_pct": 2.0
@@ -95,29 +95,11 @@
     {
       "sport": "NFL",
       "date": "2026-12-27",
-      "kickoff": "2026-12-27T21:05:00Z",
-      "game": "Titans @ Raiders",
-      "pick": "NO EDGE",
-      "kalshi_gap": 0.9,
-      "best_ev_pct": -1.8
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-12-27",
-      "kickoff": "2026-12-27T21:25:00Z",
-      "game": "49ers @ Chiefs",
-      "pick": "NO EDGE",
-      "kalshi_gap": 0.1,
-      "best_ev_pct": -1.3
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-12-27",
       "kickoff": "2026-12-28T01:20:00Z",
       "game": "Jaguars @ Cowboys",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.0,
-      "best_ev_pct": 0.0
+      "kalshi_gap": 0.4,
+      "best_ev_pct": -0.8
     },
     {
       "sport": "CFB",
@@ -143,8 +125,8 @@
       "kickoff": "2026-12-29T01:15:00Z",
       "game": "Giants @ Lions",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.8,
-      "best_ev_pct": -0.4
+      "kalshi_gap": 1.6,
+      "best_ev_pct": -1.0
     },
     {
       "sport": "CFB",
@@ -698,9 +680,9 @@
   ],
   "longshot_records": {
     "NFL": {
-      "record": "2-14",
-      "units": -4.5,
-      "label": "2-14 \u00b7 -4.5u"
+      "record": "2-15",
+      "units": -5.5,
+      "label": "2-15 \u00b7 -5.5u"
     },
     "CFB": {
       "record": "1-27",
@@ -713,9 +695,9 @@
       "label": "0-1 \u00b7 -1.0u"
     },
     "overall": {
-      "record": "3-42",
-      "units": -16.5,
-      "label": "3-42 \u00b7 -16.5u"
+      "record": "3-43",
+      "units": -17.5,
+      "label": "3-43 \u00b7 -17.5u"
     }
   },
   "longshots": [
@@ -759,7 +741,7 @@
       "sport": "NFL",
       "game": "Jaguars @ Cowboys",
       "kind": "price",
-      "close_ev_pct": 3.4
+      "close_ev_pct": 4.7
     },
     {
       "pick": "Patriots ML +540",
@@ -1029,55 +1011,11 @@
     }
   ],
   "chip_records": {
-    "NFL": "19-17",
+    "NFL": "20-17-1",
     "CFB": "15-16",
-    "overall": "34-33"
+    "overall": "35-33-1"
   },
   "chip_lines": [
-    {
-      "sport": "NFL",
-      "date": "2026-12-27",
-      "kickoff": "2026-12-27T21:05:00Z",
-      "game": "Titans @ Raiders",
-      "home": "Las Vegas Raiders",
-      "away": "Tennessee Titans",
-      "vegas_home_spread": -3.0,
-      "chip_home_spread": -1.5,
-      "diff": -1.5,
-      "total": 51.5,
-      "chip_score": {
-        "Las Vegas Raiders": 26,
-        "Tennessee Titans": 25
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "NFL",
-      "date": "2026-12-27",
-      "kickoff": "2026-12-27T21:25:00Z",
-      "game": "49ers @ Chiefs",
-      "home": "Kansas City Chiefs",
-      "away": "San Francisco 49ers",
-      "vegas_home_spread": 2.5,
-      "chip_home_spread": 1.5,
-      "diff": 1.0,
-      "total": 47.5,
-      "chip_score": {
-        "Kansas City Chiefs": 23,
-        "San Francisco 49ers": 24
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
     {
       "sport": "NFL",
       "date": "2026-12-27",
@@ -1086,12 +1024,12 @@
       "home": "Dallas Cowboys",
       "away": "Jacksonville Jaguars",
       "vegas_home_spread": 3.0,
-      "chip_home_spread": 4.0,
-      "diff": -1.0,
+      "chip_home_spread": 5.0,
+      "diff": -2.0,
       "total": 56.5,
       "chip_score": {
         "Dallas Cowboys": 26,
-        "Jacksonville Jaguars": 30
+        "Jacksonville Jaguars": 31
       },
       "pick": "PASS",
       "upset": false,
@@ -1152,8 +1090,8 @@
       "home": "Detroit Lions",
       "away": "New York Giants",
       "vegas_home_spread": -6.0,
-      "chip_home_spread": -7.0,
-      "diff": 1.0,
+      "chip_home_spread": -5.5,
+      "diff": -0.5,
       "total": 50.0,
       "chip_score": {
         "Detroit Lions": 28,
@@ -1765,7 +1703,7 @@
   ],
   "updated": {
     "UFC": "2026-12-26T18:49:37+00:00",
-    "NFL": "2026-12-27T18:52:32+00:00",
+    "NFL": "2026-12-27T22:14:29+00:00",
     "CFB": "2026-12-26T18:49:37+00:00"
   }
 }
