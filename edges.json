@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:51:11+00:00",
+  "generated_at": "2026-12-30T01:51:41+00:00",
   "rules": {
     "kalshi_gap_pts": 3.0,
     "best_price_min_ev_pct": 2.0
@@ -40,33 +40,12 @@
       "line": null,
       "price": 215,
       "book": "FanDuel",
-      "ev_pct": 3.5,
+      "ev_pct": 3.6,
       "kalshi_pct": 32,
-      "kalshi_gap": 0.3,
+      "kalshi_gap": 0.9,
       "locked": false,
       "books": 9,
       "fair_odds": 204,
-      "close_ev_pct": null
-    },
-    {
-      "sport": "NFL",
-      "date": "2027-01-03",
-      "kickoff": "2027-01-03T21:05:00Z",
-      "game": "Raiders @ Cardinals",
-      "pick": "Cardinals ML +250",
-      "kind": "price",
-      "team": "Arizona Cardinals",
-      "fair_pct": 29,
-      "fair_spread": 5.5,
-      "line": null,
-      "price": 250,
-      "book": "FanDuel",
-      "ev_pct": 2.9,
-      "kalshi_pct": 30,
-      "kalshi_gap": -1.1,
-      "locked": false,
-      "books": 9,
-      "fair_odds": 240,
       "close_ev_pct": null
     },
     {
@@ -134,15 +113,6 @@
     }
   ],
   "slate": [
-    {
-      "sport": "CFB",
-      "date": "2026-12-29",
-      "kickoff": "2026-12-29T22:30:00Z",
-      "game": "Oklahoma State Cowboys @ Clemson Tigers",
-      "pick": "NO EDGE",
-      "kalshi_gap": -0.2,
-      "best_ev_pct": -1.6
-    },
     {
       "sport": "CFB",
       "date": "2026-12-29",
@@ -239,7 +209,7 @@
       "kickoff": "2027-01-01T01:15:00Z",
       "game": "Ravens @ Bengals",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.3,
+      "kalshi_gap": 0.6,
       "best_ev_pct": -2.4
     },
     {
@@ -347,8 +317,8 @@
       "kickoff": "2027-01-02T21:30:00Z",
       "game": "Commanders @ Jaguars",
       "pick": "NO EDGE",
-      "kalshi_gap": 2.0,
-      "best_ev_pct": -1.8
+      "kalshi_gap": 1.4,
+      "best_ev_pct": -3.2
     },
     {
       "sport": "CFB",
@@ -374,8 +344,8 @@
       "kickoff": "2027-01-03T01:00:00Z",
       "game": "Chiefs @ Chargers",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.5,
-      "best_ev_pct": -3.3
+      "kalshi_gap": 1.4,
+      "best_ev_pct": -2.8
     },
     {
       "sport": "NFL",
@@ -383,17 +353,8 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "game": "Colts @ Browns",
       "pick": "Colts ML +215",
-      "kalshi_gap": 0.3,
-      "best_ev_pct": 3.5
-    },
-    {
-      "sport": "NFL",
-      "date": "2027-01-03",
-      "kickoff": "2027-01-03T18:00:00Z",
-      "game": "Giants @ Cowboys",
-      "pick": "NO EDGE",
-      "kalshi_gap": 2.2,
-      "best_ev_pct": -1.8
+      "kalshi_gap": 0.9,
+      "best_ev_pct": 3.6
     },
     {
       "sport": "NFL",
@@ -401,17 +362,8 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "game": "Steelers @ Titans",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.2,
-      "best_ev_pct": -2.8
-    },
-    {
-      "sport": "NFL",
-      "date": "2027-01-03",
-      "kickoff": "2027-01-03T18:00:00Z",
-      "game": "Seahawks @ Panthers",
-      "pick": "NO EDGE",
-      "kalshi_gap": 0.7,
-      "best_ev_pct": -1.9
+      "kalshi_gap": 0.6,
+      "best_ev_pct": -2.5
     },
     {
       "sport": "NFL",
@@ -419,8 +371,8 @@
       "kickoff": "2027-01-03T18:00:00Z",
       "game": "Rams @ Buccaneers",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.6,
-      "best_ev_pct": -2.6
+      "kalshi_gap": 0.5,
+      "best_ev_pct": -3.2
     },
     {
       "sport": "NFL",
@@ -429,7 +381,25 @@
       "game": "Bills @ Dolphins",
       "pick": "NO EDGE",
       "kalshi_gap": 0.3,
-      "best_ev_pct": -3.0
+      "best_ev_pct": -2.6
+    },
+    {
+      "sport": "NFL",
+      "date": "2027-01-03",
+      "kickoff": "2027-01-03T18:00:00Z",
+      "game": "Seahawks @ Panthers",
+      "pick": "NO EDGE",
+      "kalshi_gap": 0.1,
+      "best_ev_pct": -1.9
+    },
+    {
+      "sport": "NFL",
+      "date": "2027-01-03",
+      "kickoff": "2027-01-03T18:00:00Z",
+      "game": "Giants @ Cowboys",
+      "pick": "NO EDGE",
+      "kalshi_gap": 0.1,
+      "best_ev_pct": -1.8
     },
     {
       "sport": "NFL",
@@ -438,7 +408,7 @@
       "game": "Vikings @ Jets",
       "pick": "NO EDGE",
       "kalshi_gap": -0.1,
-      "best_ev_pct": -2.6
+      "best_ev_pct": -2.5
     },
     {
       "sport": "NFL",
@@ -447,16 +417,7 @@
       "game": "Saints @ Falcons",
       "pick": "NO EDGE",
       "kalshi_gap": -0.4,
-      "best_ev_pct": -1.7
-    },
-    {
-      "sport": "NFL",
-      "date": "2027-01-03",
-      "kickoff": "2027-01-03T21:05:00Z",
-      "game": "Raiders @ Cardinals",
-      "pick": "Cardinals ML +250",
-      "kalshi_gap": 0.1,
-      "best_ev_pct": 2.9
+      "best_ev_pct": -1.5
     },
     {
       "sport": "NFL",
@@ -464,8 +425,17 @@
       "kickoff": "2027-01-03T21:05:00Z",
       "game": "Eagles @ 49ers",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.4,
+      "kalshi_gap": 0.3,
       "best_ev_pct": -1.6
+    },
+    {
+      "sport": "NFL",
+      "date": "2027-01-03",
+      "kickoff": "2027-01-03T21:05:00Z",
+      "game": "Raiders @ Cardinals",
+      "pick": "NO EDGE",
+      "kalshi_gap": -0.0,
+      "best_ev_pct": 0.5
     },
     {
       "sport": "NFL",
@@ -473,8 +443,8 @@
       "kickoff": "2027-01-03T21:25:00Z",
       "game": "Lions @ Bears",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.7,
-      "best_ev_pct": 1.6
+      "kalshi_gap": 0.8,
+      "best_ev_pct": -1.7
     },
     {
       "sport": "NFL",
@@ -482,8 +452,8 @@
       "kickoff": "2027-01-04T01:20:00Z",
       "game": "Broncos @ Patriots",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.2,
-      "best_ev_pct": -2.7
+      "kalshi_gap": 1.9,
+      "best_ev_pct": -0.9
     },
     {
       "sport": "NFL",
@@ -491,8 +461,8 @@
       "kickoff": "2027-01-05T01:15:00Z",
       "game": "Texans @ Packers",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.9,
-      "best_ev_pct": 0.3
+      "kalshi_gap": -0.2,
+      "best_ev_pct": -0.8
     },
     {
       "sport": "CFB",
@@ -863,9 +833,9 @@
       "pick": "Eagles ML +1100",
       "team": "Philadelphia Eagles",
       "price": 1100,
-      "book": "FanDuel",
-      "ev_pct": 6.6,
-      "fair_odds": 1025,
+      "book": "BetMGM",
+      "ev_pct": 6.2,
+      "fair_odds": 1030,
       "locked": false
     }
   ],
@@ -1157,28 +1127,6 @@
     "overall": "35-33-1"
   },
   "chip_lines": [
-    {
-      "sport": "CFB",
-      "date": "2026-12-29",
-      "kickoff": "2026-12-29T22:30:00Z",
-      "game": "Oklahoma State Cowboys @ Clemson Tigers",
-      "home": "Clemson Tigers",
-      "away": "Oklahoma State Cowboys",
-      "vegas_home_spread": -2.5,
-      "chip_home_spread": 2.0,
-      "diff": -4.5,
-      "total": 51.5,
-      "chip_score": {
-        "Clemson Tigers": 25,
-        "Oklahoma State Cowboys": 27
-      },
-      "pick": "PASS",
-      "upset": true,
-      "upset_team": "Oklahoma State Cowboys",
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
     {
       "sport": "CFB",
       "date": "2026-12-29",
@@ -1497,10 +1445,10 @@
       "vegas_home_spread": -6.5,
       "chip_home_spread": -6.0,
       "diff": -0.5,
-      "total": 45.0,
+      "total": 43.5,
       "chip_score": {
-        "Jacksonville Jaguars": 26,
-        "Washington Commanders": 20
+        "Jacksonville Jaguars": 25,
+        "Washington Commanders": 19
       },
       "pick": "PASS",
       "upset": false,
@@ -1601,35 +1549,13 @@
       "sport": "NFL",
       "date": "2027-01-03",
       "kickoff": "2027-01-03T18:00:00Z",
-      "game": "Giants @ Cowboys",
-      "home": "Dallas Cowboys",
-      "away": "New York Giants",
-      "vegas_home_spread": -3.5,
-      "chip_home_spread": 1.0,
-      "diff": -4.5,
-      "total": 53.5,
-      "chip_score": {
-        "Dallas Cowboys": 26,
-        "New York Giants": 27
-      },
-      "pick": "Giants +3.5",
-      "upset": true,
-      "upset_team": "New York Giants",
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "NFL",
-      "date": "2027-01-03",
-      "kickoff": "2027-01-03T18:00:00Z",
       "game": "Steelers @ Titans",
       "home": "Tennessee Titans",
       "away": "Pittsburgh Steelers",
-      "vegas_home_spread": 1.5,
+      "vegas_home_spread": 2.0,
       "chip_home_spread": 2.0,
-      "diff": -0.5,
-      "total": 37.5,
+      "diff": 0.0,
+      "total": 38.0,
       "chip_score": {
         "Tennessee Titans": 18,
         "Pittsburgh Steelers": 20
@@ -1647,40 +1573,18 @@
       "sport": "NFL",
       "date": "2027-01-03",
       "kickoff": "2027-01-03T18:00:00Z",
-      "game": "Seahawks @ Panthers",
-      "home": "Carolina Panthers",
-      "away": "Seattle Seahawks",
-      "vegas_home_spread": 3.5,
-      "chip_home_spread": 0.5,
-      "diff": 3.0,
-      "total": 45.5,
-      "chip_score": {
-        "Carolina Panthers": 22,
-        "Seattle Seahawks": 23
-      },
-      "pick": "Panthers +3.5",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "NFL",
-      "date": "2027-01-03",
-      "kickoff": "2027-01-03T18:00:00Z",
       "game": "Rams @ Buccaneers",
       "home": "Tampa Bay Buccaneers",
       "away": "Los Angeles Rams",
-      "vegas_home_spread": 4.0,
+      "vegas_home_spread": 3.5,
       "chip_home_spread": 1.0,
-      "diff": 3.0,
+      "diff": 2.5,
       "total": 40.5,
       "chip_score": {
         "Tampa Bay Buccaneers": 20,
         "Los Angeles Rams": 21
       },
-      "pick": "Buccaneers +4",
+      "pick": "PASS",
       "upset": false,
       "upset_team": null,
       "injuries": [],
@@ -1713,13 +1617,57 @@
       "sport": "NFL",
       "date": "2027-01-03",
       "kickoff": "2027-01-03T18:00:00Z",
+      "game": "Seahawks @ Panthers",
+      "home": "Carolina Panthers",
+      "away": "Seattle Seahawks",
+      "vegas_home_spread": 3.5,
+      "chip_home_spread": 0.5,
+      "diff": 3.0,
+      "total": 45.5,
+      "chip_score": {
+        "Carolina Panthers": 22,
+        "Seattle Seahawks": 23
+      },
+      "pick": "Panthers +3.5",
+      "upset": false,
+      "upset_team": null,
+      "injuries": [],
+      "weather": null,
+      "locked": false
+    },
+    {
+      "sport": "NFL",
+      "date": "2027-01-03",
+      "kickoff": "2027-01-03T18:00:00Z",
+      "game": "Giants @ Cowboys",
+      "home": "Dallas Cowboys",
+      "away": "New York Giants",
+      "vegas_home_spread": -3.5,
+      "chip_home_spread": 1.0,
+      "diff": -4.5,
+      "total": 53.5,
+      "chip_score": {
+        "Dallas Cowboys": 26,
+        "New York Giants": 27
+      },
+      "pick": "Giants +3.5",
+      "upset": true,
+      "upset_team": "New York Giants",
+      "injuries": [],
+      "weather": null,
+      "locked": false
+    },
+    {
+      "sport": "NFL",
+      "date": "2027-01-03",
+      "kickoff": "2027-01-03T18:00:00Z",
       "game": "Vikings @ Jets",
       "home": "New York Jets",
       "away": "Minnesota Vikings",
       "vegas_home_spread": 4.5,
       "chip_home_spread": -0.5,
       "diff": 5.0,
-      "total": 36.2,
+      "total": 35.5,
       "chip_score": {
         "New York Jets": 18,
         "Minnesota Vikings": 18
@@ -1728,7 +1676,7 @@
       "upset": true,
       "upset_team": "New York Jets",
       "injuries": [],
-      "weather": "WIND 13 MPH",
+      "weather": "WIND 15 MPH",
       "locked": false
     },
     {
@@ -1757,35 +1705,13 @@
       "sport": "NFL",
       "date": "2027-01-03",
       "kickoff": "2027-01-03T21:05:00Z",
-      "game": "Raiders @ Cardinals",
-      "home": "Arizona Cardinals",
-      "away": "Las Vegas Raiders",
-      "vegas_home_spread": 5.5,
-      "chip_home_spread": 4.0,
-      "diff": 1.5,
-      "total": 46.5,
-      "chip_score": {
-        "Arizona Cardinals": 21,
-        "Las Vegas Raiders": 25
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "NFL",
-      "date": "2027-01-03",
-      "kickoff": "2027-01-03T21:05:00Z",
       "game": "Eagles @ 49ers",
       "home": "San Francisco 49ers",
       "away": "Philadelphia Eagles",
       "vegas_home_spread": -17.0,
       "chip_home_spread": -16.5,
       "diff": -0.5,
-      "total": 37.8,
+      "total": 38.0,
       "chip_score": {
         "San Francisco 49ers": 27,
         "Philadelphia Eagles": 11
@@ -1796,7 +1722,29 @@
       "injuries": [
         "QB J.Milton OUT (-1.5)"
       ],
-      "weather": "WIND 13 MPH \u00b7 RAIN",
+      "weather": "WIND 12 MPH \u00b7 RAIN",
+      "locked": false
+    },
+    {
+      "sport": "NFL",
+      "date": "2027-01-03",
+      "kickoff": "2027-01-03T21:05:00Z",
+      "game": "Raiders @ Cardinals",
+      "home": "Arizona Cardinals",
+      "away": "Las Vegas Raiders",
+      "vegas_home_spread": 6.0,
+      "chip_home_spread": 4.0,
+      "diff": 2.0,
+      "total": 46.5,
+      "chip_score": {
+        "Arizona Cardinals": 21,
+        "Las Vegas Raiders": 25
+      },
+      "pick": "PASS",
+      "upset": false,
+      "upset_team": null,
+      "injuries": [],
+      "weather": null,
       "locked": false
     },
     {
@@ -1855,7 +1803,7 @@
       "vegas_home_spread": -3.5,
       "chip_home_spread": -4.0,
       "diff": 0.5,
-      "total": 39.4,
+      "total": 39.3,
       "chip_score": {
         "Green Bay Packers": 22,
         "Houston Texans": 18
@@ -2092,7 +2040,7 @@
   ],
   "updated": {
     "UFC": "2026-12-26T18:49:37+00:00",
-    "NFL": "2026-12-29T21:51:11+00:00",
+    "NFL": "2026-12-30T01:51:41+00:00",
     "CFB": "2026-12-26T18:49:37+00:00"
   }
 }
