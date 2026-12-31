@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:22:49+00:00",
+  "generated_at": "2026-12-31T02:36:10+00:00",
   "rules": {
     "kalshi_gap_pts": 3.0,
     "best_price_min_ev_pct": 2.0
@@ -52,21 +52,12 @@
   "slate": [
     {
       "sport": "CFB",
-      "date": "2026-12-30",
-      "kickoff": "2026-12-31T00:30:00Z",
-      "game": "Miami Hurricanes @ Utah Utes",
-      "pick": "NO EDGE",
-      "kalshi_gap": -0.1,
-      "best_ev_pct": 1.9
-    },
-    {
-      "sport": "CFB",
       "date": "2026-12-31",
       "kickoff": "2026-12-31T17:00:00Z",
       "game": "Florida Gators @ Nebraska Cornhuskers",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.4,
-      "best_ev_pct": -2.7
+      "kalshi_gap": 0.9,
+      "best_ev_pct": -2.4
     },
     {
       "sport": "CFB",
@@ -74,8 +65,8 @@
       "kickoff": "2026-12-31T19:00:00Z",
       "game": "SMU Mustangs @ UCLA Bruins",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.2,
-      "best_ev_pct": -1.0
+      "kalshi_gap": 0.0,
+      "best_ev_pct": -3.0
     },
     {
       "sport": "CFB",
@@ -83,8 +74,8 @@
       "kickoff": "2026-12-31T20:45:00Z",
       "game": "USC Trojans @ Ole Miss Rebels",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.0,
-      "best_ev_pct": -2.0
+      "kalshi_gap": 0.4,
+      "best_ev_pct": -3.0
     },
     {
       "sport": "CFB",
@@ -92,8 +83,8 @@
       "kickoff": "2027-01-01T00:30:00Z",
       "game": "Baylor Bears @ Missouri Tigers",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.6,
-      "best_ev_pct": -1.4
+      "kalshi_gap": 0.4,
+      "best_ev_pct": -0.1
     },
     {
       "sport": "NFL",
@@ -128,8 +119,8 @@
       "kickoff": "2027-01-02T01:00:00Z",
       "game": "Texas Longhorns @ Wake Forest Demon Deacons",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.2,
-      "best_ev_pct": -1.8
+      "kalshi_gap": 0.1,
+      "best_ev_pct": -1.5
     },
     {
       "sport": "CFB",
@@ -137,8 +128,8 @@
       "kickoff": "2027-01-02T17:00:00Z",
       "game": "Oklahoma Sooners @ Wisconsin Badgers",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.3,
-      "best_ev_pct": -1.4
+      "kalshi_gap": 1.2,
+      "best_ev_pct": -1.8
     },
     {
       "sport": "CFB",
@@ -146,8 +137,8 @@
       "kickoff": "2027-01-02T20:30:00Z",
       "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.4,
-      "best_ev_pct": -2.8
+      "kalshi_gap": 2.8,
+      "best_ev_pct": -2.7
     },
     {
       "sport": "CFB",
@@ -174,7 +165,7 @@
       "game": "Iowa State Cyclones @ LSU Tigers",
       "pick": "NO EDGE",
       "kalshi_gap": 0.7,
-      "best_ev_pct": -1.7
+      "best_ev_pct": -1.2
     },
     {
       "sport": "NFL",
@@ -351,25 +342,7 @@
       "sport": "CFB",
       "date": "2027-01-15",
       "kickoff": "2027-01-16T00:30:00Z",
-      "game": "Iowa Hawkeyes @ Utah Utes",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-15",
-      "kickoff": "2027-01-16T00:30:00Z",
       "game": "Miami Hurricanes @ Notre Dame Fighting Irish",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-15",
-      "kickoff": "2027-01-16T00:30:00Z",
-      "game": "Notre Dame Fighting Irish @ Utah Utes",
       "pick": "NO EDGE",
       "kalshi_gap": null,
       "best_ev_pct": null
@@ -994,47 +967,25 @@
   "chip_lines": [
     {
       "sport": "CFB",
-      "date": "2026-12-30",
-      "kickoff": "2026-12-31T00:30:00Z",
-      "game": "Miami Hurricanes @ Utah Utes",
-      "home": "Utah Utes",
-      "away": "Miami Hurricanes",
-      "vegas_home_spread": 1.0,
-      "chip_home_spread": -2.5,
-      "diff": 3.5,
-      "total": 61.5,
-      "chip_score": {
-        "Utah Utes": 32,
-        "Miami Hurricanes": 30
-      },
-      "pick": "PASS",
-      "upset": true,
-      "upset_team": "Utah Utes",
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
       "date": "2026-12-31",
       "kickoff": "2026-12-31T17:00:00Z",
       "game": "Florida Gators @ Nebraska Cornhuskers",
       "home": "Nebraska Cornhuskers",
       "away": "Florida Gators",
       "vegas_home_spread": 2.5,
-      "chip_home_spread": -2.0,
-      "diff": 4.5,
+      "chip_home_spread": -4.5,
+      "diff": 7.0,
       "total": 47.5,
       "chip_score": {
-        "Nebraska Cornhuskers": 25,
-        "Florida Gators": 23
+        "Nebraska Cornhuskers": 26,
+        "Florida Gators": 22
       },
-      "pick": "PASS",
+      "pick": "Nebraska Cornhuskers +2.5",
       "upset": true,
       "upset_team": "Nebraska Cornhuskers",
       "injuries": [],
       "weather": null,
-      "locked": false
+      "locked": true
     },
     {
       "sport": "CFB",
@@ -1043,20 +994,20 @@
       "game": "SMU Mustangs @ UCLA Bruins",
       "home": "UCLA Bruins",
       "away": "SMU Mustangs",
-      "vegas_home_spread": -8.5,
-      "chip_home_spread": -1.5,
-      "diff": -7.0,
-      "total": 49.25,
+      "vegas_home_spread": -9.5,
+      "chip_home_spread": -4.0,
+      "diff": -5.5,
+      "total": 49.0,
       "chip_score": {
-        "UCLA Bruins": 25,
-        "SMU Mustangs": 24
+        "UCLA Bruins": 26,
+        "SMU Mustangs": 22
       },
-      "pick": "SMU Mustangs +8.5",
+      "pick": "PASS",
       "upset": false,
       "upset_team": null,
       "injuries": [],
       "weather": null,
-      "locked": true
+      "locked": false
     },
     {
       "sport": "CFB",
@@ -1066,11 +1017,11 @@
       "home": "Ole Miss Rebels",
       "away": "USC Trojans",
       "vegas_home_spread": -3.5,
-      "chip_home_spread": -1.0,
-      "diff": -2.5,
-      "total": 67.5,
+      "chip_home_spread": -3.0,
+      "diff": -0.5,
+      "total": 68.5,
       "chip_score": {
-        "Ole Miss Rebels": 34,
+        "Ole Miss Rebels": 36,
         "USC Trojans": 33
       },
       "pick": "PASS",
@@ -1087,17 +1038,17 @@
       "game": "Baylor Bears @ Missouri Tigers",
       "home": "Missouri Tigers",
       "away": "Baylor Bears",
-      "vegas_home_spread": -2.5,
-      "chip_home_spread": 0.5,
-      "diff": -3.0,
+      "vegas_home_spread": -3.0,
+      "chip_home_spread": -2.0,
+      "diff": -1.0,
       "total": 42.5,
       "chip_score": {
-        "Missouri Tigers": 21,
-        "Baylor Bears": 22
+        "Missouri Tigers": 22,
+        "Baylor Bears": 20
       },
       "pick": "PASS",
-      "upset": true,
-      "upset_team": "Baylor Bears",
+      "upset": false,
+      "upset_team": null,
       "injuries": [],
       "weather": null,
       "locked": false
@@ -1132,14 +1083,14 @@
       "home": "Notre Dame Fighting Irish",
       "away": "Iowa Hawkeyes",
       "vegas_home_spread": -10.0,
-      "chip_home_spread": -4.0,
-      "diff": -6.0,
+      "chip_home_spread": -6.5,
+      "diff": -3.5,
       "total": 44.0,
       "chip_score": {
-        "Notre Dame Fighting Irish": 24,
-        "Iowa Hawkeyes": 20
+        "Notre Dame Fighting Irish": 25,
+        "Iowa Hawkeyes": 19
       },
-      "pick": "Iowa Hawkeyes +10",
+      "pick": "PASS",
       "upset": false,
       "upset_team": null,
       "injuries": [],
@@ -1154,14 +1105,14 @@
       "home": "Georgia Bulldogs",
       "away": "BYU Cougars",
       "vegas_home_spread": -17.5,
-      "chip_home_spread": -11.0,
-      "diff": -6.5,
+      "chip_home_spread": -13.0,
+      "diff": -4.5,
       "total": 49.5,
       "chip_score": {
-        "Georgia Bulldogs": 30,
-        "BYU Cougars": 19
+        "Georgia Bulldogs": 31,
+        "BYU Cougars": 18
       },
-      "pick": "BYU Cougars +17.5",
+      "pick": "PASS",
       "upset": false,
       "upset_team": null,
       "injuries": [],
@@ -1176,12 +1127,12 @@
       "home": "Wake Forest Demon Deacons",
       "away": "Texas Longhorns",
       "vegas_home_spread": 3.5,
-      "chip_home_spread": -7.0,
-      "diff": 10.5,
+      "chip_home_spread": -9.5,
+      "diff": 13.0,
       "total": 43.5,
       "chip_score": {
-        "Wake Forest Demon Deacons": 25,
-        "Texas Longhorns": 18
+        "Wake Forest Demon Deacons": 26,
+        "Texas Longhorns": 17
       },
       "pick": "Wake Forest Demon Deacons +3.5",
       "upset": true,
@@ -1198,14 +1149,14 @@
       "home": "Wisconsin Badgers",
       "away": "Oklahoma Sooners",
       "vegas_home_spread": 2.5,
-      "chip_home_spread": -3.0,
-      "diff": 5.5,
+      "chip_home_spread": -5.5,
+      "diff": 8.0,
       "total": 38.5,
       "chip_score": {
-        "Wisconsin Badgers": 21,
-        "Oklahoma Sooners": 18
+        "Wisconsin Badgers": 22,
+        "Oklahoma Sooners": 16
       },
-      "pick": "PASS",
+      "pick": "Wisconsin Badgers +2.5",
       "upset": true,
       "upset_team": "Wisconsin Badgers",
       "injuries": [],
@@ -1220,12 +1171,12 @@
       "home": "Louisiana Tech Bulldogs",
       "away": "Memphis Tigers",
       "vegas_home_spread": 10.5,
-      "chip_home_spread": -2.5,
-      "diff": 13.0,
+      "chip_home_spread": -5.0,
+      "diff": 15.5,
       "total": 55.5,
       "chip_score": {
-        "Louisiana Tech Bulldogs": 29,
-        "Memphis Tigers": 26
+        "Louisiana Tech Bulldogs": 30,
+        "Memphis Tigers": 25
       },
       "pick": "Louisiana Tech Bulldogs +10.5",
       "upset": true,
@@ -1242,12 +1193,12 @@
       "home": "North Dakota State Bison",
       "away": "Ohio Bobcats",
       "vegas_home_spread": -10.0,
-      "chip_home_spread": -6.0,
-      "diff": -4.0,
+      "chip_home_spread": -8.0,
+      "diff": -2.0,
       "total": 44.5,
       "chip_score": {
-        "North Dakota State Bison": 25,
-        "Ohio Bobcats": 19
+        "North Dakota State Bison": 26,
+        "Ohio Bobcats": 18
       },
       "pick": "PASS",
       "upset": false,
@@ -1286,12 +1237,12 @@
       "home": "LSU Tigers",
       "away": "Iowa State Cyclones",
       "vegas_home_spread": -7.0,
-      "chip_home_spread": -9.0,
-      "diff": 2.0,
+      "chip_home_spread": -11.0,
+      "diff": 4.0,
       "total": 52.5,
       "chip_score": {
-        "LSU Tigers": 31,
-        "Iowa State Cyclones": 22
+        "LSU Tigers": 32,
+        "Iowa State Cyclones": 21
       },
       "pick": "PASS",
       "upset": false,
@@ -1622,12 +1573,12 @@
       "home": "Texas Longhorns",
       "away": "BYU Cougars",
       "vegas_home_spread": -6.5,
-      "chip_home_spread": -1.5,
-      "diff": -5.0,
+      "chip_home_spread": -4.0,
+      "diff": -2.5,
       "total": 44.5,
       "chip_score": {
-        "Texas Longhorns": 23,
-        "BYU Cougars": 22
+        "Texas Longhorns": 24,
+        "BYU Cougars": 20
       },
       "pick": "PASS",
       "upset": false,
@@ -1644,14 +1595,14 @@
       "home": "Wake Forest Demon Deacons",
       "away": "BYU Cougars",
       "vegas_home_spread": -3.0,
-      "chip_home_spread": -8.0,
-      "diff": 5.0,
+      "chip_home_spread": -10.5,
+      "diff": 7.5,
       "total": 53.0,
       "chip_score": {
-        "Wake Forest Demon Deacons": 30,
-        "BYU Cougars": 22
+        "Wake Forest Demon Deacons": 32,
+        "BYU Cougars": 21
       },
-      "pick": "PASS",
+      "pick": "Wake Forest Demon Deacons -3",
       "upset": false,
       "upset_team": null,
       "injuries": [],
@@ -1666,12 +1617,12 @@
       "home": "Georgia Bulldogs",
       "away": "Texas Longhorns",
       "vegas_home_spread": -10.0,
-      "chip_home_spread": -10.0,
-      "diff": 0.0,
+      "chip_home_spread": -12.0,
+      "diff": 2.0,
       "total": 45.0,
       "chip_score": {
         "Georgia Bulldogs": 28,
-        "Texas Longhorns": 18
+        "Texas Longhorns": 16
       },
       "pick": "PASS",
       "upset": false,
@@ -1688,12 +1639,12 @@
       "home": "Georgia Bulldogs",
       "away": "Wake Forest Demon Deacons",
       "vegas_home_spread": -12.0,
-      "chip_home_spread": -3.5,
-      "diff": -8.5,
+      "chip_home_spread": -5.5,
+      "diff": -6.5,
       "total": 55.0,
       "chip_score": {
-        "Georgia Bulldogs": 29,
-        "Wake Forest Demon Deacons": 26
+        "Georgia Bulldogs": 30,
+        "Wake Forest Demon Deacons": 25
       },
       "pick": "Wake Forest Demon Deacons +12",
       "upset": false,
@@ -1710,33 +1661,11 @@
       "home": "Miami Hurricanes",
       "away": "Iowa Hawkeyes",
       "vegas_home_spread": -3.5,
-      "chip_home_spread": 0.0,
-      "diff": -3.5,
-      "total": 50.0,
+      "chip_home_spread": -2.0,
+      "diff": -1.5,
+      "total": 49.5,
       "chip_score": {
-        "Miami Hurricanes": 25,
-        "Iowa Hawkeyes": 25
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-15",
-      "kickoff": "2027-01-16T00:30:00Z",
-      "game": "Iowa Hawkeyes @ Utah Utes",
-      "home": "Utah Utes",
-      "away": "Iowa Hawkeyes",
-      "vegas_home_spread": -1.5,
-      "chip_home_spread": -1.5,
-      "diff": 0.0,
-      "total": 48.5,
-      "chip_score": {
-        "Utah Utes": 25,
+        "Miami Hurricanes": 26,
         "Iowa Hawkeyes": 24
       },
       "pick": "PASS",
@@ -1753,35 +1682,13 @@
       "game": "Miami Hurricanes @ Notre Dame Fighting Irish",
       "home": "Notre Dame Fighting Irish",
       "away": "Miami Hurricanes",
-      "vegas_home_spread": -4.0,
-      "chip_home_spread": -5.0,
-      "diff": 1.0,
-      "total": 56.0,
+      "vegas_home_spread": -4.5,
+      "chip_home_spread": -7.0,
+      "diff": 2.5,
+      "total": 55.5,
       "chip_score": {
-        "Notre Dame Fighting Irish": 30,
-        "Miami Hurricanes": 26
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-15",
-      "kickoff": "2027-01-16T00:30:00Z",
-      "game": "Notre Dame Fighting Irish @ Utah Utes",
-      "home": "Utah Utes",
-      "away": "Notre Dame Fighting Irish",
-      "vegas_home_spread": 7.0,
-      "chip_home_spread": 2.0,
-      "diff": 5.0,
-      "total": 56.5,
-      "chip_score": {
-        "Utah Utes": 27,
-        "Notre Dame Fighting Irish": 29
+        "Notre Dame Fighting Irish": 31,
+        "Miami Hurricanes": 24
       },
       "pick": "PASS",
       "upset": false,
@@ -1797,9 +1704,7 @@
     "CFB: Texas Longhorns @ Georgia Bulldogs",
     "CFB: Wake Forest Demon Deacons @ Georgia Bulldogs",
     "CFB: Iowa Hawkeyes @ Miami Hurricanes",
-    "CFB: Iowa Hawkeyes @ Utah Utes",
     "CFB: Miami Hurricanes @ Notre Dame Fighting Irish",
-    "CFB: Notre Dame Fighting Irish @ Utah Utes",
     "UFC: Steve Garcia Jr. @ Yair Rodriguez",
     "UFC: Roberto Soldic @ Daniel Rodriguez",
     "UFC: Sean Brady @ Gabriel Bonfim",
@@ -1833,8 +1738,8 @@
     "UFC: Arman Tsarukyan @ Justin Gaethje"
   ],
   "updated": {
-    "UFC": "2026-12-30T21:22:49+00:00",
+    "UFC": "2026-12-31T02:36:10+00:00",
     "NFL": "2026-12-30T01:51:41+00:00",
-    "CFB": "2026-12-30T21:22:49+00:00"
+    "CFB": "2026-12-31T02:36:10+00:00"
   }
 }
