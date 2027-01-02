@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:46:30+00:00",
+  "generated_at": "2027-01-02T19:23:48+00:00",
   "rules": {
     "kalshi_gap_pts": 3.0,
     "best_price_min_ev_pct": 2.0
@@ -26,47 +26,16 @@
       "label": "4-4 \u00b7 -0.3u"
     }
   },
-  "picks": [
-    {
-      "sport": "CFB",
-      "date": "2027-01-02",
-      "kickoff": "2027-01-02T21:00:00Z",
-      "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
-      "pick": "Memphis Tigers -11.5",
-      "kind": "price",
-      "team": "Memphis Tigers",
-      "fair_pct": 80,
-      "fair_spread": -13.0,
-      "line": -11.5,
-      "price": -110,
-      "book": "BetRivers",
-      "ev_pct": 3.9,
-      "kalshi_pct": 82,
-      "kalshi_gap": -1.7,
-      "locked": true,
-      "books": 8,
-      "fair_odds": -395,
-      "close_ev_pct": 3.9
-    }
-  ],
+  "picks": [],
   "slate": [
     {
       "sport": "CFB",
       "date": "2027-01-02",
-      "kickoff": "2027-01-02T17:00:00Z",
-      "game": "Oklahoma Sooners @ Wisconsin Badgers",
-      "pick": "NO EDGE",
-      "kalshi_gap": 0.3,
-      "best_ev_pct": -0.8
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-02",
       "kickoff": "2027-01-02T21:00:00Z",
       "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
-      "pick": "Memphis Tigers -11.5",
-      "kalshi_gap": 1.7,
-      "best_ev_pct": 3.9
+      "pick": "NO EDGE",
+      "kalshi_gap": 1.1,
+      "best_ev_pct": -3.0
     },
     {
       "sport": "CFB",
@@ -74,8 +43,8 @@
       "kickoff": "2027-01-02T21:00:00Z",
       "game": "Texas Longhorns @ Wake Forest Demon Deacons",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.4,
-      "best_ev_pct": 1.3
+      "kalshi_gap": 0.0,
+      "best_ev_pct": -1.3
     },
     {
       "sport": "CFB",
@@ -83,8 +52,8 @@
       "kickoff": "2027-01-02T21:30:00Z",
       "game": "Ohio Bobcats @ North Dakota State Bison",
       "pick": "NO EDGE",
-      "kalshi_gap": -0.5,
-      "best_ev_pct": -1.0
+      "kalshi_gap": -0.3,
+      "best_ev_pct": -1.9
     },
     {
       "sport": "NFL",
@@ -101,8 +70,8 @@
       "kickoff": "2027-01-03T00:50:00Z",
       "game": "Iowa State Cyclones @ LSU Tigers",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.6,
-      "best_ev_pct": -2.5
+      "kalshi_gap": 0.3,
+      "best_ev_pct": -2.3
     },
     {
       "sport": "NFL",
@@ -254,8 +223,8 @@
       "kickoff": "2027-01-16T00:30:00Z",
       "game": "Notre Dame Fighting Irish @ Utah Utes",
       "pick": "NO EDGE",
-      "kalshi_gap": -0.3,
-      "best_ev_pct": -1.5
+      "kalshi_gap": 0.1,
+      "best_ev_pct": 1.6
     },
     {
       "sport": "UFC",
@@ -273,7 +242,7 @@
       "game": "Steve Garcia Jr. @ Yair Rodriguez",
       "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": -3.0
+      "best_ev_pct": -0.5
     },
     {
       "sport": "UFC",
@@ -282,7 +251,7 @@
       "game": "Sean Brady @ Gabriel Bonfim",
       "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": -2.6
+      "best_ev_pct": -2.9
     },
     {
       "sport": "UFC",
@@ -291,7 +260,7 @@
       "game": "Michael Morales @ Carlos Prates",
       "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": -3.0
+      "best_ev_pct": null
     },
     {
       "sport": "UFC",
@@ -300,7 +269,7 @@
       "game": "Manel Kape @ Joshua Van",
       "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": -3.3
+      "best_ev_pct": null
     },
     {
       "sport": "UFC",
@@ -309,7 +278,7 @@
       "game": "Robert Whittaker @ Bogdan Guskov",
       "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": -4.0
+      "best_ev_pct": -3.8
     },
     {
       "sport": "UFC",
@@ -318,16 +287,7 @@
       "game": "Benoit Saint-Denis @ Quillan Salkilld",
       "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": -4.2
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-02-13",
-      "kickoff": "2027-02-14T00:00:00Z",
-      "game": "Cris Cyborg @ Julianna Pena",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
+      "best_ev_pct": -4.7
     },
     {
       "sport": "UFC",
@@ -336,202 +296,13 @@
       "game": "Mike Perry @ Jorge Masvidal",
       "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": -3.8
+      "best_ev_pct": null
     },
     {
       "sport": "UFC",
       "date": "2027-02-21",
       "kickoff": "2027-02-21T05:00:00Z",
       "game": "Nassourdine Imavov @ Sean Strickland",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": -4.4
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-02-27",
-      "kickoff": "2027-02-28T04:00:00Z",
-      "game": "Rafael Fiziev @ Esteban Ribovics",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-04-24",
-      "kickoff": "2027-04-25T02:00:00Z",
-      "game": "Carlos Prates @ Islam Makhachev",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-04-24",
-      "kickoff": "2027-04-25T02:00:00Z",
-      "game": "Michael Morales @ Islam Makhachev",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-06-26",
-      "kickoff": "2027-06-27T00:00:00Z",
-      "game": "Alex Pereira @ Ciryl Gane",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-06-26",
-      "kickoff": "2027-06-27T00:00:00Z",
-      "game": "Josh Hokit @ Alex Pereira",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-06-26",
-      "kickoff": "2027-06-27T02:00:00Z",
-      "game": "Jean Silva @ Alex Volkanovski",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-06-26",
-      "kickoff": "2027-06-27T02:00:00Z",
-      "game": "Sean O'Malley @ Petr Yan",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-07-01",
-      "kickoff": "2027-07-02T02:00:00Z",
-      "game": "Kamaru Usman @ Islam Makhachev",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-07-10",
-      "kickoff": "2027-07-11T00:00:00Z",
-      "game": "Conor McGregor @ Paddy Pimblett",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-07-24",
-      "kickoff": "2027-07-25T02:00:00Z",
-      "game": "Song Yadong @ Petr Yan",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-07-31",
-      "kickoff": "2027-08-01T02:00:00Z",
-      "game": "Carlos Ulberg @ Magomed Ankalaev",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-07-31",
-      "kickoff": "2027-08-01T02:00:00Z",
-      "game": "Jiri Prochazka @ Magomed Ankalaev",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-07-31",
-      "kickoff": "2027-08-01T02:00:00Z",
-      "game": "Valentina Shevchenko @ Kayla Harrison",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-10-24",
-      "kickoff": "2027-10-25T02:00:00Z",
-      "game": "Alex Volkanovski @ Justin Gaethje",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-12-01",
-      "kickoff": "2027-12-02T03:00:00Z",
-      "game": "Alexander Volkov @ Ciryl Gane",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-12-01",
-      "kickoff": "2027-12-02T03:00:00Z",
-      "game": "Ciryl Gane @ Tom Aspinall",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-12-01",
-      "kickoff": "2027-12-02T03:00:00Z",
-      "game": "Joselyne Edwards @ Kayla Harrison",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-12-25",
-      "kickoff": "2027-12-26T03:00:00Z",
-      "game": "Diego Lopes @ Justin Gaethje",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-12-25",
-      "kickoff": "2027-12-26T03:00:00Z",
-      "game": "Diego Lopes @ Max Holloway",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2027-12-31",
-      "kickoff": "2028-01-01T00:00:00Z",
-      "game": "Francis Ngannou @ Jon Jones",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "UFC",
-      "date": "2028-07-30",
-      "kickoff": "2028-07-30T04:00:00Z",
-      "game": "Arman Tsarukyan @ Justin Gaethje",
       "pick": "NO EDGE",
       "kalshi_gap": null,
       "best_ev_pct": null
@@ -560,19 +331,6 @@
     }
   },
   "longshots": [
-    {
-      "sport": "CFB",
-      "date": "2027-01-02",
-      "kickoff": "2027-01-02T21:00:00Z",
-      "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
-      "pick": "Louisiana Tech Bulldogs ML +430",
-      "team": "Louisiana Tech Bulldogs",
-      "price": 430,
-      "book": "FanDuel",
-      "ev_pct": 7.0,
-      "fair_odds": 395,
-      "locked": true
-    },
     {
       "sport": "NFL",
       "date": "2027-01-02",
@@ -632,14 +390,14 @@
       "sport": "CFB",
       "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
       "kind": "price",
-      "close_ev_pct": 3.9
+      "close_ev_pct": 21.7
     },
     {
       "pick": "Louisiana Tech Bulldogs ML +430",
       "sport": "CFB",
       "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
       "kind": "longshot",
-      "close_ev_pct": 7.0
+      "close_ev_pct": -17.3
     },
     {
       "pick": "Cardinals ML +278",
@@ -917,41 +675,19 @@
     {
       "sport": "CFB",
       "date": "2027-01-02",
-      "kickoff": "2027-01-02T17:00:00Z",
-      "game": "Oklahoma Sooners @ Wisconsin Badgers",
-      "home": "Wisconsin Badgers",
-      "away": "Oklahoma Sooners",
-      "vegas_home_spread": 1.0,
-      "chip_home_spread": -2.5,
-      "diff": 3.5,
-      "total": 38.5,
-      "chip_score": {
-        "Wisconsin Badgers": 20,
-        "Oklahoma Sooners": 18
-      },
-      "pick": "PASS",
-      "upset": true,
-      "upset_team": "Wisconsin Badgers",
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-02",
       "kickoff": "2027-01-02T21:00:00Z",
       "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
       "home": "Louisiana Tech Bulldogs",
       "away": "Memphis Tigers",
-      "vegas_home_spread": 13.0,
+      "vegas_home_spread": 17.0,
       "chip_home_spread": -2.0,
-      "diff": 15.0,
-      "total": 54.5,
+      "diff": 19.0,
+      "total": 52.5,
       "chip_score": {
-        "Louisiana Tech Bulldogs": 28,
-        "Memphis Tigers": 26
+        "Louisiana Tech Bulldogs": 27,
+        "Memphis Tigers": 25
       },
-      "pick": "Louisiana Tech Bulldogs +13",
+      "pick": "Louisiana Tech Bulldogs +17",
       "upset": true,
       "upset_team": "Louisiana Tech Bulldogs",
       "injuries": [],
@@ -987,9 +723,9 @@
       "game": "Ohio Bobcats @ North Dakota State Bison",
       "home": "North Dakota State Bison",
       "away": "Ohio Bobcats",
-      "vegas_home_spread": -10.0,
+      "vegas_home_spread": -7.0,
       "chip_home_spread": -5.0,
-      "diff": -5.0,
+      "diff": -2.0,
       "total": 43.5,
       "chip_score": {
         "North Dakota State Bison": 24,
@@ -1031,10 +767,10 @@
       "game": "Iowa State Cyclones @ LSU Tigers",
       "home": "LSU Tigers",
       "away": "Iowa State Cyclones",
-      "vegas_home_spread": -6.5,
+      "vegas_home_spread": -3.5,
       "chip_home_spread": -8.0,
-      "diff": 1.5,
-      "total": 52.75,
+      "diff": 4.5,
+      "total": 52.0,
       "chip_score": {
         "LSU Tigers": 30,
         "Iowa State Cyclones": 22
@@ -1405,10 +1141,10 @@
       "game": "Notre Dame Fighting Irish @ Utah Utes",
       "home": "Utah Utes",
       "away": "Notre Dame Fighting Irish",
-      "vegas_home_spread": 6.0,
+      "vegas_home_spread": 5.5,
       "chip_home_spread": 2.5,
-      "diff": 3.5,
-      "total": 57.0,
+      "diff": 3.0,
+      "total": 56.5,
       "chip_score": {
         "Utah Utes": 27,
         "Notre Dame Fighting Irish": 30
@@ -1422,6 +1158,8 @@
     }
   ],
   "unmatched_kalshi": [
+    "CFB: Texas Longhorns @ Georgia Bulldogs",
+    "CFB: Wake Forest Demon Deacons @ Georgia Bulldogs",
     "UFC: Daniel Rodriguez @ Roberto Soldic",
     "UFC: Steve Garcia Jr. @ Yair Rodriguez",
     "UFC: Sean Brady @ Gabriel Bonfim",
@@ -1429,36 +1167,12 @@
     "UFC: Manel Kape @ Joshua Van",
     "UFC: Robert Whittaker @ Bogdan Guskov",
     "UFC: Benoit Saint-Denis @ Quillan Salkilld",
-    "UFC: Cris Cyborg @ Julianna Pena",
     "UFC: Mike Perry @ Jorge Masvidal",
-    "UFC: Nassourdine Imavov @ Sean Strickland",
-    "UFC: Rafael Fiziev @ Esteban Ribovics",
-    "UFC: Carlos Prates @ Islam Makhachev",
-    "UFC: Michael Morales @ Islam Makhachev",
-    "UFC: Alex Pereira @ Ciryl Gane",
-    "UFC: Josh Hokit @ Alex Pereira",
-    "UFC: Jean Silva @ Alex Volkanovski",
-    "UFC: Sean O'Malley @ Petr Yan",
-    "UFC: Kamaru Usman @ Islam Makhachev",
-    "UFC: Conor McGregor @ Paddy Pimblett",
-    "UFC: Song Yadong @ Petr Yan",
-    "UFC: Carlos Ulberg @ Magomed Ankalaev",
-    "UFC: Jiri Prochazka @ Magomed Ankalaev",
-    "UFC: Valentina Shevchenko @ Kayla Harrison",
-    "UFC: Alex Volkanovski @ Justin Gaethje",
-    "UFC: Alexander Volkov @ Ciryl Gane",
-    "UFC: Ciryl Gane @ Tom Aspinall",
-    "UFC: Joselyne Edwards @ Kayla Harrison",
-    "UFC: Diego Lopes @ Justin Gaethje",
-    "UFC: Diego Lopes @ Max Holloway",
-    "UFC: Francis Ngannou @ Jon Jones",
-    "UFC: Arman Tsarukyan @ Justin Gaethje",
-    "CFB: Texas Longhorns @ Georgia Bulldogs",
-    "CFB: Wake Forest Demon Deacons @ Georgia Bulldogs"
+    "UFC: Nassourdine Imavov @ Sean Strickland"
   ],
   "updated": {
-    "UFC": "2027-01-02T07:46:30+00:00",
+    "UFC": "2027-01-02T19:23:48+00:00",
     "NFL": "2027-01-01T01:21:53+00:00",
-    "CFB": "2027-01-02T03:30:31+00:00"
+    "CFB": "2027-01-02T19:23:48+00:00"
   }
 }
