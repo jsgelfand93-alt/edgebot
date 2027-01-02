@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:30:31+00:00",
+  "generated_at": "2027-01-02T07:46:30+00:00",
   "rules": {
     "kalshi_gap_pts": 3.0,
     "best_price_min_ev_pct": 2.0
@@ -261,19 +261,19 @@
       "sport": "UFC",
       "date": "2027-01-16",
       "kickoff": "2027-01-16T22:00:00Z",
-      "game": "Steve Garcia Jr. @ Yair Rodriguez",
+      "game": "Daniel Rodriguez @ Roberto Soldic",
       "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": -1.1
+      "best_ev_pct": null
     },
     {
       "sport": "UFC",
       "date": "2027-01-16",
-      "kickoff": "2027-01-17T01:00:00Z",
-      "game": "Roberto Soldic @ Daniel Rodriguez",
+      "kickoff": "2027-01-16T22:00:00Z",
+      "game": "Steve Garcia Jr. @ Yair Rodriguez",
       "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": null
+      "best_ev_pct": -3.0
     },
     {
       "sport": "UFC",
@@ -291,7 +291,7 @@
       "game": "Michael Morales @ Carlos Prates",
       "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": -3.1
+      "best_ev_pct": -3.0
     },
     {
       "sport": "UFC",
@@ -318,7 +318,7 @@
       "game": "Benoit Saint-Denis @ Quillan Salkilld",
       "pick": "NO EDGE",
       "kalshi_gap": null,
-      "best_ev_pct": -0.3
+      "best_ev_pct": -4.2
     },
     {
       "sport": "UFC",
@@ -1422,10 +1422,8 @@
     }
   ],
   "unmatched_kalshi": [
-    "CFB: Texas Longhorns @ Georgia Bulldogs",
-    "CFB: Wake Forest Demon Deacons @ Georgia Bulldogs",
+    "UFC: Daniel Rodriguez @ Roberto Soldic",
     "UFC: Steve Garcia Jr. @ Yair Rodriguez",
-    "UFC: Roberto Soldic @ Daniel Rodriguez",
     "UFC: Sean Brady @ Gabriel Bonfim",
     "UFC: Michael Morales @ Carlos Prates",
     "UFC: Manel Kape @ Joshua Van",
@@ -1454,10 +1452,12 @@
     "UFC: Diego Lopes @ Justin Gaethje",
     "UFC: Diego Lopes @ Max Holloway",
     "UFC: Francis Ngannou @ Jon Jones",
-    "UFC: Arman Tsarukyan @ Justin Gaethje"
+    "UFC: Arman Tsarukyan @ Justin Gaethje",
+    "CFB: Texas Longhorns @ Georgia Bulldogs",
+    "CFB: Wake Forest Demon Deacons @ Georgia Bulldogs"
   ],
   "updated": {
-    "UFC": "2026-12-31T02:36:10+00:00",
+    "UFC": "2027-01-02T07:46:30+00:00",
     "NFL": "2027-01-01T01:21:53+00:00",
     "CFB": "2027-01-02T03:30:31+00:00"
   }
