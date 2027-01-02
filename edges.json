@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:21:53+00:00",
+  "generated_at": "2027-01-02T03:30:31+00:00",
   "rules": {
     "kalshi_gap_pts": 3.0,
     "best_price_min_ev_pct": 2.0
@@ -26,52 +26,56 @@
       "label": "4-4 \u00b7 -0.3u"
     }
   },
-  "picks": [],
+  "picks": [
+    {
+      "sport": "CFB",
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T21:00:00Z",
+      "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+      "pick": "Memphis Tigers -11.5",
+      "kind": "price",
+      "team": "Memphis Tigers",
+      "fair_pct": 80,
+      "fair_spread": -13.0,
+      "line": -11.5,
+      "price": -110,
+      "book": "BetRivers",
+      "ev_pct": 3.9,
+      "kalshi_pct": 82,
+      "kalshi_gap": -1.7,
+      "locked": true,
+      "books": 8,
+      "fair_odds": -395,
+      "close_ev_pct": 3.9
+    }
+  ],
   "slate": [
-    {
-      "sport": "CFB",
-      "date": "2027-01-01",
-      "kickoff": "2027-01-01T17:00:00Z",
-      "game": "Iowa Hawkeyes @ Notre Dame Fighting Irish",
-      "pick": "NO EDGE",
-      "kalshi_gap": 0.6,
-      "best_ev_pct": -2.6
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-01",
-      "kickoff": "2027-01-01T21:00:00Z",
-      "game": "BYU Cougars @ Georgia Bulldogs",
-      "pick": "NO EDGE",
-      "kalshi_gap": 1.0,
-      "best_ev_pct": -2.4
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-01",
-      "kickoff": "2027-01-02T01:00:00Z",
-      "game": "Texas Longhorns @ Wake Forest Demon Deacons",
-      "pick": "NO EDGE",
-      "kalshi_gap": 0.1,
-      "best_ev_pct": -1.5
-    },
     {
       "sport": "CFB",
       "date": "2027-01-02",
       "kickoff": "2027-01-02T17:00:00Z",
       "game": "Oklahoma Sooners @ Wisconsin Badgers",
       "pick": "NO EDGE",
-      "kalshi_gap": 1.2,
-      "best_ev_pct": -1.8
+      "kalshi_gap": 0.3,
+      "best_ev_pct": -0.8
     },
     {
       "sport": "CFB",
       "date": "2027-01-02",
-      "kickoff": "2027-01-02T20:30:00Z",
+      "kickoff": "2027-01-02T21:00:00Z",
       "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+      "pick": "Memphis Tigers -11.5",
+      "kalshi_gap": 1.7,
+      "best_ev_pct": 3.9
+    },
+    {
+      "sport": "CFB",
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T21:00:00Z",
+      "game": "Texas Longhorns @ Wake Forest Demon Deacons",
       "pick": "NO EDGE",
-      "kalshi_gap": 2.8,
-      "best_ev_pct": -2.7
+      "kalshi_gap": 0.4,
+      "best_ev_pct": 1.3
     },
     {
       "sport": "CFB",
@@ -79,8 +83,8 @@
       "kickoff": "2027-01-02T21:30:00Z",
       "game": "Ohio Bobcats @ North Dakota State Bison",
       "pick": "NO EDGE",
-      "kalshi_gap": -0.1,
-      "best_ev_pct": -2.5
+      "kalshi_gap": -0.5,
+      "best_ev_pct": -1.0
     },
     {
       "sport": "NFL",
@@ -94,11 +98,11 @@
     {
       "sport": "CFB",
       "date": "2027-01-02",
-      "kickoff": "2027-01-03T00:30:00Z",
+      "kickoff": "2027-01-03T00:50:00Z",
       "game": "Iowa State Cyclones @ LSU Tigers",
       "pick": "NO EDGE",
-      "kalshi_gap": 0.7,
-      "best_ev_pct": -1.2
+      "kalshi_gap": 0.6,
+      "best_ev_pct": -2.5
     },
     {
       "sport": "NFL",
@@ -230,24 +234,6 @@
       "sport": "CFB",
       "date": "2027-01-14",
       "kickoff": "2027-01-15T00:30:00Z",
-      "game": "BYU Cougars @ Texas Longhorns",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-14",
-      "kickoff": "2027-01-15T00:30:00Z",
-      "game": "BYU Cougars @ Wake Forest Demon Deacons",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-14",
-      "kickoff": "2027-01-15T00:30:00Z",
       "game": "Texas Longhorns @ Georgia Bulldogs",
       "pick": "NO EDGE",
       "kalshi_gap": null,
@@ -256,7 +242,7 @@
     {
       "sport": "CFB",
       "date": "2027-01-14",
-      "kickoff": "2027-01-15T00:30:00Z",
+      "kickoff": "2027-01-15T00:31:00Z",
       "game": "Wake Forest Demon Deacons @ Georgia Bulldogs",
       "pick": "NO EDGE",
       "kalshi_gap": null,
@@ -266,19 +252,10 @@
       "sport": "CFB",
       "date": "2027-01-15",
       "kickoff": "2027-01-16T00:30:00Z",
-      "game": "Iowa Hawkeyes @ Miami Hurricanes",
+      "game": "Notre Dame Fighting Irish @ Utah Utes",
       "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-15",
-      "kickoff": "2027-01-16T00:30:00Z",
-      "game": "Miami Hurricanes @ Notre Dame Fighting Irish",
-      "pick": "NO EDGE",
-      "kalshi_gap": null,
-      "best_ev_pct": null
+      "kalshi_gap": -0.3,
+      "best_ev_pct": -1.5
     },
     {
       "sport": "UFC",
@@ -585,16 +562,16 @@
   "longshots": [
     {
       "sport": "CFB",
-      "date": "2027-01-01",
-      "kickoff": "2027-01-01T21:00:00Z",
-      "game": "BYU Cougars @ Georgia Bulldogs",
-      "pick": "BYU Cougars ML +660",
-      "team": "BYU Cougars",
-      "price": 660,
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T21:00:00Z",
+      "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+      "pick": "Louisiana Tech Bulldogs ML +430",
+      "team": "Louisiana Tech Bulldogs",
+      "price": 430,
       "book": "FanDuel",
-      "ev_pct": 2.9,
-      "fair_odds": 639,
-      "locked": false
+      "ev_pct": 7.0,
+      "fair_odds": 395,
+      "locked": true
     },
     {
       "sport": "NFL",
@@ -650,6 +627,20 @@
     }
   ],
   "closing_value": [
+    {
+      "pick": "Memphis Tigers -11.5",
+      "sport": "CFB",
+      "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+      "kind": "price",
+      "close_ev_pct": 3.9
+    },
+    {
+      "pick": "Louisiana Tech Bulldogs ML +430",
+      "sport": "CFB",
+      "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+      "kind": "longshot",
+      "close_ev_pct": 7.0
+    },
     {
       "pick": "Cardinals ML +278",
       "sport": "NFL",
@@ -915,20 +906,6 @@
       "game": "Arkansas Razorbacks @ Texas Longhorns",
       "kind": "longshot",
       "close_ev_pct": 2.5
-    },
-    {
-      "pick": "Old Dominion Monarchs ML +460",
-      "sport": "CFB",
-      "game": "Old Dominion Monarchs @ UConn Huskies",
-      "kind": "longshot",
-      "close_ev_pct": 2.0
-    },
-    {
-      "pick": "Rutgers Scarlet Knights ML +1600",
-      "sport": "CFB",
-      "game": "Rutgers Scarlet Knights @ Penn State Nittany Lions",
-      "kind": "longshot",
-      "close_ev_pct": 11.1
     }
   ],
   "chip_records": {
@@ -939,86 +916,20 @@
   "chip_lines": [
     {
       "sport": "CFB",
-      "date": "2027-01-01",
-      "kickoff": "2027-01-01T17:00:00Z",
-      "game": "Iowa Hawkeyes @ Notre Dame Fighting Irish",
-      "home": "Notre Dame Fighting Irish",
-      "away": "Iowa Hawkeyes",
-      "vegas_home_spread": -10.0,
-      "chip_home_spread": -6.5,
-      "diff": -3.5,
-      "total": 44.0,
-      "chip_score": {
-        "Notre Dame Fighting Irish": 25,
-        "Iowa Hawkeyes": 19
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-01",
-      "kickoff": "2027-01-01T21:00:00Z",
-      "game": "BYU Cougars @ Georgia Bulldogs",
-      "home": "Georgia Bulldogs",
-      "away": "BYU Cougars",
-      "vegas_home_spread": -17.5,
-      "chip_home_spread": -13.0,
-      "diff": -4.5,
-      "total": 49.5,
-      "chip_score": {
-        "Georgia Bulldogs": 31,
-        "BYU Cougars": 18
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-01",
-      "kickoff": "2027-01-02T01:00:00Z",
-      "game": "Texas Longhorns @ Wake Forest Demon Deacons",
-      "home": "Wake Forest Demon Deacons",
-      "away": "Texas Longhorns",
-      "vegas_home_spread": 3.5,
-      "chip_home_spread": -9.5,
-      "diff": 13.0,
-      "total": 43.5,
-      "chip_score": {
-        "Wake Forest Demon Deacons": 26,
-        "Texas Longhorns": 17
-      },
-      "pick": "Wake Forest Demon Deacons +3.5",
-      "upset": true,
-      "upset_team": "Wake Forest Demon Deacons",
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
       "date": "2027-01-02",
       "kickoff": "2027-01-02T17:00:00Z",
       "game": "Oklahoma Sooners @ Wisconsin Badgers",
       "home": "Wisconsin Badgers",
       "away": "Oklahoma Sooners",
-      "vegas_home_spread": 2.5,
-      "chip_home_spread": -5.5,
-      "diff": 8.0,
+      "vegas_home_spread": 1.0,
+      "chip_home_spread": -2.5,
+      "diff": 3.5,
       "total": 38.5,
       "chip_score": {
-        "Wisconsin Badgers": 22,
-        "Oklahoma Sooners": 16
+        "Wisconsin Badgers": 20,
+        "Oklahoma Sooners": 18
       },
-      "pick": "Wisconsin Badgers +2.5",
+      "pick": "PASS",
       "upset": true,
       "upset_team": "Wisconsin Badgers",
       "injuries": [],
@@ -1028,24 +939,46 @@
     {
       "sport": "CFB",
       "date": "2027-01-02",
-      "kickoff": "2027-01-02T20:30:00Z",
+      "kickoff": "2027-01-02T21:00:00Z",
       "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
       "home": "Louisiana Tech Bulldogs",
       "away": "Memphis Tigers",
-      "vegas_home_spread": 10.5,
-      "chip_home_spread": -5.0,
-      "diff": 15.5,
-      "total": 55.5,
+      "vegas_home_spread": 13.0,
+      "chip_home_spread": -2.0,
+      "diff": 15.0,
+      "total": 54.5,
       "chip_score": {
-        "Louisiana Tech Bulldogs": 30,
-        "Memphis Tigers": 25
+        "Louisiana Tech Bulldogs": 28,
+        "Memphis Tigers": 26
       },
-      "pick": "Louisiana Tech Bulldogs +10.5",
+      "pick": "Louisiana Tech Bulldogs +13",
       "upset": true,
       "upset_team": "Louisiana Tech Bulldogs",
       "injuries": [],
       "weather": null,
-      "locked": false
+      "locked": true
+    },
+    {
+      "sport": "CFB",
+      "date": "2027-01-02",
+      "kickoff": "2027-01-02T21:00:00Z",
+      "game": "Texas Longhorns @ Wake Forest Demon Deacons",
+      "home": "Wake Forest Demon Deacons",
+      "away": "Texas Longhorns",
+      "vegas_home_spread": 3.0,
+      "chip_home_spread": -6.5,
+      "diff": 9.5,
+      "total": 49.5,
+      "chip_score": {
+        "Wake Forest Demon Deacons": 28,
+        "Texas Longhorns": 22
+      },
+      "pick": "Wake Forest Demon Deacons +3",
+      "upset": true,
+      "upset_team": "Wake Forest Demon Deacons",
+      "injuries": [],
+      "weather": null,
+      "locked": true
     },
     {
       "sport": "CFB",
@@ -1055,12 +988,12 @@
       "home": "North Dakota State Bison",
       "away": "Ohio Bobcats",
       "vegas_home_spread": -10.0,
-      "chip_home_spread": -8.0,
-      "diff": -2.0,
-      "total": 44.5,
+      "chip_home_spread": -5.0,
+      "diff": -5.0,
+      "total": 43.5,
       "chip_score": {
-        "North Dakota State Bison": 26,
-        "Ohio Bobcats": 18
+        "North Dakota State Bison": 24,
+        "Ohio Bobcats": 19
       },
       "pick": "PASS",
       "upset": false,
@@ -1094,17 +1027,17 @@
     {
       "sport": "CFB",
       "date": "2027-01-02",
-      "kickoff": "2027-01-03T00:30:00Z",
+      "kickoff": "2027-01-03T00:50:00Z",
       "game": "Iowa State Cyclones @ LSU Tigers",
       "home": "LSU Tigers",
       "away": "Iowa State Cyclones",
-      "vegas_home_spread": -7.0,
-      "chip_home_spread": -11.0,
-      "diff": 4.0,
-      "total": 52.5,
+      "vegas_home_spread": -6.5,
+      "chip_home_spread": -8.0,
+      "diff": 1.5,
+      "total": 52.75,
       "chip_score": {
-        "LSU Tigers": 32,
-        "Iowa State Cyclones": 21
+        "LSU Tigers": 30,
+        "Iowa State Cyclones": 22
       },
       "pick": "PASS",
       "upset": false,
@@ -1425,60 +1358,16 @@
       "sport": "CFB",
       "date": "2027-01-14",
       "kickoff": "2027-01-15T00:30:00Z",
-      "game": "BYU Cougars @ Texas Longhorns",
-      "home": "Texas Longhorns",
-      "away": "BYU Cougars",
-      "vegas_home_spread": -6.5,
-      "chip_home_spread": -4.0,
-      "diff": -2.5,
-      "total": 44.5,
-      "chip_score": {
-        "Texas Longhorns": 24,
-        "BYU Cougars": 20
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-14",
-      "kickoff": "2027-01-15T00:30:00Z",
-      "game": "BYU Cougars @ Wake Forest Demon Deacons",
-      "home": "Wake Forest Demon Deacons",
-      "away": "BYU Cougars",
-      "vegas_home_spread": -3.0,
-      "chip_home_spread": -10.5,
-      "diff": 7.5,
-      "total": 53.0,
-      "chip_score": {
-        "Wake Forest Demon Deacons": 32,
-        "BYU Cougars": 21
-      },
-      "pick": "Wake Forest Demon Deacons -3",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-14",
-      "kickoff": "2027-01-15T00:30:00Z",
       "game": "Texas Longhorns @ Georgia Bulldogs",
       "home": "Georgia Bulldogs",
       "away": "Texas Longhorns",
       "vegas_home_spread": -10.0,
-      "chip_home_spread": -12.0,
-      "diff": 2.0,
+      "chip_home_spread": -9.0,
+      "diff": -1.0,
       "total": 45.0,
       "chip_score": {
-        "Georgia Bulldogs": 28,
-        "Texas Longhorns": 16
+        "Georgia Bulldogs": 27,
+        "Texas Longhorns": 18
       },
       "pick": "PASS",
       "upset": false,
@@ -1490,19 +1379,19 @@
     {
       "sport": "CFB",
       "date": "2027-01-14",
-      "kickoff": "2027-01-15T00:30:00Z",
+      "kickoff": "2027-01-15T00:31:00Z",
       "game": "Wake Forest Demon Deacons @ Georgia Bulldogs",
       "home": "Georgia Bulldogs",
       "away": "Wake Forest Demon Deacons",
-      "vegas_home_spread": -12.0,
-      "chip_home_spread": -5.5,
-      "diff": -6.5,
+      "vegas_home_spread": -13.0,
+      "chip_home_spread": -2.5,
+      "diff": -10.5,
       "total": 55.0,
       "chip_score": {
-        "Georgia Bulldogs": 30,
-        "Wake Forest Demon Deacons": 25
+        "Georgia Bulldogs": 29,
+        "Wake Forest Demon Deacons": 26
       },
-      "pick": "Wake Forest Demon Deacons +12",
+      "pick": "Wake Forest Demon Deacons +13",
       "upset": false,
       "upset_team": null,
       "injuries": [],
@@ -1513,38 +1402,16 @@
       "sport": "CFB",
       "date": "2027-01-15",
       "kickoff": "2027-01-16T00:30:00Z",
-      "game": "Iowa Hawkeyes @ Miami Hurricanes",
-      "home": "Miami Hurricanes",
-      "away": "Iowa Hawkeyes",
-      "vegas_home_spread": -3.5,
-      "chip_home_spread": -2.0,
-      "diff": -1.5,
-      "total": 49.5,
+      "game": "Notre Dame Fighting Irish @ Utah Utes",
+      "home": "Utah Utes",
+      "away": "Notre Dame Fighting Irish",
+      "vegas_home_spread": 6.0,
+      "chip_home_spread": 2.5,
+      "diff": 3.5,
+      "total": 57.0,
       "chip_score": {
-        "Miami Hurricanes": 26,
-        "Iowa Hawkeyes": 24
-      },
-      "pick": "PASS",
-      "upset": false,
-      "upset_team": null,
-      "injuries": [],
-      "weather": null,
-      "locked": false
-    },
-    {
-      "sport": "CFB",
-      "date": "2027-01-15",
-      "kickoff": "2027-01-16T00:30:00Z",
-      "game": "Miami Hurricanes @ Notre Dame Fighting Irish",
-      "home": "Notre Dame Fighting Irish",
-      "away": "Miami Hurricanes",
-      "vegas_home_spread": -4.5,
-      "chip_home_spread": -7.0,
-      "diff": 2.5,
-      "total": 55.5,
-      "chip_score": {
-        "Notre Dame Fighting Irish": 31,
-        "Miami Hurricanes": 24
+        "Utah Utes": 27,
+        "Notre Dame Fighting Irish": 30
       },
       "pick": "PASS",
       "upset": false,
@@ -1555,12 +1422,8 @@
     }
   ],
   "unmatched_kalshi": [
-    "CFB: BYU Cougars @ Texas Longhorns",
-    "CFB: BYU Cougars @ Wake Forest Demon Deacons",
     "CFB: Texas Longhorns @ Georgia Bulldogs",
     "CFB: Wake Forest Demon Deacons @ Georgia Bulldogs",
-    "CFB: Iowa Hawkeyes @ Miami Hurricanes",
-    "CFB: Miami Hurricanes @ Notre Dame Fighting Irish",
     "UFC: Steve Garcia Jr. @ Yair Rodriguez",
     "UFC: Roberto Soldic @ Daniel Rodriguez",
     "UFC: Sean Brady @ Gabriel Bonfim",
@@ -1596,6 +1459,6 @@
   "updated": {
     "UFC": "2026-12-31T02:36:10+00:00",
     "NFL": "2027-01-01T01:21:53+00:00",
-    "CFB": "2026-12-31T02:36:10+00:00"
+    "CFB": "2027-01-02T03:30:31+00:00"
   }
 }
